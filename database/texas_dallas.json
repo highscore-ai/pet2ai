@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Dallas",
+    "city_slug": "dallas",
+    "canonical_path": "/united-states/texas/dallas",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Dallas Animal Services",
+      "website_url": "https://bedallas90.org/",
+      "phone": "(214) 670-6800",
+      "email": "daslost@dallascityhall.com",
+      "address_text": "1818 N Westmoreland Rd, Dallas, TX 75212"
+    },
+    {
+      "name": "SPCA of Texas",
+      "website_url": "https://spca.org/",
+      "phone": "(214) 742-7722",
+      "email": "spca@spca.org",
+      "address_text": "2400 Lone Star Dr, Dallas, TX 75212"
+    },
+    {
+      "name": "Operation Kindness",
+      "website_url": "https://www.operationkindness.org/",
+      "phone": "(972) 418-7297",
+      "email": "ok@operationkindness.org",
+      "address_text": "3201 Earhart Dr, Carrollton, TX 75006"
+    },
+    {
+      "name": "Humane Society of Dallas County",
+      "website_url": "https://www.dogncatdepot.org/",
+      "phone": "(972) 386-4681",
+      "email": null,
+      "address_text": "2719 Manor Way, Dallas, TX 75235"
+    },
+    {
+      "name": "Dallas Pets Alive!",
+      "website_url": "https://dallaspetsalive.org/",
+      "phone": "(214) 444-9372",
+      "email": "info@dallaspetsalive.org",
+      "address_text": "10405 E Northwest Hwy, Suite 101, Dallas, TX 75238"
+    },
+    {
+      "name": "Dallas Cat Lady",
+      "website_url": "https://dallascatlady.org/",
+      "phone": null,
+      "email": "dallascatlady@gmail.com",
+      "address_text": "P.O. Box 251573, Plano, TX 75025"
+    },
+    {
+      "name": "Duck Team 6",
+      "website_url": "https://duckteam6.org/",
+      "phone": null,
+      "email": "info@duckteam6.org",
+      "address_text": "P.O. Box 224445, Dallas, TX 75222"
+    },
+    {
+      "name": "Paws in the City",
+      "website_url": "https://pawsinthecity.org/",
+      "phone": "(214) 742-7297",
+      "email": "info@pawsinthecity.org",
+      "address_text": "P.O. Box 140223, Dallas, TX 75214"
+    },
+    {
+      "name": "Dallas Dog - Rescue Rehab Reform",
+      "website_url": "https://www.dallasdog.org/",
+      "phone": "(469) 269-0268",
+      "email": "hello@dallasdog.org",
+      "address_text": "P.O. Box 2527, Wylie, TX 75098"
+    },
+    {
+      "name": "Richardson Animal Shelter",
+      "website_url": "https://www.cor.net/departments/animal-services",
+      "phone": "(972) 744-4480",
+      "email": null,
+      "address_text": "1330 Columbia Dr, Richardson, TX 75081"
+    }
+  ],
+  "facebook_groups": [
+    "Dallas - Lost Dogs, Cats & Pets",
+    "Lost and Found Pets Dallas TX",
+    "Dallas Animal Services - Lost & Found",
+    "Lost & Found Pets of Dallas, Texas",
+    "Lost and Found Pets of North Dallas",
+    "Lost and Found Pets of East Dallas",
+    "Lost and Found Pets Oak Cliff",
+    "Lost and Found Pets of Mesquite/Dallas/Sunnyvale"
+  ],
+  "social_groups": []
+}

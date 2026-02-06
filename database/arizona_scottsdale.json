@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "AZ",
+    "province_slug": "arizona",
+    "city_name": "Scottsdale",
+    "city_slug": "scottsdale",
+    "canonical_path": "/united-states/arizona/scottsdale",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Maricopa County Animal Care & Control",
+      "website_url": "https://www.maricopa.gov/pets",
+      "phone": "602-506-7387",
+      "email": "animalcare@maricopa.gov",
+      "address_text": "2500 S 27th Ave, Phoenix, AZ 85009"
+    },
+    {
+      "name": "Arizona Humane Society",
+      "website_url": "https://www.azhumane.org",
+      "phone": "602-997-7585",
+      "email": "info@azhumane.org",
+      "address_text": "1515 S 35th Ave, Phoenix, AZ 85009"
+    },
+    {
+      "name": "Foothills Animal Rescue",
+      "website_url": "https://foothillsanimalrescue.org",
+      "phone": "480-488-9890",
+      "email": "info@foothillsanimalrescue.org",
+      "address_text": "10197 E Bell Rd, Scottsdale, AZ 85260"
+    },
+    {
+      "name": "Lost Our Home Pet Rescue",
+      "website_url": "https://www.lostourhome.org",
+      "phone": "602-445-7387",
+      "email": "info@lostourhome.org",
+      "address_text": "2323 S Hardy Dr, Tempe, AZ 85282"
+    },
+    {
+      "name": "Arizona Animal Welfare League & SPCA",
+      "website_url": "https://aawl.org",
+      "phone": "602-273-6852",
+      "email": "info@aawl.org",
+      "address_text": "25 N 40th St, Phoenix, AZ 85034"
+    },
+    {
+      "name": "HALO Animal Rescue",
+      "website_url": "https://www.halorescue.org",
+      "phone": "602-506-3242",
+      "email": "info@halorescue.org",
+      "address_text": "3227 W Colter St, Phoenix, AZ 85017"
+    },
+    {
+      "name": "Home 'Fur' Good",
+      "website_url": "https://homefurgood.org",
+      "phone": "602-971-1334",
+      "email": "info@homefurgood.org",
+      "address_text": "10220 N 32nd St, Phoenix, AZ 85028"
+    },
+    {
+      "name": "Almost There: A Rescue Strategy and Training Center",
+      "website_url": "https://www.almostthererescue.org",
+      "phone": "602-714-5390",
+      "email": "info@almostthererescue.org",
+      "address_text": "2611 E Indian School Rd, Phoenix, AZ 85016"
+    },
+    {
+      "name": "Fearless Kitty Rescue",
+      "website_url": "https://fearlesskittyrescue.org",
+      "phone": "480-837-7777",
+      "email": "info@fearlesskittyrescue.org",
+      "address_text": "16832 E Avenue of the Fountains, Fountain Hills, AZ 85268"
+    },
+    {
+      "name": "Lucky Dog Rescue",
+      "website_url": "https://www.luckydogrescue.org",
+      "phone": "480-704-4628",
+      "email": "info@luckydogrescue.org",
+      "address_text": "PO Box 1255, Scottsdale, AZ 85252"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Scottsdale",
+    "Lost and Found Pets - North Scottsdale/Cave Creek/Carefree",
+    "Lost and Found Pets Maricopa County",
+    "Scottsdale, Arizona Lost and Found Pets",
+    "Stray, Lost & Found Pets of Scottsdale, AZ",
+    "Lost and Found Pets of Arizona",
+    "Lost and Found Pets Phoenix & Surrounding Areas"
+  ],
+  "social_groups": []
+}

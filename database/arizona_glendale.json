@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "AZ",
+    "province_slug": "arizona",
+    "city_name": "Glendale",
+    "city_slug": "glendale",
+    "canonical_path": "/united-states/arizona/glendale",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Maricopa County Animal Care & Control",
+      "website_url": "https://www.maricopa.gov/226/Animal-Care-Control",
+      "phone": "(602) 506-7387",
+      "email": "animalcare@maricopa.gov",
+      "address_text": "2200 W Durango St, Phoenix, AZ 85009"
+    },
+    {
+      "name": "City of Glendale Animal Control",
+      "website_url": "https://www.glendaleaz.com/live/city_services/animal_control",
+      "phone": "(623) 930-3000",
+      "email": null,
+      "address_text": "6835 N 57th Dr, Glendale, AZ 85301"
+    },
+    {
+      "name": "Arizona Humane Society",
+      "website_url": "https://www.azhumane.org/",
+      "phone": "(602) 997-7585",
+      "email": null,
+      "address_text": "15121 N 2nd St, Phoenix, AZ 85022"
+    },
+    {
+      "name": "Sun Valley Animal Shelter",
+      "website_url": "https://www.sunvalleypets.org/",
+      "phone": "(623) 876-8778",
+      "email": "info@sunvalleypets.org",
+      "address_text": "7150 W Thunderbird Rd, Glendale, AZ 85306"
+    },
+    {
+      "name": "HALO Animal Rescue",
+      "website_url": "https://www.halorescue.org/",
+      "phone": "(602) 971-9222",
+      "email": "info@halorescue.org",
+      "address_text": "3227 E Bell Rd, Suite 170, Phoenix, AZ 85032"
+    },
+    {
+      "name": "Arizona Animal Welfare League",
+      "website_url": "https://aawl.org/",
+      "phone": "(602) 273-6852",
+      "email": "info@aawl.org",
+      "address_text": "25 N 40th St, Phoenix, AZ 85034"
+    },
+    {
+      "name": "Lucky Dog Rescue",
+      "website_url": "https://www.luckydogrescue.org/",
+      "phone": "(480) 704-4628",
+      "email": "info@luckydogrescue.org",
+      "address_text": "PO Box 1257, Scottsdale, AZ 85252"
+    },
+    {
+      "name": "Almost There Rescue",
+      "website_url": "https://www.almostthererescue.org/",
+      "phone": "(480) 410-6761",
+      "email": "info@almostthererescue.org",
+      "address_text": "2611 E Indian School Rd, Phoenix, AZ 85016"
+    },
+    {
+      "name": "Home 'Fur' Good",
+      "website_url": "https://homefurgood.org/",
+      "phone": "(602) 971-1334",
+      "email": "info@homefurgood.org",
+      "address_text": "10220 N 32nd St, Phoenix, AZ 85028"
+    },
+    {
+      "name": "Sun Cities 4 Paws Rescue",
+      "website_url": "https://4pawsrescue.org/",
+      "phone": "(623) 773-2246",
+      "email": "4paws@4pawsrescue.org",
+      "address_text": "11129 W Michigan Ave, Youngtown, AZ 85363"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Glendale, Arizona",
+    "Lost and Found Pets Phoenix, Arizona",
+    "West Valley Lost and Found Pets (Arizona)",
+    "LOST AND FOUND PETS GLENDALE / PEORIA AZ",
+    "Lost/Found Pets of the West Valley Phoenix, AZ",
+    "Glendale, AZ - Lost Dogs, Cats & Pets",
+    "Lost and Found Pets in Glendale, AZ",
+    "Lost & Found Pets of Arizona"
+  ],
+  "social_groups": []
+}

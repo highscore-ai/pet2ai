@@ -1,0 +1,93 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "OR",
+    "province_slug": "oregon",
+    "city_name": "Salem",
+    "city_slug": "salem",
+    "canonical_path": "/united-states/oregon/salem",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Marion County Dog Services",
+      "website_url": "https://www.co.marion.or.us/CS/DogServices",
+      "phone": "503-588-5233",
+      "email": "dogservices@co.marion.or.us",
+      "address_text": "3550 Aumsville Hwy SE, Salem, OR 97317"
+    },
+    {
+      "name": "Polk County Sheriff's Office Animal Control",
+      "website_url": "https://www.co.polk.or.us/sheriff/animal-control/animal-control",
+      "phone": "503-623-9251",
+      "email": "sheriff.animalcontrol@co.polk.or.us",
+      "address_text": "850 Main St, Dallas, OR 97338"
+    },
+    {
+      "name": "Oregon Humane Society - Salem Campus",
+      "website_url": "https://www.oregonhumane.org",
+      "phone": "503-585-5900",
+      "email": "info@oregonhumane.org",
+      "address_text": "4240 Turner Rd SE, Salem, OR 97317"
+    },
+    {
+      "name": "SafeHaven Humane Society",
+      "website_url": "https://safehavenhumane.org",
+      "phone": "541-928-2789",
+      "email": "info@safehavenhumane.com",
+      "address_text": "32220 Old Hwy 34, Tangent, OR 97389"
+    },
+    {
+      "name": "Senior Dog Rescue of Oregon",
+      "website_url": "https://sdroregon.com",
+      "phone": "541-224-2488",
+      "email": "sdroregon@gmail.com",
+      "address_text": "PO Box 1051, Philomath, OR 97370"
+    },
+    {
+      "name": "Power of the Paw",
+      "website_url": "https://www.powerofthepaw.org",
+      "phone": null,
+      "email": "powerofthepaw@outlook.com",
+      "address_text": "PO Box 20952, Keizer, OR 97307"
+    },
+    {
+      "name": "Whiskers & Wishes",
+      "website_url": "https://www.whiskersandwishes.org",
+      "phone": "503-910-6743",
+      "email": "info@whiskersandwishes.org",
+      "address_text": "PO Box 4242, Salem, OR 97302"
+    },
+    {
+      "name": "Salem Friends of Felines",
+      "website_url": "https://www.sfof.org",
+      "phone": "503-362-5611",
+      "email": "sfofrescue@gmail.com",
+      "address_text": "4157 Cherry Ave NE, Keizer, OR 97303"
+    },
+    {
+      "name": "Project Purr",
+      "website_url": "https://www.projectpurr.org",
+      "phone": "503-510-4411",
+      "email": "info@projectpurr.org",
+      "address_text": "PO Box 3121, Salem, OR 97302"
+    },
+    {
+      "name": "Meow Village",
+      "website_url": "https://meowvillage.org",
+      "phone": null,
+      "email": "info@meowvillage.org",
+      "address_text": "PO Box 184, Aurora, OR 97002"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Salem, Oregon",
+    "Lost & Found Pets of Marion & Polk Counties, Oregon",
+    "Lost and Found Pets - Salem, Keizer & Surrounding areas",
+    "Marion County, OR - Lost & Found Pets",
+    "West Salem Lost and Found Pets",
+    "Salem, OR - Lost and Found Pets"
+  ],
+  "social_groups": []
+}

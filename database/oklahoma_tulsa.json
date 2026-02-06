@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "OK",
+    "province_slug": "oklahoma",
+    "city_name": "Tulsa",
+    "city_slug": "tulsa",
+    "canonical_path": "/united-states/oklahoma/tulsa",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Tulsa Animal Welfare",
+      "website_url": "https://www.cityoftulsa.org/government/departments/working-in-neighborhoods/animal-welfare/",
+      "phone": "918-596-8000",
+      "email": "tawinfo@cityoftulsa.org",
+      "address_text": "3031 N Erie Ave, Tulsa, OK 74115"
+    },
+    {
+      "name": "Tulsa SPCA",
+      "website_url": "https://tulsaspca.org/",
+      "phone": "918-428-7722",
+      "email": "info@tulsaspca.org",
+      "address_text": "2910 Mohawk Blvd, Tulsa, OK 74110"
+    },
+    {
+      "name": "Humane Society of Tulsa",
+      "website_url": "https://www.tulsapets.com/",
+      "phone": "918-495-3647",
+      "email": "info@tulsapets.com",
+      "address_text": "6232 E 60th St, Tulsa, OK 74135"
+    },
+    {
+      "name": "Oklahoma Alliance for Animals",
+      "website_url": "https://www.animalallianceok.org/",
+      "phone": "918-742-3700",
+      "email": "info@animalallianceok.org",
+      "address_text": "9939 S 71st E Ave, Tulsa, OK 74133"
+    },
+    {
+      "name": "Animal Rescue Foundation of Tulsa",
+      "website_url": "https://www.arftulsa.org/",
+      "phone": "918-622-5962",
+      "email": "arf-ok-info@arftulsa.org",
+      "address_text": "5201 S Yale Ave, Tulsa, OK 74135"
+    },
+    {
+      "name": "Broken Arrow Animal Control",
+      "website_url": "https://www.brokenarrowok.gov/government/animal-control",
+      "phone": "918-259-8311",
+      "email": "animalcontrol@brokenarrowok.gov",
+      "address_text": "4121 E Omaha St, Broken Arrow, OK 74014"
+    },
+    {
+      "name": "Street Cats, Inc.",
+      "website_url": "https://www.streetcatstulsa.org/",
+      "phone": "918-298-0104",
+      "email": "ask-us@streetcatstulsa.org",
+      "address_text": "6020 S Sheridan Rd, Tulsa, OK 74145"
+    },
+    {
+      "name": "Rescued 'n Ready Animal Foundation",
+      "website_url": "https://www.rescuednready.com/",
+      "phone": "918-369-1226",
+      "email": "rescuednready@gmail.com",
+      "address_text": "PO Box 700067, Tulsa, OK 74170"
+    },
+    {
+      "name": "Sand Springs Animal Welfare",
+      "website_url": "https://www.sandspringsok.org/168/Animal-Welfare",
+      "phone": "918-246-2543",
+      "email": null,
+      "address_text": "8620 W 21st St, Sand Springs, OK 74063"
+    },
+    {
+      "name": "Owasso Animal Control",
+      "website_url": "https://www.cityofowasso.com/209/Animal-Control",
+      "phone": "918-272-4965",
+      "email": null,
+      "address_text": "500 S Main St, Owasso, OK 74055"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Tulsa, OK",
+    "Tulsa, OK - Lost & Found Pets",
+    "Tulsa Animal Welfare Lost & Found",
+    "Oklahoma Alliance for Animals Lost and Found",
+    "Lost & Found Pets - Tulsa, Broken Arrow, Bixby, Jenks, Owasso, Sand Springs",
+    "Tulsa Lost and Found Dogs",
+    "Tulsa Lost and Found Cats",
+    "Lost and Found Pets of Tulsa Oklahoma"
+  ],
+  "social_groups": []
+}

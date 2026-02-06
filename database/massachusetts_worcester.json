@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "MA",
+    "province_slug": "massachusetts",
+    "city_name": "Worcester",
+    "city_slug": "worcester",
+    "canonical_path": "/united-states/massachusetts/worcester",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "City of Worcester Animal Control",
+      "website_url": "https://www.worcesterma.gov/police/animal-control",
+      "phone": "508-799-1211",
+      "email": null,
+      "address_text": "9-11 Lincoln Square, Worcester, MA 01608"
+    },
+    {
+      "name": "Worcester Animal Rescue League",
+      "website_url": "https://worcesterarl.org/",
+      "phone": "508-853-0030",
+      "email": "info@worcesterarl.org",
+      "address_text": "139 Holden Street, Worcester, MA 01606"
+    },
+    {
+      "name": "Animal Rescue Worcester",
+      "website_url": "https://animalrescueworcester.org/",
+      "phone": "508-852-2213",
+      "email": "info@animalrescueworcester.org",
+      "address_text": "PO Box 1, Worcester, MA 01613"
+    },
+    {
+      "name": "Second Chance Animal Services",
+      "website_url": "https://www.secondchanceanimals.org/",
+      "phone": "508-867-5525",
+      "email": "info@secondchanceanimals.org",
+      "address_text": "111 Young Road, East Brookfield, MA 01515"
+    },
+    {
+      "name": "Broken Tail Rescue",
+      "website_url": "https://www.brokentailrescue.org/",
+      "phone": "508-494-0963",
+      "email": "info@brokentailrescue.org",
+      "address_text": "P.O. Box 60296, Worcester, MA 01606"
+    },
+    {
+      "name": "Animal Shelter Inc. of Sterling",
+      "website_url": "https://www.sterlingshelter.org/",
+      "phone": "978-422-8585",
+      "email": "staff@sterlingshelter.org",
+      "address_text": "17 Laurelwood Road, Sterling, MA 01564"
+    },
+    {
+      "name": "Sweetpea Friends of Rutland Animals",
+      "website_url": "https://sweetpeafora.org/",
+      "phone": "508-757-7959",
+      "email": "sweetpeafora@verizon.net",
+      "address_text": "1090 Pleasant Street, Paxton, MA 01612"
+    },
+    {
+      "name": "Baypath Humane Society of Hopkinton",
+      "website_url": "https://baypathhumane.org/",
+      "phone": "508-435-6938",
+      "email": null,
+      "address_text": "500 Legacy Farms North, Hopkinton, MA 01748"
+    },
+    {
+      "name": "Great Dane Rescue of New England",
+      "website_url": "https://gdrne.org/",
+      "phone": null,
+      "email": "info@gdrne.org",
+      "address_text": "PO Box 1100, North Attleboro, MA 02761"
+    },
+    {
+      "name": "German Shepherd Rescue of New England",
+      "website_url": "https://gsrne.org/",
+      "phone": "978-443-2202",
+      "email": "info@gsrne.org",
+      "address_text": "PO Box 299, Wayland, MA 01778"
+    }
+  ],
+  "facebook_groups": [
+    "Missing Dogs Massachusetts",
+    "Lost and Found Pets of Worcester, MA",
+    "Lost and Found Pets of Central Massachusetts",
+    "Worcester, MA - Lost Dogs, Cats & Pets",
+    "Missing Cats Massachusetts",
+    "Lost & Found Pets Worcester County",
+    "Worcester, MA - Lost & Found Pets",
+    "Massachusetts - Lost and Found Dogs & Cats"
+  ],
+  "social_groups": []
+}

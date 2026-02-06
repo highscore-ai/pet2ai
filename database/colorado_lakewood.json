@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CO",
+    "province_slug": "colorado",
+    "city_name": "Lakewood",
+    "city_slug": "lakewood",
+    "canonical_path": "/united-states/colorado/lakewood",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Lakewood Animal Control",
+      "website_url": "https://www.lakewood.org/Government/Departments/Police/Animal-Control",
+      "phone": "303-987-7173",
+      "email": null,
+      "address_text": "445 S Allison Pkwy, Lakewood, CO 80226"
+    },
+    {
+      "name": "Foothills Animal Shelter",
+      "website_url": "https://foothillsanimalshelter.org/",
+      "phone": "303-278-7575",
+      "email": "info@fas4pets.org",
+      "address_text": "580 McIntyre St, Golden, CO 80401"
+    },
+    {
+      "name": "Dumb Friends League",
+      "website_url": "https://www.ddfl.org/",
+      "phone": "303-751-5772",
+      "email": "info@ddfl.org",
+      "address_text": "2080 S Quebec St, Denver, CO 80231"
+    },
+    {
+      "name": "Cat Care Society",
+      "website_url": "https://catcaresociety.org/",
+      "phone": "303-239-9680",
+      "email": "info@catcaresociety.org",
+      "address_text": "5787 W 6th Ave, Lakewood, CO 80214"
+    },
+    {
+      "name": "Denver Animal Shelter",
+      "website_url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Animal-Shelter",
+      "phone": "720-913-1311",
+      "email": "ascanimalcare@denvergov.org",
+      "address_text": "1241 W Bayaud Ave, Denver, CO 80223"
+    },
+    {
+      "name": "MaxFund Animal Shelter",
+      "website_url": "https://maxfund.org/",
+      "phone": "303-595-4917",
+      "email": "info@maxfund.org",
+      "address_text": "720 W 10th Ave, Denver, CO 80204"
+    },
+    {
+      "name": "Colorado Humane Society",
+      "website_url": "https://coloradohumane.org/",
+      "phone": "303-316-4333",
+      "email": "info@coloradohumane.org",
+      "address_text": "2080 S Quebec St, Denver, CO 80231"
+    },
+    {
+      "name": "Paws on the Ground Colorado",
+      "website_url": "https://www.pawsonthegroundcolorado.com/",
+      "phone": "303-901-1406",
+      "email": "potgcrecue@gmail.com",
+      "address_text": "PO Box 280261, Lakewood, CO 80228"
+    },
+    {
+      "name": "2 Blondes All Breed Rescue",
+      "website_url": "https://2babrescue.com/",
+      "phone": "720-240-3944",
+      "email": "info@2babrescue.com",
+      "address_text": "8200 S Quebec St Ste A-3, Centennial, CO 80112"
+    },
+    {
+      "name": "Rocky Mountain Feline Rescue",
+      "website_url": "https://www.rmfr-colorado.org/",
+      "phone": "303-744-6076",
+      "email": "info@rmfr-colorado.org",
+      "address_text": "2390 S Delaware St, Denver, CO 80223"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Lakewood, CO",
+    "Lost & Found Pets - Jefferson County, CO",
+    "Denver Lost and Found Pets",
+    "Colorado Lost and Found Pets",
+    "Lost and Found Pets of Denver Metro Area",
+    "Lost and Found Pets Golden, Arvada, Lakewood and Wheat Ridge",
+    "5280 Lost and Found Pets",
+    "Denver Metro Area - Lost and Found Pets"
+  ],
+  "social_groups": []
+}

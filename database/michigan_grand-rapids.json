@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "MI",
+    "province_slug": "michigan",
+    "city_name": "Grand Rapids",
+    "city_slug": "grand-rapids",
+    "canonical_path": "/united-states/michigan/grand-rapids",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Kent County Animal Shelter",
+      "website_url": "https://www.accesskent.com/Health/AnimalControl/",
+      "phone": "(616) 632-7300",
+      "email": "kcanimalshelter@kentcountymi.gov",
+      "address_text": "740 Fuller Ave NE, Grand Rapids, MI 49503"
+    },
+    {
+      "name": "Humane Society of West Michigan",
+      "website_url": "https://www.hswestmi.org",
+      "phone": "(616) 453-8900",
+      "email": "adoptions@hswestmi.org",
+      "address_text": "3077 Wilson Dr NW, Grand Rapids, MI 49534"
+    },
+    {
+      "name": "Hearts of Hope Dog Rescue",
+      "website_url": "https://www.heartsofhoperehabandrescue.com",
+      "phone": "(616) 460-6101",
+      "email": "heartsofhoperescue@gmail.com",
+      "address_text": "PO Box 102, Ada, MI 49301"
+    },
+    {
+      "name": "Reuben's Rescue",
+      "website_url": "https://www.reubensrescue.com",
+      "phone": "(616) 635-4322",
+      "email": "reubensrescuemi@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Michele's Rescue",
+      "website_url": "https://www.michelesrescue.com",
+      "phone": "(616) 455-8244",
+      "email": "michelesrescue@gmail.com",
+      "address_text": "3320 Eastern Ave SE, Grand Rapids, MI 49508"
+    },
+    {
+      "name": "Safe Haven Humane Society",
+      "website_url": "https://www.safehavenhumanesociety.org",
+      "phone": "(616) 361-1588",
+      "email": "safehavenhumane@gmail.com",
+      "address_text": "14710 84th St SE, Alto, MI 49302"
+    },
+    {
+      "name": "Luvnpupz",
+      "website_url": "https://www.luvnpupz.org",
+      "phone": "(616) 293-1359",
+      "email": "luvnpupz@luvnpupz.org",
+      "address_text": "4611 Ivanrest Ave SW, Grandville, MI 49418"
+    },
+    {
+      "name": "Crash's Landing",
+      "website_url": "https://www.crashslanding.org",
+      "phone": "(616) 458-3226",
+      "email": "info@crashslanding.org",
+      "address_text": "1545 Diamond Ave NE, Grand Rapids, MI 49505"
+    },
+    {
+      "name": "Focus on Ferals",
+      "website_url": "https://www.focusonferals.org",
+      "phone": "(616) 350-4634",
+      "email": "info@focusonferals.org",
+      "address_text": "7962 Clyde Park Ave SW, Byron Center, MI 49315"
+    },
+    {
+      "name": "Carol's Ferals",
+      "website_url": "https://www.carolsferals.org",
+      "phone": "(616) 724-1111",
+      "email": "info@carolsferals.org",
+      "address_text": "1040 4 Mile Rd NW, Grand Rapids, MI 49544"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Grand Rapids, Michigan",
+    "Lost and Found Pets - Kent County, MI",
+    "For the Love of Louie * Michigan Lost Pet Network",
+    "Lost/Found & Sightings of West Michigan",
+    "Grand Rapids Area Lost and Found Pets",
+    "Lost and Found Pets of West Michigan",
+    "Lost Pets of Grand Rapids"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "VA",
+    "province_slug": "virginia",
+    "city_name": "Chesapeake",
+    "city_slug": "chesapeake",
+    "canonical_path": "/united-states/virginia/chesapeake",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Chesapeake Animal Services",
+      "website_url": "https://www.cityofchesapeake.net/148/Animal-Services",
+      "phone": "757-382-8080",
+      "email": "animalservices@cityofchesapeake.net",
+      "address_text": "2100 S Military Hwy, Chesapeake, VA 23320"
+    },
+    {
+      "name": "Chesapeake Humane Society",
+      "website_url": "https://chesapeakehumane.org/",
+      "phone": "757-546-5355",
+      "email": "info@chesapeakehumane.org",
+      "address_text": "312 Battlefield Blvd S, Chesapeake, VA 23322"
+    },
+    {
+      "name": "Norfolk SPCA",
+      "website_url": "https://norfolkspca.org/",
+      "phone": "757-441-2390",
+      "email": "info@norfolkspca.org",
+      "address_text": "916 Ballentine Blvd, Norfolk, VA 23504"
+    },
+    {
+      "name": "Virginia Beach SPCA",
+      "website_url": "https://vbspca.com/",
+      "phone": "757-427-0070",
+      "email": "info@vbspca.com",
+      "address_text": "3040 Holland Rd, Virginia Beach, VA 23453"
+    },
+    {
+      "name": "Portsmouth Humane Society",
+      "website_url": "https://portsmouthhumanesociety.org/",
+      "phone": "757-397-6004",
+      "email": "info@portsmouthhumanesociety.org",
+      "address_text": "4022 Seaboard Ct, Portsmouth, VA 23701"
+    },
+    {
+      "name": "Hope for Life Rescue",
+      "website_url": "https://www.hopeforliferescue.com/",
+      "phone": "757-491-4609",
+      "email": "hopeforliferescue@gmail.com",
+      "address_text": "610 Jack Rabbit Rd, Virginia Beach, VA 23451"
+    },
+    {
+      "name": "Coastal Virginia Dog Rescue",
+      "website_url": "https://www.covadogrescue.org/",
+      "phone": null,
+      "email": "covadogrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Chesapeake Cat Coalition",
+      "website_url": "https://www.chesapeakecatcoalition.org/",
+      "phone": "757-201-2091",
+      "email": "info@chesapeakecatcoalition.org",
+      "address_text": null
+    },
+    {
+      "name": "Billy the Kidden Rescue",
+      "website_url": "https://www.billythekiddenrescue.org/",
+      "phone": null,
+      "email": "info@billythekiddenrescue.org",
+      "address_text": null
+    },
+    {
+      "name": "Critters 4 U Rescue",
+      "website_url": "http://www.critters4urescue.org/",
+      "phone": "757-705-4684",
+      "email": "critters4urescue@gmail.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Chesapeake, VA",
+    "Lost and Found Pets Hampton Roads",
+    "Lost & Found Pets of Virginia Beach, Norfolk, Chesapeake, Portsmouth",
+    "Chesapeake, VA - Lost & Found Pets, Rehoming, and Sightings",
+    "Lost and Found Pets of Southside Hampton Roads",
+    "Lost and Found Pets of the 757",
+    "Hampton Roads Lost and Found Pets"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "ENG",
+    "province_slug": "england",
+    "city_name": "Nottingham",
+    "city_slug": "nottingham",
+    "canonical_path": "/united-kingdom/england/nottingham",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "Nottingham City Council Dog Control",
+      "website_url": "https://www.nottinghamcity.gov.uk/information-for-residents/public-protection/environmental-health/dog-control/lost-found-and-stray-dogs/",
+      "phone": "0115 915 2020",
+      "email": "environmental.health@nottinghamcity.gov.uk",
+      "address_text": "Loxley House, Station Street, Nottingham, NG2 3NG"
+    },
+    {
+      "name": "RSPCA Nottingham and Notts Branch",
+      "website_url": "https://www.rspca-nottinghamandnotts.org.uk/",
+      "phone": "0115 978 4965",
+      "email": "info@rspca-nottinghamandnotts.org.uk",
+      "address_text": "137 Radford Road, Hyson Green, Nottingham, NG7 5DU"
+    },
+    {
+      "name": "RSPCA Radcliffe Animal Centre",
+      "website_url": "https://www.rspca-radcliffe.org.uk/",
+      "phone": "0115 933 4505",
+      "email": "info@rspca-radcliffe.org.uk",
+      "address_text": "32 Radcliffe Road, Radcliffe on Trent, Nottingham, NG12 2EW"
+    },
+    {
+      "name": "Babbington Rescue",
+      "website_url": "https://www.babbingtonrescue.org.uk/",
+      "phone": "0115 932 4576",
+      "email": "babbingtonhall@aol.com",
+      "address_text": "Westview Lane, Babbington, Nottingham, NG16 2SS"
+    },
+    {
+      "name": "Cats Protection - Nottingham Adoption Centre",
+      "website_url": "https://www.cats.org.uk/nottingham",
+      "phone": "0115 938 6557",
+      "email": "nottingham@cats.org.uk",
+      "address_text": "80-88 Colwick Road, Nottingham, NG2 4AL"
+    },
+    {
+      "name": "Jerry Green Dog Rescue (Nottinghamshire)",
+      "website_url": "https://www.jerrygreendogs.org.uk/",
+      "phone": "01623 792886",
+      "email": "notts@jerrygreendogs.org.uk",
+      "address_text": "Warsop Lane, Blidworth, Nottinghamshire, NG21 0PG"
+    },
+    {
+      "name": "Millwood Cat Rescue",
+      "website_url": "https://www.millwoodcatrescue.org.uk/",
+      "phone": "0115 925 3213",
+      "email": "info@millwoodcatrescue.org.uk",
+      "address_text": "1 Millwood, Beeston, Nottingham, NG9 2RR"
+    },
+    {
+      "name": "Dogs Trust Loughborough",
+      "website_url": "https://www.dogstrust.org.uk/rehoming/our-centres/loughborough",
+      "phone": "0303 003 0000",
+      "email": "info@dogstrust.org.uk",
+      "address_text": "Hill Farm, Wide Lane, Wymeswold, Loughborough, LE12 6SE"
+    },
+    {
+      "name": "Broxtowe Borough Council Dog Warden",
+      "website_url": "https://www.broxtowe.gov.uk/for-you/environmental-health/dog-control/lost-and-stray-dogs/",
+      "phone": "0115 917 7777",
+      "email": "health@broxtowe.gov.uk",
+      "address_text": "Council Offices, Foster Avenue, Beeston, Nottingham, NG9 1AB"
+    },
+    {
+      "name": "Gedling Borough Council Dog Warden",
+      "website_url": "https://www.gedling.gov.uk/resident/pets-and-animals/straydogs/",
+      "phone": "0115 901 3901",
+      "email": "enquiries@gedling.gov.uk",
+      "address_text": "Civic Centre, Arnot Hill Park, Arnold, Nottingham, NG5 6LU"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets in Nottingham and Nottinghamshire",
+    "Nottinghamshire Lost and Found Pets",
+    "Lost and Found Dogs Nottinghamshire",
+    "Missing and Found Cats - Nottingham and Surrounding Areas",
+    "Lost & Found Pets - Beeston & Surrounding Areas",
+    "Arnold and Surrounding areas Lost and Found pets",
+    "Bulwell, Stockhill, Basford Lost and Found Pets",
+    "Hucknall, Watnall & Linby Lost and Found Pets"
+  ],
+  "social_groups": []
+}

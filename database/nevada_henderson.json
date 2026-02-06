@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NV",
+    "province_slug": "nevada",
+    "city_name": "Henderson",
+    "city_slug": "henderson",
+    "canonical_path": "/united-states/nevada/henderson",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Henderson Animal Care and Control",
+      "website_url": "https://www.cityofhenderson.com/government/departments/police/animal-control",
+      "phone": "702-267-4970",
+      "email": "animalcontrol@cityofhenderson.com",
+      "address_text": "300 E Galleria Dr, Henderson, NV 89011"
+    },
+    {
+      "name": "The Animal Foundation",
+      "website_url": "https://animalfoundation.com",
+      "phone": "702-384-3333",
+      "email": "lostandfound@animalfoundation.com",
+      "address_text": "655 N Mojave Rd, Las Vegas, NV 89101"
+    },
+    {
+      "name": "Nevada SPCA",
+      "website_url": "https://nevadaspca.org",
+      "phone": "702-873-7722",
+      "email": "info@nevadaspca.org",
+      "address_text": "5375 S Procyon St, Las Vegas, NV 89118"
+    },
+    {
+      "name": "Heaven Can Wait Animal Society",
+      "website_url": "https://heavencanwaitlv.org",
+      "phone": "702-227-5555",
+      "email": "info@heavencanwaitlv.org",
+      "address_text": "546 N Eastern Ave, Las Vegas, NV 89101"
+    },
+    {
+      "name": "Hearts Alive Village Las Vegas",
+      "website_url": "https://heartsalivevillage.org",
+      "phone": "702-870-0065",
+      "email": "info@heartsalivevillage.org",
+      "address_text": "1750 S Rainbow Blvd #4, Las Vegas, NV 89146"
+    },
+    {
+      "name": "A Home 4 Spot",
+      "website_url": "https://ahome4spot.com",
+      "phone": "702-239-7989",
+      "email": "ahome4spot@gmail.com",
+      "address_text": "7485 W Azure Dr, Las Vegas, NV 89130"
+    },
+    {
+      "name": "Homeward Bound Cat Adoptions",
+      "website_url": "https://homewardboundcats.org",
+      "phone": "702-463-9903",
+      "email": "info@homewardboundcats.org",
+      "address_text": "2675 E Flamingo Rd, Las Vegas, NV 89121"
+    },
+    {
+      "name": "Foreclosed Upon Pets, Inc.",
+      "website_url": "https://forecloseduponpets.org",
+      "phone": "702-272-0010",
+      "email": "info@fupi.org",
+      "address_text": "4675 W Teco Ave #225, Las Vegas, NV 89118"
+    },
+    {
+      "name": "Animal Help Alliance",
+      "website_url": "https://animalhelpalliance.org",
+      "phone": "702-332-1563",
+      "email": "info@animalhelpalliance.org",
+      "address_text": "PO Box 34105, Las Vegas, NV 89133"
+    },
+    {
+      "name": "Vegas Roots Rescue",
+      "website_url": "https://www.vegasrootsrescue.com",
+      "phone": "702-900-5034",
+      "email": "vegasrootsrescue@gmail.com",
+      "address_text": "PO Box 750100, Las Vegas, NV 89136"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Henderson",
+    "Lost and Found Pets of Las Vegas and Henderson NV",
+    "Missing & Found Pets of Southern Nevada",
+    "Henderson NV - Lost & Found Pets",
+    "Lost and Found Pets - Las Vegas / Henderson / North Las Vegas",
+    "Lost and Found Pets of Nevada",
+    "Henderson Lost and Found Pets Only",
+    "Lost and Found Dogs Henderson"
+  ],
+  "social_groups": []
+}

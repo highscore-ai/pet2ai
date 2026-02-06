@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "OR",
+    "province_slug": "oregon",
+    "city_name": "Portland",
+    "city_slug": "portland",
+    "canonical_path": "/united-states/oregon/portland",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Multnomah County Animal Services",
+      "website_url": "https://www.multcopets.org",
+      "phone": "503-988-7387",
+      "email": "animal.services@multco.us",
+      "address_text": "1700 W Historic Columbia River Hwy, Troutdale, OR 97060"
+    },
+    {
+      "name": "Oregon Humane Society",
+      "website_url": "https://www.oregonhumane.org",
+      "phone": "503-285-7722",
+      "email": "info@oregonhumane.org",
+      "address_text": "1067 NE Columbia Blvd, Portland, OR 97211"
+    },
+    {
+      "name": "Washington County Animal Services",
+      "website_url": "https://www.washingtoncountyor.gov/animal-services",
+      "phone": "503-846-7041",
+      "email": "animal_services@washingtoncountyor.gov",
+      "address_text": "1901 SE 24th Ave, Hillsboro, OR 97123"
+    },
+    {
+      "name": "Clackamas County Dog Services",
+      "website_url": "https://www.clackamas.us/dogs",
+      "phone": "503-655-8628",
+      "email": "dogshelter@clackamas.us",
+      "address_text": "13141 SE Highway 212, Clackamas, OR 97015"
+    },
+    {
+      "name": "The Pixie Project",
+      "website_url": "https://www.pixieproject.org",
+      "phone": "503-542-3432",
+      "email": "info@pixieproject.org",
+      "address_text": "510 NE Martin Luther King Jr Blvd, Portland, OR 97232"
+    },
+    {
+      "name": "Animal Aid",
+      "website_url": "https://www.animalaidpdx.org",
+      "phone": "503-292-6628",
+      "email": "contact@animalaidpdx.org",
+      "address_text": "5335 SW 42nd Ave, Portland, OR 97221"
+    },
+    {
+      "name": "Cat Adoption Team",
+      "website_url": "https://catadoptionteam.org",
+      "phone": "503-925-8903",
+      "email": "contactus@catadoptionteam.org",
+      "address_text": "14175 SW Galbreath Dr, Sherwood, OR 97140"
+    },
+    {
+      "name": "Family Dogs New Life Shelter",
+      "website_url": "https://www.familydogsnewlife.org",
+      "phone": "503-771-5596",
+      "email": "info@familydogsnewlife.org",
+      "address_text": "9101 SE Stanley Ave, Portland, OR 97206"
+    },
+    {
+      "name": "Oregon Friends of Shelter Animals (OFOSA)",
+      "website_url": "https://ofosa.org",
+      "phone": "503-747-7896",
+      "email": "info@ofosa.org",
+      "address_text": "1247 SE Tualatin Valley Hwy, Hillsboro, OR 97123"
+    },
+    {
+      "name": "Feral Cat Coalition of Oregon",
+      "website_url": "https://www.feralcats.com",
+      "phone": "503-797-2606",
+      "email": "info@feralcats.com",
+      "address_text": "4522 SW Water Ave, Portland, OR 97239"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Portland, Oregon",
+    "Lost Dogs of Oregon",
+    "Lost Cats of Portland, Oregon",
+    "PDX Lost and Found Pets",
+    "Lost and Found Pets of Portland, OR",
+    "Oregon Lost and Found Pets",
+    "Multnomah County Lost and Found Pets"
+  ],
+  "social_groups": []
+}

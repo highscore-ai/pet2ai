@@ -1,0 +1,93 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NY",
+    "province_slug": "new-york",
+    "city_name": "Yonkers",
+    "city_slug": "yonkers",
+    "canonical_path": "/united-states/new-york/yonkers",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Yonkers Animal Shelter",
+      "website_url": "https://www.yonkersny.gov/live/public-safety/animal-shelter",
+      "phone": "(914) 377-6730",
+      "email": "animal.shelter@yonkersny.gov",
+      "address_text": "1000 Ridge Hill Blvd, Yonkers, NY 10710"
+    },
+    {
+      "name": "SPCA Westchester",
+      "website_url": "https://spcawestchester.org/",
+      "phone": "(914) 941-2896",
+      "email": "info@spcawestchester.org",
+      "address_text": "590 North State Road, Briarcliff Manor, NY 10510"
+    },
+    {
+      "name": "Humane Society of Westchester",
+      "website_url": "https://humanesocietyofwestchester.org/",
+      "phone": "(914) 632-2925",
+      "email": "info@humanesocietyofwestchester.org",
+      "address_text": "70 Portman Road, New Rochelle, NY 10801"
+    },
+    {
+      "name": "Mount Vernon Animal Shelter",
+      "website_url": "https://www.cmvny.com/208/Animal-Shelter",
+      "phone": "(914) 665-2444",
+      "email": "animal-shelter@cmvny.com",
+      "address_text": "600 Garden Ave, Mount Vernon, NY 10550"
+    },
+    {
+      "name": "Animal Care Centers of NYC (ACC) - Bronx Admissions Center",
+      "website_url": "https://www.nycacc.org/",
+      "phone": "(212) 788-4000",
+      "email": "info@nycacc.org",
+      "address_text": "464 East Fordham Road, Bronx, NY 10458"
+    },
+    {
+      "name": "Paws Crossed Animal Rescue",
+      "website_url": "https://www.pawscrossedny.org/",
+      "phone": "(914) 372-7878",
+      "email": "info@pawscrossedny.org",
+      "address_text": "100 Warehouse Ln S, Elmsford, NY 10523"
+    },
+    {
+      "name": "Pet Rescue",
+      "website_url": "https://www.ny-petrescue.org/",
+      "phone": "(914) 834-6955",
+      "email": "info@ny-petrescue.org",
+      "address_text": "7 Harrison Dr, Larchmont, NY 10538"
+    },
+    {
+      "name": "Rock N' Rescue",
+      "website_url": "https://rocknrescue.org/",
+      "phone": "(914) 502-3101",
+      "email": "info@rocknrescue.org",
+      "address_text": "58 Pine St, South Salem, NY 10590"
+    },
+    {
+      "name": "Adopt-a-Dog",
+      "website_url": "https://adopt-a-dog.org/",
+      "phone": "(914) 273-5077",
+      "email": "info@adoptadog.org",
+      "address_text": "23 Cox Ave, Armonk, NY 10504"
+    },
+    {
+      "name": "SNARR Northeast",
+      "website_url": "https://snarrnortheast.org/",
+      "phone": "(914) 263-2396",
+      "email": "info@snarrnortheast.org",
+      "address_text": "PO Box 307, Brewster, NY 10509"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Westchester County, NY",
+    "Yonkers - Lost & Found Pets",
+    "Lost and Found Pets - Yonkers/Westchester/Bronx",
+    "Lost Dogs of Westchester County NY",
+    "Westchester County Lost and Found Pets",
+    "Lost and Found Pets of the Hudson Valley"
+  ],
+  "social_groups": []
+}

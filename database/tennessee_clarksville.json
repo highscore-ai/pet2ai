@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TN",
+    "province_slug": "tennessee",
+    "city_name": "Clarksville",
+    "city_slug": "clarksville",
+    "canonical_path": "/united-states/tennessee/clarksville",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Montgomery County Animal Care and Control",
+      "website_url": "https://mcgtn.org/animal-control",
+      "phone": "(931) 648-5750",
+      "email": "animalcontrol@mcgtn.net",
+      "address_text": "616 N Spring St, Clarksville, TN 37040"
+    },
+    {
+      "name": "Humane Society of Clarksville-Montgomery County",
+      "website_url": "https://clarksvillehumanesociety.org",
+      "phone": "(931) 648-8042",
+      "email": "info@clarksvillehumanesociety.org",
+      "address_text": "940 Tennessee Ave, Clarksville, TN 37040"
+    },
+    {
+      "name": "Cats Are Us",
+      "website_url": "https://catsareustn.org",
+      "phone": "(931) 503-0053",
+      "email": "catsareustn@gmail.com",
+      "address_text": "119 Providence Blvd, Clarksville, TN 37042"
+    },
+    {
+      "name": "Montgomery County Friends of the Shelter",
+      "website_url": "https://mcfots.org",
+      "phone": "(931) 648-5750",
+      "email": "mcfots@gmail.com",
+      "address_text": "PO Box 31221, Clarksville, TN 37040"
+    },
+    {
+      "name": "Kitt-Tails",
+      "website_url": "https://kitt-tails.org",
+      "phone": "(931) 444-1628",
+      "email": "kitt_tails@yahoo.com",
+      "address_text": "Clarksville, TN 37042"
+    },
+    {
+      "name": "Sagley's Biker Bully Rescue",
+      "website_url": "https://bikerbullyrescue.com",
+      "phone": "(931) 444-9333",
+      "email": "sagleysbikerbullyrescue@gmail.com",
+      "address_text": "741 Windermere Dr, Clarksville, TN 37043"
+    },
+    {
+      "name": "Screaming Eagle Animal Rescue",
+      "website_url": "https://screamingeagleanimalrescue.org",
+      "phone": "(931) 237-6745",
+      "email": "screamingeagleanimalrescue@gmail.com",
+      "address_text": "2335 Tiny Town Rd, Clarksville, TN 37042"
+    },
+    {
+      "name": "Proverbs 12:10 Animal Rescue",
+      "website_url": "https://www.proverbs1210rescue.org",
+      "phone": "(615) 302-3112",
+      "email": "info@proverbs1210rescue.org",
+      "address_text": "PO Box 210830, Nashville, TN 37221"
+    },
+    {
+      "name": "Sarah's Sanctuary",
+      "website_url": "https://sarahssanctuary.org",
+      "phone": "(931) 237-7756",
+      "email": "sarahssanctuaryclarksville@gmail.com",
+      "address_text": "Clarksville, TN 37042"
+    },
+    {
+      "name": "Finders Keepers Cat Rescue",
+      "website_url": "https://finderskeeperscatrescue.com",
+      "phone": "(931) 449-0639",
+      "email": "finderskeeperscatrescue@gmail.com",
+      "address_text": "Clarksville, TN 37042"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Clarksville TN",
+    "Lost and Found Pets Clarksville, TN (Fort Campbell)",
+    "Missing Pets of Clarksville, TN",
+    "Fort Campbell/Clarksville Area Lost & Found Pets",
+    "Clarksville & Montgomery County TN Lost and Found Pets",
+    "Clarksville TN - Lost and Found Pets",
+    "Sango/Clarksville TN Lost & Found Pets",
+    "Lost & Found Pets Clarksville TN / Ft Campbell KY"
+  ],
+  "social_groups": []
+}

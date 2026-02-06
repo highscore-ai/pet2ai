@@ -1,0 +1,93 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "SK",
+    "province_slug": "saskatchewan",
+    "city_name": "Regina",
+    "city_slug": "regina",
+    "canonical_path": "/canada/saskatchewan/regina",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Regina Humane Society",
+      "website_url": "https://reginahumanesociety.ca/",
+      "phone": "306-543-6363",
+      "email": "info@reginahumane.ca",
+      "address_text": "4900 Parliament Ave, Regina, SK S4S 7A1"
+    },
+    {
+      "name": "Bright Eyes Dog Rescue",
+      "website_url": "https://www.bedr.ca/",
+      "phone": null,
+      "email": "info@bedr.ca",
+      "address_text": "PO Box 31053, Regina, SK S4R 8R6"
+    },
+    {
+      "name": "Lucky Paws Dog Rescue",
+      "website_url": "https://luckypawsdogrescue.ca/",
+      "phone": null,
+      "email": "luckypawsdogrescue@gmail.com",
+      "address_text": "Regina, SK"
+    },
+    {
+      "name": "CC RezQs Regina",
+      "website_url": "https://www.ccrezqs.com/",
+      "phone": null,
+      "email": "ccrezqs@gmail.com",
+      "address_text": "Regina, SK"
+    },
+    {
+      "name": "Regina Cat Rescue",
+      "website_url": "https://www.reginacatrescue.com/",
+      "phone": null,
+      "email": "info@reginacatrescue.com",
+      "address_text": "PO Box 33066, Cathedral PO, Regina, SK S4T 7X2"
+    },
+    {
+      "name": "Prairie Sky Dog Rescue",
+      "website_url": "https://www.prairieskydogrescue.ca/",
+      "phone": null,
+      "email": "prairieskydogrescue@gmail.com",
+      "address_text": "Regina, SK"
+    },
+    {
+      "name": "Hope Lives Here Animal Rescue Society",
+      "website_url": "https://www.hopeliveshere.ca/",
+      "phone": null,
+      "email": "hopeliveshererescue@gmail.com",
+      "address_text": "Regina, SK"
+    },
+    {
+      "name": "Size Small Dog Rescue",
+      "website_url": "https://www.sizesmalldogrescue.com/",
+      "phone": null,
+      "email": "sizesmalldogrescue@gmail.com",
+      "address_text": "Regina, SK"
+    },
+    {
+      "name": "Pawsitive Communities",
+      "website_url": "https://www.pawsitivecommunities.com/",
+      "phone": null,
+      "email": "pawsitivecommunities@gmail.com",
+      "address_text": "Regina, SK"
+    },
+    {
+      "name": "People for Animals of Regina",
+      "website_url": "https://www.peopleforanimals.ca/",
+      "phone": null,
+      "email": "pfa@peopleforanimals.ca",
+      "address_text": "PO Box 33022, Cathedral PO, Regina, SK S4T 7X2"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Regina, SK",
+    "Regina Lost and Found Pets",
+    "Regina and Area Lost and Found Pets",
+    "Missing & Found Pets of Regina and Area",
+    "Lost/Found Dogs and Cats Regina",
+    "Lost and Found Pets Regina and Surrounding Areas"
+  ],
+  "social_groups": []
+}

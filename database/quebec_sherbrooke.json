@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "QC",
+    "province_slug": "quebec",
+    "city_name": "Sherbrooke",
+    "city_slug": "sherbrooke",
+    "canonical_path": "/canada/quebec/sherbrooke",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "SPA de l'Estrie",
+      "website_url": "https://spaestrie.qc.ca/",
+      "phone": "819-821-4727",
+      "email": "info@spaestrie.qc.ca",
+      "address_text": "1133 Rue de la Fédération, Sherbrooke, QC J1E 3Y8"
+    },
+    {
+      "name": "Mouvement Chats Errants",
+      "website_url": "https://mouvementchatserrants.org/",
+      "phone": "819-943-4424",
+      "email": "info@mouvementchatserrants.org",
+      "address_text": "1435 Rue King O, Sherbrooke, QC J1J 2B8"
+    },
+    {
+      "name": "Refuge des Sans-Voix",
+      "website_url": "https://refugedessansvoix.com/",
+      "phone": "819-823-3057",
+      "email": "refugedessansvoix@hotmail.com",
+      "address_text": "4200 QC-112, Ascot Corner, QC J1H 5H1"
+    },
+    {
+      "name": "Casca",
+      "website_url": "https://cascaestrie.com/",
+      "phone": null,
+      "email": "info@cascaestrie.com",
+      "address_text": "C.P. 331, Succ. Lennoxville, Sherbrooke, QC J1M 1Z5"
+    },
+    {
+      "name": "Hélène aux Pattes",
+      "website_url": "https://heleneauxpattes.org/",
+      "phone": "819-578-1896",
+      "email": "heleneauxpattes@gmail.com",
+      "address_text": "1255 Rue de la Sainte-Famille, Sherbrooke, QC J1E 1G5"
+    },
+    {
+      "name": "Auberge Zen pour Animaux",
+      "website_url": "https://aubergezen.com/",
+      "phone": "819-446-2101",
+      "email": "info@aubergezen.com",
+      "address_text": "2101 Chemin de la Rivière, Saint-Denis-de-Brompton, QC J0B 2P0"
+    },
+    {
+      "name": "Une Dernière Chance",
+      "website_url": "https://unedernierechance.org/",
+      "phone": null,
+      "email": "unedernierechance@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Fondation Caramel",
+      "website_url": "https://fondationcaramel.com/",
+      "phone": "819-843-3000",
+      "email": "info@fondationcaramel.com",
+      "address_text": "1653 Chemin Alfred-Desrochers, Magog, QC J1X 3W4"
+    },
+    {
+      "name": "Les Fidèles Moustaches",
+      "website_url": "https://lesfidelesmoustaches.com/",
+      "phone": "450-545-1313",
+      "email": "refugelesfidelesmoustaches@gmail.com",
+      "address_text": "33 Route 235, Saint-Pie, QC J0H 1W0"
+    },
+    {
+      "name": "Chiens de traineau en détresse",
+      "website_url": "https://chiensdetraineauendetresse.com/",
+      "phone": "450-438-4107",
+      "email": "info@chiensdetraineauendetresse.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Animaux perdus/trouvés Sherbrooke et les environs",
+    "CHIENS ET CHATS PERDUS/TROUVÉS EN ESTRIE",
+    "Animaux perdus et trouvés - Sherbrooke",
+    "Animaux Perdus & Trouvés - Sherbrooke & Cantons-de-l'Est",
+    "SPA de l'Estrie - Signalements et entraide",
+    "Chiens perdus / trouvés (Estrie)",
+    "Animaux égarés/trouvés - Estrie",
+    "Trouvé ou perdu - Animaux - Sherbrooke/Estrie"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,96 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "ON",
+    "province_slug": "ontario",
+    "city_name": "Richmond Hill",
+    "city_slug": "richmond-hill",
+    "canonical_path": "/canada/ontario/richmond-hill",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Vaughan Animal Services",
+      "website_url": "https://www.vaughan.ca/residential/animal-services",
+      "phone": "905-832-2281",
+      "email": "animal.services@vaughan.ca",
+      "address_text": "70 Torgate Drive, Vaughan, ON L4L 1G5"
+    },
+    {
+      "name": "City of Richmond Hill Animal Services",
+      "website_url": "https://www.richmondhill.ca/en/find-or-learn-about/animal-services.aspx",
+      "phone": "905-771-8800",
+      "email": "access@richmondhill.ca",
+      "address_text": "225 East Beaver Creek Road, Richmond Hill, ON L4B 3P4"
+    },
+    {
+      "name": "Ontario SPCA York Region Animal Centre",
+      "website_url": "https://ontariospca.ca/yorkregion/",
+      "phone": "905-898-7122",
+      "email": "yorkregion@ontariospca.ca",
+      "address_text": "16586 Woodbine Ave, Stouffville, ON L4A 2W3"
+    },
+    {
+      "name": "Toronto Humane Society",
+      "website_url": "https://www.torontohumanesociety.com",
+      "phone": "416-392-2273",
+      "email": "info@torontohumanesociety.com",
+      "address_text": "11 River Street, Toronto, ON M5A 4C2"
+    },
+    {
+      "name": "North Toronto Cat Rescue",
+      "website_url": "https://www.northtorontocatrescue.com",
+      "phone": "905-940-2287",
+      "email": "info@northtorontocatrescue.com",
+      "address_text": "145 King Rd Unit 2A, Richmond Hill, ON L4E 2W1"
+    },
+    {
+      "name": "SAINT Cats Rescue and Adoption",
+      "website_url": "https://www.saintcats.ca",
+      "phone": null,
+      "email": "info@saintcats.ca",
+      "address_text": "Richmond Hill, ON"
+    },
+    {
+      "name": "Just Paws Animal Rescue",
+      "website_url": "https://www.justpaws.ca",
+      "phone": null,
+      "email": "info@justpaws.ca",
+      "address_text": "P.O. Box 92053, 2900 Steeles Ave. E., Thornhill, ON L3T 3R1"
+    },
+    {
+      "name": "Golden Rescue",
+      "website_url": "https://www.goldenrescue.ca",
+      "phone": "416-657-2445",
+      "email": "board@goldenrescue.ca",
+      "address_text": "P.O. Box 31026, Barrie, ON L4N 0B3"
+    },
+    {
+      "name": "Speaking of Dogs Rescue",
+      "website_url": "https://www.speakingofdogs.com",
+      "phone": "705-444-7637",
+      "email": "info@speakingofdogs.com",
+      "address_text": "P.O. Box 203, Stn Main, Collingwood, ON L9Y 3Z5"
+    },
+    {
+      "name": "Save Me Dog Rescue",
+      "website_url": "https://savemedogrescue.ca",
+      "phone": null,
+      "email": "info@savemedogrescue.ca",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Richmond Hill, Ontario",
+    "Lost & Found Pets - Richmond Hill, Aurora, King & Oak Ridges",
+    "York Region Lost and Found Pets",
+    "Lost and Found Pets Toronto & GTA",
+    "Helping Lost Pets Ontario",
+    "Lost Dogs Ontario",
+    "Lost Cats Ontario",
+    "Missing Pets York Region",
+    "Lost and Found Pets - Markham, Richmond Hill, Vaughan"
+  ],
+  "social_groups": []
+}

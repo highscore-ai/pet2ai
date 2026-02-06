@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Fremont",
+    "city_slug": "fremont",
+    "canonical_path": "/united-states/california/fremont",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Fremont Animal Services (Tri-City Animal Shelter)",
+      "website_url": "https://www.fremont.gov/government/departments/police/animal-services",
+      "phone": "(510) 790-6640",
+      "email": "animalservices@fremont.gov",
+      "address_text": "1950 Stevenson Blvd, Fremont, CA 94538"
+    },
+    {
+      "name": "Ohlone Humane Society",
+      "website_url": "https://ohlonehumanesociety.org",
+      "phone": "(510) 792-4587",
+      "email": "info@ohlonehumanesociety.org",
+      "address_text": "39120 Argonaut Way, #108, Fremont, CA 94538"
+    },
+    {
+      "name": "Furry Friends Rescue",
+      "website_url": "https://www.furryfriendsrescue.org",
+      "phone": "(510) 794-4703",
+      "email": "info@furryfriendsrescue.org",
+      "address_text": "PO Box 7064, Fremont, CA 94537"
+    },
+    {
+      "name": "Humane Society Silicon Valley",
+      "website_url": "https://www.hssv.org",
+      "phone": "(408) 262-2133",
+      "email": "info@hssv.org",
+      "address_text": "901 Ames Ave, Milpitas, CA 95035"
+    },
+    {
+      "name": "East Bay SPCA",
+      "website_url": "https://eastbayspca.org",
+      "phone": "(925) 479-9670",
+      "email": "info@eastbayspca.org",
+      "address_text": "4651 Gleason Dr, Dublin, CA 94568"
+    },
+    {
+      "name": "Hayward Animal Services",
+      "website_url": "https://www.hayward-ca.gov/police-department/animal-services",
+      "phone": "(510) 293-7200",
+      "email": "hayward.animalshelter@hayward-ca.gov",
+      "address_text": "16 Barnes Ct, Hayward, CA 94544"
+    },
+    {
+      "name": "Valley Humane Society",
+      "website_url": "https://valleyhumane.org",
+      "phone": "(925) 426-8656",
+      "email": "info@valleyhumane.org",
+      "address_text": "3670 Nevada St, Pleasanton, CA 94566"
+    },
+    {
+      "name": "Nike Animal Rescue Foundation",
+      "website_url": "https://www.narfrescue.org",
+      "phone": "(408) 224-6273",
+      "email": "info@narfrescue.org",
+      "address_text": "PO Box 54101, San Jose, CA 95154"
+    },
+    {
+      "name": "Bay Area German Shepherd Rescue",
+      "website_url": "https://www.bayareagsr.org",
+      "phone": "(415) 578-4333",
+      "email": "info@bayareagsr.org",
+      "address_text": "PO Box 3121, San Ramon, CA 94583"
+    },
+    {
+      "name": "Underdog Animal Rescue",
+      "website_url": "https://www.underdogca.com",
+      "phone": "(925) 304-4532",
+      "email": "info@underdogca.com",
+      "address_text": "PO Box 422, Walnut Creek, CA 94597"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Fremont, CA",
+    "Fremont/Union City/Newark Lost and Found Pets",
+    "Tri-City Lost and Found Pets",
+    "Lost & Found Pets of Alameda County",
+    "East Bay Lost and Found Pets",
+    "Lost and Found Pets - San Francisco Bay Area",
+    "Fremont Lost & Found Pets",
+    "Lost and Found Pets Hayward/Fremont/Union City"
+  ],
+  "social_groups": []
+}

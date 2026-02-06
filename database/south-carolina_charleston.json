@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "SC",
+    "province_slug": "south-carolina",
+    "city_name": "Charleston",
+    "city_slug": "charleston",
+    "canonical_path": "/united-states/south-carolina/charleston",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Charleston Animal Society",
+      "website_url": "https://charlestonanimalsociety.org",
+      "phone": "(843) 747-4849",
+      "email": "info@charlestonanimalsociety.org",
+      "address_text": "2455 Remount Rd, North Charleston, SC 29406"
+    },
+    {
+      "name": "City of Charleston Animal Control",
+      "website_url": "https://www.charleston-sc.gov/245/Animal-Control",
+      "phone": "(843) 720-3915",
+      "email": null,
+      "address_text": "180 Lockwood Blvd, Charleston, SC 29403"
+    },
+    {
+      "name": "Pet Helpers",
+      "website_url": "https://pethelpers.org",
+      "phone": "(843) 795-1110",
+      "email": "office@pethelpers.org",
+      "address_text": "1447 Folly Rd, Charleston, SC 29412"
+    },
+    {
+      "name": "Berkeley Animal Center",
+      "website_url": "https://animalcenter.berkeleycountysc.gov",
+      "phone": "(843) 719-5050",
+      "email": "animalcenter@berkeleycountysc.gov",
+      "address_text": "1312 West Main Street, Moncks Corner, SC 29461"
+    },
+    {
+      "name": "Dorchester Paws",
+      "website_url": "https://dorchesterpaws.org",
+      "phone": "(843) 871-3820",
+      "email": "info@dorchesterpaws.org",
+      "address_text": "136 Four Paws Ln, Summerville, SC 29483"
+    },
+    {
+      "name": "Hallie Hill Animal Sanctuary",
+      "website_url": "https://www.halliehill.com",
+      "phone": "(843) 889-3778",
+      "email": "info@halliehill.com",
+      "address_text": "5604 Hallie Hill Ln, Hollywood, SC 29449"
+    },
+    {
+      "name": "Carolina Coonhound Rescue",
+      "website_url": "https://www.carolinacoonhoundrescue.com",
+      "phone": "(843) 324-4050",
+      "email": "carolinacoonhound@gmail.com",
+      "address_text": "P.O. Box 80091, Charleston, SC 29416"
+    },
+    {
+      "name": "Lowcountry Lab Rescue",
+      "website_url": "https://www.lowcountrylabrescue.org",
+      "phone": null,
+      "email": "info@lowcountrylabrescue.org",
+      "address_text": "P.O. Box 80418, Charleston, SC 29416"
+    },
+    {
+      "name": "Eunoia Rescue",
+      "website_url": "https://www.eunoiarescue.org",
+      "phone": null,
+      "email": "eunoiarescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Charleston Hopeful Tails",
+      "website_url": "https://www.charlestonhopefultails.org",
+      "phone": null,
+      "email": "charlestonhopefultails@gmail.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Charleston, SC",
+    "Lost and Found Pets - Charleston, SC & Surrounding Areas",
+    "Lost and Found Pets Charleston County SC",
+    "Lost & Found Pets of Summerville/Ladson/Charleston",
+    "Mount Pleasant Lost and Found Pets",
+    "James Island Lost and Found Pets",
+    "North Charleston Lost and Found Pets",
+    "Berkeley County, SC - Lost & Found Pets"
+  ],
+  "social_groups": []
+}

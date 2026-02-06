@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "ON",
+    "province_slug": "ontario",
+    "city_name": "London",
+    "city_slug": "london",
+    "canonical_path": "/canada/ontario/london",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "London Animal Care Centre",
+      "website_url": "https://www.accondon.ca",
+      "phone": "519-685-1330",
+      "email": "info@accondon.ca",
+      "address_text": "121 Pine Valley Blvd, London, ON N6K 3T6"
+    },
+    {
+      "name": "Humane Society London & Middlesex",
+      "website_url": "https://www.hslm.ca",
+      "phone": "519-451-0630",
+      "email": "info@hslm.ca",
+      "address_text": "1414 Dundas St, London, ON N5W 3B9"
+    },
+    {
+      "name": "Animal Outreach Love",
+      "website_url": "http://www.animaloutreach.ca",
+      "phone": "519-641-1188",
+      "email": "animaloutreach@hotmail.com",
+      "address_text": "1157 Gainsborough Rd, London, ON N6H 5L5"
+    },
+    {
+      "name": "ARF Ontario (Animal Rescue Foundation)",
+      "website_url": "https://arfontario.com",
+      "phone": "519-472-3580",
+      "email": "arfontario@gmail.com",
+      "address_text": "PO Box 24041, London, ON N6H 5C4"
+    },
+    {
+      "name": "London Area Right to Rescue",
+      "website_url": "https://londonrighttorescue.com",
+      "phone": "519-204-7476",
+      "email": "londonrighttorescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Paws United Dog Rescue",
+      "website_url": "https://pawsuniteddogrescue.com",
+      "phone": null,
+      "email": "pawsunited@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Catty Shack",
+      "website_url": "https://www.cattyshack.ca",
+      "phone": "519-641-2287",
+      "email": "info@cattyshack.ca",
+      "address_text": null
+    },
+    {
+      "name": "London's Faithful Friends",
+      "website_url": "https://londonsfaithfulfriends.com",
+      "phone": null,
+      "email": "londonsfaithfulfriends@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Helping Paws Rescue",
+      "website_url": "http://www.helpingpawsrescue.ca",
+      "phone": null,
+      "email": "helpingpawsrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Save Me Dog Rescue",
+      "website_url": "https://savemedogrescue.ca",
+      "phone": null,
+      "email": "info@savemedogrescue.ca",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of London, Ontario",
+    "London Ontario Lost & Found Pets",
+    "Lost & Found Pets of London & Area",
+    "Middlesex/London Lost and Found Pets",
+    "London, Ontario Lost and Found Cats",
+    "Missing and Found Pets London Ontario",
+    "Lost Pets - London, Ontario",
+    "Lost and Found Pets - St. Thomas & London & surrounding area"
+  ],
+  "social_groups": []
+}

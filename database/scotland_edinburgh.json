@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "SCT",
+    "province_slug": "scotland",
+    "city_name": "Edinburgh",
+    "city_slug": "edinburgh",
+    "canonical_path": "/united-kingdom/scotland/edinburgh",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "City of Edinburgh Council (Stray Dogs)",
+      "website_url": "https://www.edinburgh.gov.uk/lost-pets-stray-dogs",
+      "phone": "0131 200 2000",
+      "email": "environmentalhealth@edinburgh.gov.uk",
+      "address_text": "City Chambers, High Street, Edinburgh EH1 1YJ"
+    },
+    {
+      "name": "Scottish SPCA (Edinburgh and Lothians Animal Rescue and Rehoming Centre)",
+      "website_url": "https://www.scottishspca.org/",
+      "phone": "03000 999 999",
+      "email": "info@scottishspca.org",
+      "address_text": "Mansfield Road, Balerno EH14 7JJ"
+    },
+    {
+      "name": "Edinburgh Dog and Cat Home",
+      "website_url": "https://edch.org.uk/",
+      "phone": "0131 669 5331",
+      "email": "info@edch.org.uk",
+      "address_text": "26 Seafield Road East, Edinburgh EH15 1EH"
+    },
+    {
+      "name": "Dogs Trust West Calder",
+      "website_url": "https://www.dogstrust.org.uk/rehoming/our-centres/west-calder",
+      "phone": "01506 873459",
+      "email": "info@dogstrust.org.uk",
+      "address_text": "Braidwood, West Calder EH55 8LH"
+    },
+    {
+      "name": "Lothian Cat Rescue",
+      "website_url": "https://www.lothiancatrescue.org/",
+      "phone": "01875 821002",
+      "email": "lothiancatrescue@hotmail.com",
+      "address_text": "Brewlands Cottages, Cockpen Road, Bonnyrigg EH19 3JH"
+    },
+    {
+      "name": "Cats Protection - Edinburgh District Branch",
+      "website_url": "https://www.cats.org.uk/edinburgh",
+      "phone": "0131 663 9232",
+      "email": "enquiries@edinburgh.cats.org.uk",
+      "address_text": "PO Box 28723, Edinburgh EH15 3WD"
+    },
+    {
+      "name": "Boxer Rescue Scotland",
+      "website_url": "https://www.boxerrescuescotland.com/",
+      "phone": "0131 445 1373",
+      "email": "info@boxerrescuescotland.com",
+      "address_text": "59 Frogston Terrace, Edinburgh EH10 7AD"
+    },
+    {
+      "name": "Sunny Harbour Cat & Kitten Rescue",
+      "website_url": "https://www.sunnyharbour.org.uk/",
+      "phone": "0300 330 1412",
+      "email": "info@sunnyharbour.org.uk",
+      "address_text": "18 South Woodside, Glenrothes KY6 2QN"
+    },
+    {
+      "name": "Scottish Greyhound Sanctuary",
+      "website_url": "https://www.scottishgreyhoundsanctuary.org/",
+      "phone": "0844 581 0015",
+      "email": "info@scottishgreyhoundsanctuary.org",
+      "address_text": null
+    },
+    {
+      "name": "Missing Pets Scotland",
+      "website_url": "https://missingpetsscotland.org.uk/",
+      "phone": "07412 110196",
+      "email": "info@missingpetsscotland.org.uk",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost & Found Pets Edinburgh",
+    "Lost and Found Pets in Edinburgh and the Lothians",
+    "Edinburgh Cat Search and Rescue",
+    "Lost Dogs Scotland",
+    "Missing Pets Scotland",
+    "Edinburgh & Lothians Lost and Found Pets",
+    "Lost & Found Pets Edinburgh & Surrounding Areas",
+    "Missing Cats Scotland"
+  ],
+  "social_groups": []
+}

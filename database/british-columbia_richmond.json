@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "BC",
+    "province_slug": "british-columbia",
+    "city_name": "Richmond",
+    "city_slug": "richmond",
+    "canonical_path": "/canada/british-columbia/richmond",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "BC SPCA Richmond Community Animal Centre",
+      "website_url": "https://spca.bc.ca/locations/richmond/",
+      "phone": "604-709-4668",
+      "email": "richmond@spca.bc.ca",
+      "address_text": "12071 No. 5 Road, Richmond, BC V7A 4E9"
+    },
+    {
+      "name": "BC SPCA (Provincial Headquarters)",
+      "website_url": "https://spca.bc.ca/",
+      "phone": "604-681-7271",
+      "email": "info@spca.bc.ca",
+      "address_text": "1245 East 7th Avenue, Vancouver, BC V5T 1R1"
+    },
+    {
+      "name": "Regional Animal Protection Society (RAPS)",
+      "website_url": "https://www.rapsbc.com/",
+      "phone": "604-275-2036",
+      "email": "info@rapsbc.com",
+      "address_text": "3380 No. 6 Road, Richmond, BC V6V 1P5"
+    },
+    {
+      "name": "VOKRA (Vancouver Orphan Kitten Rescue Association)",
+      "website_url": "https://www.vokra.ca/",
+      "phone": "604-731-2913",
+      "email": "info@vokra.ca",
+      "address_text": "2028 Wall St, Vancouver, BC V5L 1B1"
+    },
+    {
+      "name": "Loved at Last Dog Rescue",
+      "website_url": "https://www.lovedatlastdogrescue.ca/",
+      "phone": null,
+      "email": "info@lovedatlastdogrescue.ca",
+      "address_text": "Vancouver, BC"
+    },
+    {
+      "name": "Cat Therapy & Rescue Society",
+      "website_url": "https://cattherapyandrescue.com/",
+      "phone": "604-219-5838",
+      "email": "info@cattherapyandrescue.com",
+      "address_text": "Vancouver, BC"
+    },
+    {
+      "name": "Straight Outta Rescue Society",
+      "website_url": "https://www.straightouttarescuesociety.ca/",
+      "phone": null,
+      "email": "info@straightouttarescuesociety.ca",
+      "address_text": "Vancouver, BC"
+    },
+    {
+      "name": "Cross Our Paws Rescue",
+      "website_url": "https://crossourpaws.com/",
+      "phone": null,
+      "email": "info@crossourpaws.com",
+      "address_text": "North Vancouver, BC"
+    },
+    {
+      "name": "Paws for Hope Animal Foundation",
+      "website_url": "https://www.pawsforhope.org/",
+      "phone": "604-396-9297",
+      "email": "info@pawsforhope.org",
+      "address_text": "PO Box 44026, Burnaby, BC V5B 4Y2"
+    },
+    {
+      "name": "Vancouver Humane Society",
+      "website_url": "https://vancouverhumanesociety.bc.ca/",
+      "phone": "604-266-9744",
+      "email": "info@vancouverhumanesociety.bc.ca",
+      "address_text": "303 – 1212 West Broadway, Vancouver, BC V6H 3V1"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Richmond BC",
+    "Missing Pets in Richmond BC",
+    "Vancouver & Lower Mainland Lost and Found Pets",
+    "RAPS - Lost and Found",
+    "BC SPCA Richmond Community Animal Centre",
+    "Lost and Found Pets BC",
+    "Richmond Pets - Lost, Found & Sightings",
+    "Lower Mainland Lost & Found Pets"
+  ],
+  "social_groups": []
+}

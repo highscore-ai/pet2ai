@@ -1,0 +1,93 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "ON",
+    "province_slug": "ontario",
+    "city_name": "Windsor",
+    "city_slug": "windsor",
+    "canonical_path": "/canada/ontario/windsor",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Windsor/Essex County Humane Society",
+      "website_url": "https://windsorhumane.org/",
+      "phone": "519-966-5751",
+      "email": "lostandfound@windsorhumane.org",
+      "address_text": "1375 Provincial Rd, Windsor, ON N8W 5V8"
+    },
+    {
+      "name": "Heart-Print Rescue",
+      "website_url": "https://heartprintrescue.ca/",
+      "phone": null,
+      "email": "heartprintrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "TLC Animal Aid",
+      "website_url": "https://tlcanimalaid.org/",
+      "phone": null,
+      "email": "tlcanimalaid@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Dirty Paws Dog Rescue",
+      "website_url": "https://www.dirtypawsdogrescue.com/",
+      "phone": null,
+      "email": "dirtypawsdogrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Windsor Homes for Senior Dogs",
+      "website_url": "https://www.whsd.ca/",
+      "phone": null,
+      "email": "windsorhomesforseniordogs@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Furry Friends Sanctuary",
+      "website_url": "https://furryfriendssanctuary.ca/",
+      "phone": null,
+      "email": "furryfriendssanctuary@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Essex County K9 Rescue",
+      "website_url": "http://www.essexcountyk9rescue.com/",
+      "phone": null,
+      "email": "eck9rescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Kittenaide",
+      "website_url": "https://kittenaide.com/",
+      "phone": null,
+      "email": "kittenaide@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Mooselodge Cat Rescue",
+      "website_url": "https://mooselodgecatrescue.com/",
+      "phone": null,
+      "email": "mooselodgecatrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Second Chance Ministries Animal Rescue",
+      "website_url": "https://secondchanceministries.ca/",
+      "phone": "519-737-1111",
+      "email": "scmar@live.ca",
+      "address_text": "4850 Howard Ave, Oldcastle, ON N9G 0C3"
+    }
+  ],
+  "facebook_groups": [
+    "Windsor/Essex County Lost and Found Pets",
+    "Lost and Found Pets Windsor Ontario",
+    "Lost and Found Cats of Windsor & Essex County",
+    "Lost and Found Dogs of Windsor-Essex",
+    "Windsor, Ontario Lost & Found Pets",
+    "Lost and Found Pets - Windsor/Essex and Surrounding Areas"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NC",
+    "province_slug": "north-carolina",
+    "city_name": "Greensboro",
+    "city_slug": "greensboro",
+    "canonical_path": "/united-states/north-carolina/greensboro",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Guilford County Animal Services",
+      "website_url": "https://www.guilfordcountync.gov/our-county/animal-services",
+      "phone": "(336) 641-3400",
+      "email": "GCASInfo@guilfordcountync.gov",
+      "address_text": "980 Guilford College Road, Greensboro, NC 27409"
+    },
+    {
+      "name": "SPCA of the Triad",
+      "website_url": "https://www.triadspca.org/",
+      "phone": "(336) 375-3222",
+      "email": "spca@triadspca.org",
+      "address_text": "3163 Hines Chapel Road, Greensboro, NC 27405"
+    },
+    {
+      "name": "Humane Society of the Piedmont",
+      "website_url": "https://www.hspiedmont.org/",
+      "phone": "(336) 299-3060",
+      "email": "info@hspiedmont.org",
+      "address_text": "4527 West Wendover Ave, Greensboro, NC 27409"
+    },
+    {
+      "name": "Red Dog Farm Animal Rescue Network",
+      "website_url": "https://reddogfarm.com/",
+      "phone": "(336) 288-7006",
+      "email": "info@reddogfarm.com",
+      "address_text": "8648 Red Dog Ln, Stokesdale, NC 27357"
+    },
+    {
+      "name": "Juliet's House Animal Rescue",
+      "website_url": "https://www.julietshouse.org/",
+      "phone": "(336) 763-3634",
+      "email": "julietshouseanimalrescue@gmail.com",
+      "address_text": "1111 Monticello St, Greensboro, NC 27410"
+    },
+    {
+      "name": "Triad Independent Cat Rescue",
+      "website_url": "https://www.triadcat.org/",
+      "phone": "(336) 549-5129",
+      "email": "triadcat@yahoo.com",
+      "address_text": "2405 Cottage Place, Greensboro, NC 27455"
+    },
+    {
+      "name": "Animal Rescue and Outreach of the Triad",
+      "website_url": "https://www.arotrescue.org/",
+      "phone": "(336) 279-3171",
+      "email": "arotrescuenc@gmail.com",
+      "address_text": "PO Box 1133, Greensboro, NC 27402"
+    },
+    {
+      "name": "Merit Pit Bull Foundation",
+      "website_url": "https://www.meritpitbullfoundation.com/",
+      "phone": "(336) 618-7488",
+      "email": "info@mpbf.org",
+      "address_text": "PO Box 10744, Greensboro, NC 27404"
+    },
+    {
+      "name": "Loving Pet Project NC",
+      "website_url": "http://www.lovingpetinnadoptions.org/",
+      "phone": "(336) 393-0000",
+      "email": "petprojectnc@gmail.com",
+      "address_text": "1589 Skeet Club Rd, High Point, NC 27265"
+    },
+    {
+      "name": "Ruff Love Rescue",
+      "website_url": "https://www.ruffloverescue.com/",
+      "phone": "(336) 303-0294",
+      "email": "ruffloverescue@gmail.com",
+      "address_text": "PO Box 2013, Thomasville, NC 27361"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Guilford County NC",
+    "Greensboro/Guilford County NC Lost and Found Pets",
+    "GCAS Pet Detective",
+    "Lost and Found Pets - Greensboro, NC and Surrounding Areas",
+    "Lost & Found Pets of High Point / Greensboro NC",
+    "Lost and Found Pets of the Triad",
+    "Greensboro NC - Lost & Found Pets",
+    "Piedmont Triad Lost and Found Pets"
+  ],
+  "social_groups": []
+}

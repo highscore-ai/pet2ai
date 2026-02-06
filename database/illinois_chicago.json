@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "IL",
+    "province_slug": "illinois",
+    "city_name": "Chicago",
+    "city_slug": "chicago",
+    "canonical_path": "/united-states/illinois/chicago",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Chicago Animal Care and Control",
+      "website_url": "https://www.chicago.gov/city/en/depts/cacc.html",
+      "phone": "312-747-1406",
+      "email": "CACC@cityofchicago.org",
+      "address_text": "2741 S Western Ave, Chicago, IL 60608"
+    },
+    {
+      "name": "The Anti-Cruelty Society",
+      "website_url": "https://anticruelty.org",
+      "phone": "312-644-8338",
+      "email": "info@anticruelty.org",
+      "address_text": "157 W Grand Ave, Chicago, IL 60654"
+    },
+    {
+      "name": "PAWS Chicago",
+      "website_url": "https://www.pawschicago.org",
+      "phone": "773-935-7297",
+      "email": "info@pawschicago.org",
+      "address_text": "1997 N Clybourn Ave, Chicago, IL 60614"
+    },
+    {
+      "name": "Tree House Humane Society",
+      "website_url": "https://treehouseanimals.org",
+      "phone": "773-262-4000",
+      "email": "info@treehouseanimals.org",
+      "address_text": "7225 N Western Ave, Chicago, IL 60645"
+    },
+    {
+      "name": "Red Door Animal Shelter",
+      "website_url": "https://www.reddoorshelter.org",
+      "phone": "773-764-2242",
+      "email": "info@reddoorshelter.org",
+      "address_text": "2410 W Lunt Ave, Chicago, IL 60645"
+    },
+    {
+      "name": "One Tail at a Time",
+      "website_url": "https://www.onetail.org",
+      "phone": "866-515-6828",
+      "email": "info@onetail.org",
+      "address_text": "2144 N Wood St, Chicago, IL 60614"
+    },
+    {
+      "name": "Chicago Canine Rescue",
+      "website_url": "https://chicagocaninerescue.org",
+      "phone": "773-697-8848",
+      "email": "info@chicagocaninerescue.org",
+      "address_text": "5272 N Elston Ave, Chicago, IL 60630"
+    },
+    {
+      "name": "Felines & Canines",
+      "website_url": "https://www.felinescanines.org",
+      "phone": "773-465-4132",
+      "email": "info@felinescanines.org",
+      "address_text": "6379 N Paulina St, Chicago, IL 60660"
+    },
+    {
+      "name": "Harmony House for Cats",
+      "website_url": "https://hhforcats.org",
+      "phone": "773-463-6667",
+      "email": "info@hhforcats.org",
+      "address_text": "2914 W Elston Ave, Chicago, IL 60618"
+    },
+    {
+      "name": "Famous Fido Rescue",
+      "website_url": "https://famousfidorescue.org",
+      "phone": "773-907-0305",
+      "email": "fido@famousfidorescue.org",
+      "address_text": "3124 W Irving Park Rd, Chicago, IL 60618"
+    }
+  ],
+  "facebook_groups": [
+    "Lost Dogs Illinois",
+    "Lost Cats Illinois",
+    "Lost and Found Pets Chicago",
+    "Chicago Community Pets: Lost and Found",
+    "Missing Pets - Chicago & Suburbs",
+    "Lost & Found Pets of Cook County, IL",
+    "North Side Chicago Lost & Found Pets",
+    "South Side Chicago Lost and Found Pets"
+  ],
+  "social_groups": []
+}

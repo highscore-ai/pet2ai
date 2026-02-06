@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "KY",
+    "province_slug": "kentucky",
+    "city_name": "Louisville",
+    "city_slug": "louisville",
+    "canonical_path": "/united-states/kentucky/louisville",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Louisville Metro Animal Services",
+      "website_url": "https://louisvilleky.gov/government/animal-services",
+      "phone": "502-473-7387",
+      "email": "animals@louisvilleky.gov",
+      "address_text": "3528 Newburg Rd, Louisville, KY 40218"
+    },
+    {
+      "name": "Kentucky Humane Society",
+      "website_url": "https://www.kyhumane.org/",
+      "phone": "502-366-3355",
+      "email": "info@kyhumane.org",
+      "address_text": "1000 Lyndon Ln, Louisville, KY 40222"
+    },
+    {
+      "name": "Animal Care Society",
+      "website_url": "https://animalcaresociety.org/",
+      "phone": "502-426-6303",
+      "email": "info@animalcaresociety.org",
+      "address_text": "12207 Westport Rd, Louisville, KY 40245"
+    },
+    {
+      "name": "Alley Cat Advocates",
+      "website_url": "https://alleycatadvocates.org/",
+      "phone": "502-634-8777",
+      "email": "contactus@alleycatadvocates.org",
+      "address_text": "3524 Newburg Rd, Louisville, KY 40218"
+    },
+    {
+      "name": "GRRAND (Golden Retriever Rescue & Adoption of Needy Dogs)",
+      "website_url": "https://grrand.org/",
+      "phone": "502-601-2780",
+      "email": "info@grrand.org",
+      "address_text": "7924 Ohio River Way, Louisville, KY 40214"
+    },
+    {
+      "name": "Shamrock Pet Foundation",
+      "website_url": "https://www.shamrockpets.com/",
+      "phone": "502-585-3220",
+      "email": "shamrockpets@gmail.com",
+      "address_text": "PO Box 24033, Louisville, KY 40224"
+    },
+    {
+      "name": "Saving Sunny Inc.",
+      "website_url": "https://www.savingsunnyinc.org/",
+      "phone": null,
+      "email": "info@savingsunnyinc.org",
+      "address_text": "PO Box 5164, Louisville, KY 40255"
+    },
+    {
+      "name": "MisPits and Friends Rescue",
+      "website_url": "https://www.mispitsandfriends.org/",
+      "phone": null,
+      "email": "mispitsandfriends@gmail.com",
+      "address_text": "PO Box 991201, Louisville, KY 40269"
+    },
+    {
+      "name": "Derby City Dog Rescue",
+      "website_url": "https://www.derbycitydogrescue.org/",
+      "phone": null,
+      "email": "derbycitydogrescue@gmail.com",
+      "address_text": "PO Box 20623, Louisville, KY 40250"
+    },
+    {
+      "name": "Kentucky Save a Dream",
+      "website_url": "https://www.kysaveadream.com/",
+      "phone": null,
+      "email": "ksadrescue@gmail.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Louisville, KY",
+    "Kentuckiana Lost and Found Pets",
+    "Lost & Found Pets - Louisville, Kentucky and Surrounding Areas",
+    "Lost and Found Pets of Jefferson County, KY",
+    "Lost and Found Cats of Louisville",
+    "Louisville KY Dog & Cat Lost and Found",
+    "St. Matthews, KY - Lost and Found Pets"
+  ],
+  "social_groups": []
+}

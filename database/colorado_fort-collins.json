@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CO",
+    "province_slug": "colorado",
+    "city_name": "Fort Collins",
+    "city_slug": "fort-collins",
+    "canonical_path": "/united-states/colorado/fort-collins",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Larimer Humane Society",
+      "website_url": "https://www.larimerhumane.org/",
+      "phone": "(970) 226-3647",
+      "email": "info@larimerhumane.org",
+      "address_text": "3501 E 71st St, Loveland, CO 80538"
+    },
+    {
+      "name": "Animal Friends Alliance",
+      "website_url": "https://www.savinganimalstoday.org/",
+      "phone": "(970) 484-8516",
+      "email": "info@savinganimalstoday.org",
+      "address_text": "2321 E Mulberry St, Fort Collins, CO 80524"
+    },
+    {
+      "name": "All Aboard Animal Rescue",
+      "website_url": "https://www.allaboardanimalrescue.org/",
+      "phone": "(970) 286-9902",
+      "email": "allaboardanimalrescue@gmail.com",
+      "address_text": "1721 W Harmony Rd #102, Fort Collins, CO 80526"
+    },
+    {
+      "name": "Big Bones Canine Rescue",
+      "website_url": "https://bigbonescaninerescue.com/",
+      "phone": "(970) 310-3616",
+      "email": "bigbonescaninerescue@gmail.com",
+      "address_text": "1515 E Chestnut St, Windsor, CO 80550"
+    },
+    {
+      "name": "Bounce Animal Rescue",
+      "website_url": "https://bounceanimalrescue.org/",
+      "phone": null,
+      "email": "contact@bounceanimalrescue.org",
+      "address_text": "PO Box 272711, Fort Collins, CO 80527"
+    },
+    {
+      "name": "Northern Colorado Friends of Ferals",
+      "website_url": "https://www.nocoferals.org/",
+      "phone": "(970) 224-1467",
+      "email": "info@nocoferals.org",
+      "address_text": "PO Box 1024, Fort Collins, CO 80522"
+    },
+    {
+      "name": "Paws on the Ground Colorado",
+      "website_url": "https://pawsonthegroundco.org/",
+      "phone": null,
+      "email": "pawsonthegroundco@gmail.com",
+      "address_text": "PO Box 272895, Fort Collins, CO 80527"
+    },
+    {
+      "name": "Front Range German Shepherd Rescue",
+      "website_url": "https://frgsr.org/",
+      "phone": null,
+      "email": "info@frgsr.org",
+      "address_text": "PO Box 1121, Fort Collins, CO 80522"
+    },
+    {
+      "name": "Weld County Humane Society",
+      "website_url": "https://www.weldcountyhumane.org/",
+      "phone": "(970) 506-9550",
+      "email": "info@weldcountyhumane.org",
+      "address_text": "1620 42nd St, Evans, CO 80620"
+    },
+    {
+      "name": "Longmont Humane Society",
+      "website_url": "https://www.longmonthumane.org/",
+      "phone": "(303) 772-1232",
+      "email": "info@longmonthumane.org",
+      "address_text": "9595 Nelson Rd, Longmont, CO 80501"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Fort Collins, CO",
+    "Lost and Found Pets - Northern Colorado",
+    "Fort Collins Lost/Found Pets",
+    "Larimer County Lost & Found Pets",
+    "Lost and Found Pets of Northern Colorado",
+    "Lost and Found Pets- Greeley, Evans, Loveland, Windsor, Fort Collins",
+    "Fort Collins, CO - Lost Dogs, Cats & Pets",
+    "Larimer and Weld County Lost and Found Pets"
+  ],
+  "social_groups": []
+}

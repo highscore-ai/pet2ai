@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "ON",
+    "province_slug": "ontario",
+    "city_name": "Oshawa",
+    "city_slug": "oshawa",
+    "canonical_path": "/canada/ontario/oshawa",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Oshawa Animal Services",
+      "website_url": "https://www.oshawa.ca/en/home-property/animal-services.aspx",
+      "phone": "905-436-3311",
+      "email": "animalservices@oshawa.ca",
+      "address_text": "740 Farewell St, Oshawa, ON L1H 6L1"
+    },
+    {
+      "name": "Humane Society of Durham Region",
+      "website_url": "https://www.hsdr.org/",
+      "phone": "905-665-7430",
+      "email": "info@hsdr.org",
+      "address_text": "1505 Wentworth St, Whitby, ON L1N 0H9"
+    },
+    {
+      "name": "Team Chelsea",
+      "website_url": "https://teamchelsea.ca/",
+      "phone": "905-666-4676",
+      "email": "teamchelsea@hotmail.com",
+      "address_text": null
+    },
+    {
+      "name": "The Animal Guardian Society (TAGS)",
+      "website_url": "https://tagsrescue.com/",
+      "phone": "905-263-8247",
+      "email": "info@tagsrescue.com",
+      "address_text": "P.O. Box 45001, Oshawa, ON L1G 7V1"
+    },
+    {
+      "name": "Helping Pets - Durham Region",
+      "website_url": "https://helpingpets.ca/",
+      "phone": null,
+      "email": "info@helpingpets.ca",
+      "address_text": null
+    },
+    {
+      "name": "Tag Along Dog Rescue",
+      "website_url": "https://tagalongdogrescue.com/",
+      "phone": "905-434-2902",
+      "email": "info@tagalongdogrescue.com",
+      "address_text": null
+    },
+    {
+      "name": "Durham Region Cat Rescue",
+      "website_url": "https://durhamregioncatrescue.ca/",
+      "phone": null,
+      "email": "info@durhamregioncatrescue.ca",
+      "address_text": null
+    },
+    {
+      "name": "Action Volunteers for Animals",
+      "website_url": "https://actionvolunteersforanimals.com/",
+      "phone": null,
+      "email": "avacats@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "New Hope Animal Rescue",
+      "website_url": "https://newhoperescue.org/",
+      "phone": null,
+      "email": "contact@newhoperescue.org",
+      "address_text": null
+    },
+    {
+      "name": "Ninth Life Cat Rescue",
+      "website_url": "https://ninthlifecatrescue.org/",
+      "phone": "905-301-3532",
+      "email": "info@ninthlifecatrescue.org",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Team Chelsea Durham Region Lost and Found Pets",
+    "Lost and Found Pets Oshawa",
+    "DURHAM REGION LOST AND FOUND PETS",
+    "Lost/Found Cats Durham Region",
+    "Lost/Found Dogs Durham Region",
+    "Lost and Found Pets of Oshawa, Whitby and Clarington",
+    "Durham Region Lost and Found Pets (Sightings)",
+    "Lost and Found Pets Durham Region Ontario"
+  ],
+  "social_groups": []
+}

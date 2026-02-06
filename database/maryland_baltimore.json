@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "MD",
+    "province_slug": "maryland",
+    "city_name": "Baltimore",
+    "city_slug": "baltimore",
+    "canonical_path": "/united-states/maryland/baltimore",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Baltimore Animal Rescue and Care Shelter (BARCS)",
+      "website_url": "https://www.barcs.org",
+      "phone": "410-396-4695",
+      "email": "info@barcs.org",
+      "address_text": "2490 Giles Rd, Baltimore, MD 21225"
+    },
+    {
+      "name": "Maryland SPCA",
+      "website_url": "https://www.mdspca.org",
+      "phone": "410-235-8826",
+      "email": "info@mdspca.org",
+      "address_text": "3300 Falls Rd, Baltimore, MD 21211"
+    },
+    {
+      "name": "Baltimore County Animal Services",
+      "website_url": "https://www.baltimorecountymd.gov/departments/animal-services",
+      "phone": "410-887-7297",
+      "email": "animalservices@baltimorecountymd.gov",
+      "address_text": "13800 Manor Rd, Baldwin, MD 21013"
+    },
+    {
+      "name": "Humane Society of Baltimore County",
+      "website_url": "https://bmorehumane.org",
+      "phone": "410-833-8848",
+      "email": "info@bmorehumane.org",
+      "address_text": "1601 Nicodemus Rd, Reisterstown, MD 21136"
+    },
+    {
+      "name": "Animal Allies Rescue Foundation (AARF)",
+      "website_url": "https://www.animalalliesrescue.org",
+      "phone": null,
+      "email": "info@animalalliesrescue.org",
+      "address_text": "P.O. Box 6446, Baltimore, MD 21230"
+    },
+    {
+      "name": "Defenders of Animal Rights, Inc.",
+      "website_url": "https://www.hoperescue.org",
+      "phone": "410-527-1466",
+      "email": "info@hoperescue.org",
+      "address_text": "14412 Old York Rd, Phoenix, MD 21131"
+    },
+    {
+      "name": "Maryland Animal Sanctuary and Rescue",
+      "website_url": "https://www.masrescue.org",
+      "phone": null,
+      "email": "info@masrescue.org",
+      "address_text": "P.O. Box 384, Brooklandville, MD 21022"
+    },
+    {
+      "name": "Pet Rescue of Maryland",
+      "website_url": "https://www.petrescueofmd.org",
+      "phone": null,
+      "email": "info@petrescueofmd.org",
+      "address_text": "P.O. Box 178, Monkton, MD 21111"
+    },
+    {
+      "name": "Knine Rescue, Inc.",
+      "website_url": "https://www.kninerescue.com",
+      "phone": "240-252-5203",
+      "email": "info@kninerescue.com",
+      "address_text": "P.O. Box 301, Brooklandville, MD 21022"
+    },
+    {
+      "name": "Maryland Feline Society",
+      "website_url": "https://www.mdfelinesociety.org",
+      "phone": "410-583-1188",
+      "email": "info@mdfelinesociety.org",
+      "address_text": "P.O. Box 3034, Lutherville, MD 21094"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Baltimore City",
+    "Lost and Found Pets of Baltimore County, MD",
+    "For the Love of Louie: Maryland Lost and Found Pets",
+    "Lost & Found Pets Maryland",
+    "Charm City Lost and Found Pets",
+    "Baltimore Lost and Found Pets",
+    "Maryland Lost and Found Cats",
+    "Lost and Found Pets of Baltimore City & County"
+  ],
+  "social_groups": []
+}

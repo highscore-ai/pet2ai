@@ -1,0 +1,93 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Corona",
+    "city_slug": "corona",
+    "canonical_path": "/united-states/california/corona",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Corona Animal Shelter",
+      "website_url": "https://www.coronaca.gov/government/departments-divisions/animal-control",
+      "phone": "951-736-2309",
+      "email": "CustomerService.AnimalShelter@CoronaCA.gov",
+      "address_text": "1330 Magnolia Ave, Corona, CA 92879"
+    },
+    {
+      "name": "Riverside County Department of Animal Services",
+      "website_url": "https://rcdas.org",
+      "phone": "951-358-7387",
+      "email": "shelterinfo@rivco.org",
+      "address_text": "6851 Van Buren Blvd, Jurupa Valley, CA 92509"
+    },
+    {
+      "name": "Norco Animal Control",
+      "website_url": "https://www.norco.ca.us/government/departments/animal-control",
+      "phone": "951-737-8972",
+      "email": "animalcontrol@ci.norco.ca.us",
+      "address_text": "98 Sixth Street, Norco, CA 92860"
+    },
+    {
+      "name": "Mary S. Roberts Pet Adoption Center",
+      "website_url": "https://www.petsadoption.org",
+      "phone": "951-688-4340",
+      "email": "info@petsadoption.org",
+      "address_text": "6165 Industrial Ave, Riverside, CA 92504"
+    },
+    {
+      "name": "Friends of Corona Animal Shelter",
+      "website_url": "https://friendsofcoronasanimalshelter.com",
+      "phone": "951-736-2309",
+      "email": "friendsofcoronasanimalshelter@gmail.com",
+      "address_text": "1330 Magnolia Ave, Corona, CA 92879"
+    },
+    {
+      "name": "Retrievers & Friends of Southern California",
+      "website_url": "https://www.retrieversandfriends.com",
+      "phone": "951-696-2428",
+      "email": "info@retrieversandfriends.com",
+      "address_text": "28400 Goetz Rd, Menifee, CA 92585"
+    },
+    {
+      "name": "Lovebugs Rescue",
+      "website_url": "https://www.lovebugsrescue.org",
+      "phone": null,
+      "email": "info@lovebugsrescue.org",
+      "address_text": "PO Box 1022, Corona, CA 92878"
+    },
+    {
+      "name": "It's All About the Cats",
+      "website_url": "http://www.itsallaboutthecats.org",
+      "phone": null,
+      "email": "itsallaboutthecats@gmail.com",
+      "address_text": "Corona, CA"
+    },
+    {
+      "name": "Room 8 Memorial Cat Foundation",
+      "website_url": "https://www.room8cats.org",
+      "phone": "951-681-9609",
+      "email": "info@room8cats.org",
+      "address_text": "8833 Limonite Ave, Jurupa Valley, CA 92509"
+    },
+    {
+      "name": "Second Chance Pet Adoptions",
+      "website_url": "http://www.secondchancepetadoptions.org",
+      "phone": null,
+      "email": "info@secondchancepetadoptions.org",
+      "address_text": "PO Box 70716, Riverside, CA 92513"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Corona, CA",
+    "Lost and Found Pets of Corona and Norco",
+    "Corona/Norco CA Pets Lost and Found",
+    "Missing Pets in Corona/Norco CA",
+    "Lost and Found Pets Corona, California",
+    "Lost and Found Pets - Riverside/Corona/Inland Empire"
+  ],
+  "social_groups": []
+}

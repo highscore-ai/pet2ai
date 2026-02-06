@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Austin",
+    "city_slug": "austin",
+    "canonical_path": "/united-states/texas/austin",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Austin Animal Center",
+      "website_url": "http://www.austintexas.gov/department/austin-animal-center",
+      "phone": "(512) 974-2000",
+      "email": "animal.customerservice@austintexas.gov",
+      "address_text": "7201 Levander Loop, Austin, TX 78702"
+    },
+    {
+      "name": "Austin Humane Society",
+      "website_url": "https://austinhumanesociety.org",
+      "phone": "(512) 646-7387",
+      "email": "info@austinhumanesociety.org",
+      "address_text": "124 W Anderson Ln, Austin, TX 78752"
+    },
+    {
+      "name": "Austin Pets Alive!",
+      "website_url": "https://www.austinpetsalive.org",
+      "phone": "(512) 961-6519",
+      "email": "info@austinpetsalive.org",
+      "address_text": "1156 West Cesar Chavez, Austin, TX 78703"
+    },
+    {
+      "name": "Central Texas SPCA",
+      "website_url": "https://www.centraltexasspca.org",
+      "phone": "(512) 260-7722",
+      "email": "info@centraltexasspca.org",
+      "address_text": "902 Crystal Falls Pkwy, Leander, TX 78641"
+    },
+    {
+      "name": "PAWS Shelter of Central Texas",
+      "website_url": "https://pawsshelter.org",
+      "phone": "(512) 268-1611",
+      "email": "info@pawsshelter.org",
+      "address_text": "500 FM 150 East, Kyle, TX 78640"
+    },
+    {
+      "name": "Williamson County Animal Shelter",
+      "website_url": "https://pets.wilco.org",
+      "phone": "(512) 943-3322",
+      "email": "animalcenter@wilco.org",
+      "address_text": "1855 S.E. Inner Loop, Georgetown, TX 78626"
+    },
+    {
+      "name": "Pflugerville Animal Welfare Services",
+      "website_url": "https://paws.pflugervilletx.gov",
+      "phone": "(512) 990-7387",
+      "email": "pets@pflugervilletx.gov",
+      "address_text": "1600 Waterbrook Dr, Pflugerville, TX 78660"
+    },
+    {
+      "name": "Austin Dog Rescue",
+      "website_url": "https://www.austindogrescue.org",
+      "phone": null,
+      "email": "info@austindogrescue.org",
+      "address_text": "P.O. Box 200545, Austin, TX 78720"
+    },
+    {
+      "name": "Love-A-Bull",
+      "website_url": "https://love-a-bull.org",
+      "phone": null,
+      "email": "info@love-a-bull.org",
+      "address_text": "P.O. Box 6033, Austin, TX 78762"
+    },
+    {
+      "name": "Austin Siamese Rescue",
+      "website_url": "http://www.austinsiameserescue.org",
+      "phone": null,
+      "email": "info@austinsiameserescue.org",
+      "address_text": "P.O. Box 27814, Austin, TX 78755"
+    }
+  ],
+  "facebook_groups": [
+    "Austin, TX - Lost & Found Pets",
+    "LOST AND FOUND PETS OF AUSTIN, TX",
+    "Austin Lost and Found Pets",
+    "Lost and Found Pets - Austin and Surrounding Areas",
+    "South Austin Lost and Found Pets",
+    "North Austin Lost and Found Pets",
+    "Lost and Found Pets of Travis County",
+    "Pflugerville/Round Rock/Austin Lost and Found Pets"
+  ],
+  "social_groups": []
+}

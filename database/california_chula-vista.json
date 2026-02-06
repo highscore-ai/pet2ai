@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Chula Vista",
+    "city_slug": "chula-vista",
+    "canonical_path": "/united-states/california/chula-vista",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Chula Vista Animal Care Center",
+      "website_url": "https://www.chulavistaca.gov/departments/animal-care",
+      "phone": "619-691-5123",
+      "email": "animalcare@chulavistaca.gov",
+      "address_text": "130 Beyer Way, Chula Vista, CA 91911"
+    },
+    {
+      "name": "San Diego Humane Society",
+      "website_url": "https://www.sdhumane.org",
+      "phone": "619-299-7012",
+      "email": "info@sdhumane.org",
+      "address_text": "5500 Gaines St, San Diego, CA 92110"
+    },
+    {
+      "name": "County of San Diego Department of Animal Services",
+      "website_url": "https://www.sddas.com",
+      "phone": "619-767-2675",
+      "email": "dasinfo@sdcounty.ca.gov",
+      "address_text": "5821 Sweetwater Rd, Bonita, CA 91902"
+    },
+    {
+      "name": "South County Animal Rescue (SCAR)",
+      "website_url": "http://www.scar-sd.org",
+      "phone": null,
+      "email": "scar.sd@yahoo.com",
+      "address_text": "P.O. Box 212711, Chula Vista, CA 91921"
+    },
+    {
+      "name": "Friends of Chula Vista Animal Care Gallery",
+      "website_url": "https://www.friendsofcvas.org",
+      "phone": null,
+      "email": "info@friendsofcvas.org",
+      "address_text": "130 Beyer Way, Chula Vista, CA 91911"
+    },
+    {
+      "name": "Helen Woodward Animal Center",
+      "website_url": "https://animalcenter.org",
+      "phone": "858-756-4117",
+      "email": "info@animalcenter.org",
+      "address_text": "6461 El Apajo, Rancho Santa Fe, CA 92067"
+    },
+    {
+      "name": "Second Chance Dog Rescue",
+      "website_url": "https://secondchancedogrescue.org",
+      "phone": "619-721-3647",
+      "email": "info@secondchancedogrescue.org",
+      "address_text": "4284 Cass St, San Diego, CA 92109"
+    },
+    {
+      "name": "Labradors and Friends Dog Rescue",
+      "website_url": "https://www.labradorsandfriends.org",
+      "phone": "619-990-7455",
+      "email": "dogs@labradorsandfriends.org",
+      "address_text": "2307 Fenton Pkwy #107-160, San Diego, CA 92108"
+    },
+    {
+      "name": "The Cat Lounge",
+      "website_url": "https://thecatlounge.org",
+      "phone": "858-886-7052",
+      "email": "info@thecatlounge.org",
+      "address_text": "1006 Torrey Pines Rd, La Jolla, CA 92037"
+    },
+    {
+      "name": "Amazing Strays Rescue",
+      "website_url": "https://www.amazingstraysrescue.org",
+      "phone": null,
+      "email": "info@amazingstraysrescue.org",
+      "address_text": "PO Box 22741, San Diego, CA 92192"
+    }
+  ],
+  "facebook_groups": [
+    "Chula Vista Lost and Found Pets",
+    "Lost and Found Pets San Diego",
+    "Lost & Found Pets South County San Diego",
+    "Chula Vista Community - Lost and Found Pets",
+    "San Diego County - Lost and Found Pets",
+    "Eastlake & Otay Ranch Lost & Found Pets",
+    "South Bay Lost and Found Pets",
+    "Lost and Found Pets of San Diego and Surrounding Areas"
+  ],
+  "social_groups": []
+}

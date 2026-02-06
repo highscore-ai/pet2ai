@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Pomona",
+    "city_slug": "pomona",
+    "canonical_path": "/united-states/california/pomona",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Inland Valley Humane Society & S.P.C.A.",
+      "website_url": "https://www.ivhsspca.org/",
+      "phone": "(909) 623-9777",
+      "email": "info@ivhsspca.org",
+      "address_text": "500 W Mission Blvd, Pomona, CA 91766"
+    },
+    {
+      "name": "Priceless Pet Rescue",
+      "website_url": "https://pricelesspetrescue.org/",
+      "phone": "(909) 203-3695",
+      "email": "info@pricelesspetrescue.org",
+      "address_text": "665 E Foothill Blvd, Claremont, CA 91711"
+    },
+    {
+      "name": "Ontario Animal Care Center",
+      "website_url": "https://www.ontarioca.gov/AnimalCare",
+      "phone": "(909) 395-2090",
+      "email": "animalcareinfo@ontarioca.gov",
+      "address_text": "2065 Transit St, Ontario, CA 91761"
+    },
+    {
+      "name": "Baldwin Park Animal Care Center",
+      "website_url": "https://animalcare.lacounty.gov/",
+      "phone": "(626) 962-3513",
+      "email": "dacc@animalcare.lacounty.gov",
+      "address_text": "4275 Elton St, Baldwin Park, CA 91706"
+    },
+    {
+      "name": "Friends of Upland Animal Shelter",
+      "website_url": "https://www.friendsofuplandanimalshelter.org/",
+      "phone": "(909) 931-4185",
+      "email": "info@friendsofuplandanimalshelter.org",
+      "address_text": "1275 San Bernardino Rd, Upland, CA 91786"
+    },
+    {
+      "name": "San Gabriel Valley Humane Society",
+      "website_url": "https://www.sgvhumane.org/",
+      "phone": "(626) 286-1159",
+      "email": "info@sgvhumane.org",
+      "address_text": "851 E Grand Ave, San Gabriel, CA 91776"
+    },
+    {
+      "name": "SEAACA",
+      "website_url": "https://www.seaaca.org/",
+      "phone": "(562) 803-3301",
+      "email": null,
+      "address_text": "9777 Seaaca St, Downey, CA 90241"
+    },
+    {
+      "name": "Riverside County Animal Services - Western County Shelter",
+      "website_url": "https://rcas.org/",
+      "phone": "(951) 358-7387",
+      "email": "shelterinfo@rivco.org",
+      "address_text": "6851 Van Buren Boulevard, Jurupa Valley, CA 92509"
+    },
+    {
+      "name": "Rancho Cucamonga Animal Care Center",
+      "website_url": "https://www.cityofrc.us/animal-care",
+      "phone": "(909) 466-7387",
+      "email": "rcanimalcare@cityofrc.us",
+      "address_text": "11750 Base Line Rd, Rancho Cucamonga, CA 91701"
+    },
+    {
+      "name": "San Bernardino County Animal Care - Devore Shelter",
+      "website_url": "https://animalcare.sbcounty.gov/",
+      "phone": "(800) 472-5609",
+      "email": "animalcare@dph.sbcounty.gov",
+      "address_text": "19777 Shelter Way, San Bernardino, CA 92407"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Pomona, CA",
+    "Pomona Valley Lost and Found Pets",
+    "Lost & Found Pets of the Inland Empire",
+    "Pomona/Chino/Montclair/Claremont Lost & Found Pets",
+    "Lost and Found Pets in San Gabriel Valley & Inland Empire",
+    "Ontario/Pomona Lost and Found Pets",
+    "Lost & Found Pets 909 & 951",
+    "Found and Lost Pets of Pomona"
+  ],
+  "social_groups": []
+}

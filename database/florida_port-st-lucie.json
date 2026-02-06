@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "FL",
+    "province_slug": "florida",
+    "city_name": "Port St. Lucie",
+    "city_slug": "port-st-lucie",
+    "canonical_path": "/united-states/florida/port-st-lucie",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Port St. Lucie Animal Control",
+      "website_url": "https://www.cityofpsl.com/government/departments/police/animal-control",
+      "phone": "(772) 871-5042",
+      "email": "animalcontrol@cityofpsl.com",
+      "address_text": "121 SW Port St. Lucie Blvd, Port St. Lucie, FL 34984"
+    },
+    {
+      "name": "St. Lucie County Animal Safety, Service & Protection",
+      "website_url": "https://www.stlucieco.gov/departments-and-services/public-safety/animal-safety",
+      "phone": "(772) 462-8120",
+      "email": "asspshelter@stlucieco.gov",
+      "address_text": "3404 W Midway Rd, Fort Pierce, FL 34982"
+    },
+    {
+      "name": "Humane Society of St. Lucie County",
+      "website_url": "https://hsslc.org",
+      "phone": "(772) 238-5631",
+      "email": "contact@hsslc.org",
+      "address_text": "8890 Glades Cut-Off Rd, Port St. Lucie, FL 34986"
+    },
+    {
+      "name": "Humane Society of the Treasure Coast",
+      "website_url": "https://hstc1.org",
+      "phone": "(772) 223-8822",
+      "email": "admin@hstc1.org",
+      "address_text": "4100 SW Leighton Farm Ave, Palm City, FL 34990"
+    },
+    {
+      "name": "Dogs and Cats Forever, Inc.",
+      "website_url": "https://dogsandcatsforever.com",
+      "phone": "(772) 489-5454",
+      "email": "admin@dogsandcatsforever.com",
+      "address_text": "4600 Selvitz Rd, Fort Pierce, FL 34981"
+    },
+    {
+      "name": "Sunny Side Up Rescue",
+      "website_url": "https://sunnysideuprescues.org",
+      "phone": "(772) 828-1234",
+      "email": "sunnysideuprescue@gmail.com",
+      "address_text": "10208 Carlton Rd, Port St. Lucie, FL 34987"
+    },
+    {
+      "name": "Furry Friends Adoption, Clinic & Ranch",
+      "website_url": "https://furryfriendsadoption.org",
+      "phone": "(561) 747-5311",
+      "email": "info@furryfriendsadoption.org",
+      "address_text": "100 Capital St, Jupiter, FL 33458"
+    },
+    {
+      "name": "Nala’s New Life Rescue",
+      "website_url": "https://nalasnewliferescue.org",
+      "phone": "(772) 485-0503",
+      "email": "nalasnewliferescue@gmail.com",
+      "address_text": "4435 SW Bimini Circle N, Palm City, FL 34990"
+    },
+    {
+      "name": "Sunrise Sands Rescue",
+      "website_url": "https://sunrisesandsrescue.org",
+      "phone": "(772) 418-4528",
+      "email": "sunrisesandsrescue@gmail.com",
+      "address_text": "Port St. Lucie, FL 34984"
+    },
+    {
+      "name": "Operation CatSnip of the Treasure Coast, Inc.",
+      "website_url": "https://operationcatsniptc.com",
+      "phone": "(772) 293-4621",
+      "email": "info@operationcatsniptc.com",
+      "address_text": "6306 Lilyan Pkwy, Fort Pierce, FL 34951"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of St. Lucie County",
+    "Lost and Found Pets of Port St Lucie, FL",
+    "Treasure Coast Lost and Found Pets",
+    "St. Lucie County Community & Lost/Found Pets",
+    "Port St Lucie Lost and Found Pets",
+    "Lost and Found Pets - Martin/St. Lucie County",
+    "Lost/Found & Sighted Pets of St. Lucie County"
+  ],
+  "social_groups": []
+}

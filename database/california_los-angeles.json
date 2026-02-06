@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Los Angeles",
+    "city_slug": "los-angeles",
+    "canonical_path": "/united-states/california/los-angeles",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Los Angeles Animal Services",
+      "website_url": "https://www.laanimalservices.com",
+      "phone": "888-452-7381",
+      "email": "ani.webmaster@lacity.org",
+      "address_text": "221 N Figueroa St, Suite 600, Los Angeles, CA 90012"
+    },
+    {
+      "name": "spcaLA (Society for the Prevention of Cruelty to Animals Los Angeles)",
+      "website_url": "https://spcala.com",
+      "phone": "888-772-2521",
+      "email": "info@spcala.com",
+      "address_text": "5026 W Jefferson Blvd, Los Angeles, CA 90016"
+    },
+    {
+      "name": "Los Angeles County Department of Animal Care and Control",
+      "website_url": "https://animalcare.lacounty.gov",
+      "phone": "562-940-6898",
+      "email": "info@animalcare.lacounty.gov",
+      "address_text": "5898 Cherry Ave, Long Beach, CA 90805"
+    },
+    {
+      "name": "Best Friends Animal Society - Los Angeles",
+      "website_url": "https://bestfriends.org/los-angeles",
+      "phone": "818-643-3989",
+      "email": "bestfriendsla@bestfriends.org",
+      "address_text": "15321 Brand Blvd, Mission Hills, CA 91345"
+    },
+    {
+      "name": "Pasadena Humane",
+      "website_url": "https://pasadenahumane.org",
+      "phone": "626-792-7151",
+      "email": "hello@pasadenahumane.org",
+      "address_text": "361 S Raymond Ave, Pasadena, CA 91105"
+    },
+    {
+      "name": "Wags and Walks",
+      "website_url": "https://www.wagsandwalks.org",
+      "phone": "310-844-7117",
+      "email": "info@wagsandwalks.org",
+      "address_text": "2236 Federal Ave, Los Angeles, CA 90064"
+    },
+    {
+      "name": "Stray Cat Alliance",
+      "website_url": "https://straycatalliance.org",
+      "phone": "310-281-6973",
+      "email": "info@straycatalliance.org",
+      "address_text": "4339 11th Ave, Los Angeles, CA 90008"
+    },
+    {
+      "name": "Kitten Rescue",
+      "website_url": "https://kittenrescue.org",
+      "phone": "818-347-3037",
+      "email": "mail@kittenrescue.org",
+      "address_text": "3519 Casitas Ave, Los Angeles, CA 90039"
+    },
+    {
+      "name": "Angel City Pit Bulls",
+      "website_url": "https://www.angelcitypits.org",
+      "phone": "213-944-8848",
+      "email": "info@angelcitypits.org",
+      "address_text": "15321 Brand Blvd, Mission Hills, CA 91345"
+    },
+    {
+      "name": "Wallis Annenberg PetSpace",
+      "website_url": "https://www.annenbergpetspace.org",
+      "phone": "424-384-4700",
+      "email": "info@annenbergpetspace.org",
+      "address_text": "12001 Vista del Mar, Playa Vista, CA 90094"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Los Angeles",
+    "Lost Dogs of Los Angeles",
+    "Lost and Found Pets of San Fernando Valley",
+    "Lost and Found Pets - Los Angeles County",
+    "Lost and Found Cats of Los Angeles",
+    "South Los Angeles Lost and Found Pets",
+    "Lost & Found Pets of Santa Monica / West LA",
+    "LA Lost and Found Pets"
+  ],
+  "social_groups": []
+}

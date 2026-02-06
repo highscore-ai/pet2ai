@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Santa Rosa",
+    "city_slug": "santa-rosa",
+    "canonical_path": "/united-states/california/santa-rosa",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Sonoma County Animal Services",
+      "website_url": "https://sonomacounty.ca.gov/health-and-human-services/health-services/divisions/public-health/animal-services",
+      "phone": "(707) 565-7100",
+      "email": "the-animalshelter@sonoma-county.org",
+      "address_text": "1247 Century Ct, Santa Rosa, CA 95403"
+    },
+    {
+      "name": "Humane Society of Sonoma County",
+      "website_url": "https://humanesocietysoco.org/",
+      "phone": "(707) 542-0882",
+      "email": "info@humanesocietysoco.org",
+      "address_text": "5345 CA-12, Santa Rosa, CA 95407"
+    },
+    {
+      "name": "Forgotten Felines of Sonoma County",
+      "website_url": "https://www.forgottenfelines.com/",
+      "phone": "(707) 576-7999",
+      "email": "info@forgottenfelines.com",
+      "address_text": "1221 Farmers Ln, Santa Rosa, CA 95405"
+    },
+    {
+      "name": "Compassion Without Borders",
+      "website_url": "https://cwob.org/",
+      "phone": "(707) 473-8100",
+      "email": "info@cwob.org",
+      "address_text": "1130 Butler Ave, Santa Rosa, CA 95407"
+    },
+    {
+      "name": "California Pet Rescue",
+      "website_url": "https://www.californiapetrescue.org/",
+      "phone": "(707) 387-0331",
+      "email": "info@californiapetrescue.org",
+      "address_text": "3220 Standish Ave, Santa Rosa, CA 95407"
+    },
+    {
+      "name": "Dogwood Animal Rescue Project",
+      "website_url": "https://dogwoodanimalrescue.org/",
+      "phone": "(707) 596-3006",
+      "email": "info@dogwoodanimalrescue.org",
+      "address_text": "PO Box 2896, Santa Rosa, CA 95405"
+    },
+    {
+      "name": "Redwood Empire Chinese Shar-Pei Rescue",
+      "website_url": "https://www.recsprescue.org/",
+      "phone": "(707) 484-8141",
+      "email": "sharpeirescue@gmail.com",
+      "address_text": "PO Box 2884, Santa Rosa, CA 95405"
+    },
+    {
+      "name": "Green Dog Rescue Project",
+      "website_url": "https://www.greendogproject.org/",
+      "phone": "(707) 529-8143",
+      "email": "info@greendogproject.org",
+      "address_text": "10400 Hillview Rd, Windsor, CA 95492"
+    },
+    {
+      "name": "Country Side Rescue",
+      "website_url": "http://www.countrysiderescue.com/",
+      "phone": "(707) 542-5582",
+      "email": "info@countrysiderescue.com",
+      "address_text": "3511 Mark West Station Rd, Windsor, CA 95492"
+    },
+    {
+      "name": "North Bay Animal Services",
+      "website_url": "https://northbayanimalservices.org/",
+      "phone": "(707) 762-6227",
+      "email": "info@northbayanimalservices.org",
+      "address_text": "840 Hopper St, Petaluma, CA 94952"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Sonoma County",
+    "Lost/Found Pets Santa Rosa, CA",
+    "Sonoma County Lost and Found Pets",
+    "Santa Rosa, CA - Lost Dogs, Cats & Pets",
+    "North Bay Lost and Found Pets",
+    "Sonoma County Pet Recovery Network",
+    "Fountaingrove & Santa Rosa Lost/Found Pets",
+    "Sonoma County Lost & Found Pets and Sightings"
+  ],
+  "social_groups": []
+}

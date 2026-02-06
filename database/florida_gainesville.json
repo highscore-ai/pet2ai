@@ -1,0 +1,93 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "FL",
+    "province_slug": "florida",
+    "city_name": "Gainesville",
+    "city_slug": "gainesville",
+    "canonical_path": "/united-states/florida/gainesville",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Alachua County Animal Resources & Care",
+      "website_url": "https://www.alachuacounty.us/Depts/AnimalResources/Pages/AnimalResources.aspx",
+      "phone": "(352) 264-6870",
+      "email": "animalresources@alachuacounty.us",
+      "address_text": "3400 NE 53rd Ave, Gainesville, FL 32609"
+    },
+    {
+      "name": "Humane Society of North Central Florida",
+      "website_url": "https://www.humanesocietyncfl.org/",
+      "phone": "(352) 373-5855",
+      "email": "info@humanesocietyncfl.org",
+      "address_text": "4205 NW 6th St, Gainesville, FL 32609"
+    },
+    {
+      "name": "Haile's Angels Pet Rescue",
+      "website_url": "https://hailesangels.org/",
+      "phone": "(352) 505-0302",
+      "email": "info@hailesangels.org",
+      "address_text": "5231 SW 91st Dr, Gainesville, FL 32608"
+    },
+    {
+      "name": "Puppy Hill Farm Animal Rescue",
+      "website_url": "https://www.puppyhillfarm.com/",
+      "phone": "(352) 481-2257",
+      "email": "info@puppyhillfarm.com",
+      "address_text": "PO Box 174, Melrose, FL 32667"
+    },
+    {
+      "name": "Faithful Friends Pet Rescue and Adoption",
+      "website_url": "https://www.faithfulfriendspetrescue.org/",
+      "phone": "(352) 472-7352",
+      "email": "ffpetrescue@gmail.com",
+      "address_text": "PO Box 358352, Gainesville, FL 32635"
+    },
+    {
+      "name": "Plenty of Pit Bulls",
+      "website_url": "https://popb.org/",
+      "phone": "(352) 219-5360",
+      "email": "info@popb.org",
+      "address_text": "PO Box 12319, Gainesville, FL 32604"
+    },
+    {
+      "name": "Operation Catnip",
+      "website_url": "https://ocgainesville.org/",
+      "phone": "(352) 380-0640",
+      "email": "info@ocgainesville.org",
+      "address_text": "4205 NW 6th St, Gainesville, FL 32609"
+    },
+    {
+      "name": "Gainesville Rabbit Rescue",
+      "website_url": "https://www.gainesvillerabbitrescue.org/",
+      "phone": "(352) 554-0355",
+      "email": "gainesvillerabbitrescue@gmail.com",
+      "address_text": "PO Box 14312, Gainesville, FL 32604"
+    },
+    {
+      "name": "True Faithful Pet Rescue Mission",
+      "website_url": "https://www.truefaithfulpetrescuemission.org/",
+      "phone": "(352) 363-0644",
+      "email": "truefaithfulpetrescuemission@gmail.com",
+      "address_text": "PO Box 358043, Gainesville, FL 32635"
+    },
+    {
+      "name": "Phoenix Animal Rescue",
+      "website_url": "https://www.phoenixanimalrescue.com/",
+      "phone": "(352) 258-2433",
+      "email": "phoenixanimalrescue@gmail.com",
+      "address_text": "PO Box 358352, Gainesville, FL 32635"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Alachua County",
+    "Gainesville Pet Sightings and Lost & Found",
+    "Lost & Found Pets Alachua County FL",
+    "Lost and Found Pets - Gainesville Florida",
+    "Gainesville, FL - Lost & Found Pets",
+    "Gainesville FL Pets: Lost, Found and Help"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "FL",
+    "province_slug": "florida",
+    "city_name": "Tallahassee",
+    "city_slug": "tallahassee",
+    "canonical_path": "/united-states/florida/tallahassee",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Tallahassee Animal Service Center",
+      "website_url": "https://www.talgov.com/animals/animals",
+      "phone": "850-891-2950",
+      "email": "lostandfoundpets@talgov.com",
+      "address_text": "1125 Easterwood Drive, Tallahassee, FL 32311"
+    },
+    {
+      "name": "Leon County Animal Control",
+      "website_url": "https://www.leoncountyfl.gov/animal",
+      "phone": "850-606-5400",
+      "email": "AldridgeC@LeonCountyFL.gov",
+      "address_text": "911 Easterwood Drive, Tallahassee, FL 32311"
+    },
+    {
+      "name": "Leon County Humane Society",
+      "website_url": "https://www.leoncountyhumane.org",
+      "phone": "850-224-9193",
+      "email": "info@leoncountyhumane.org",
+      "address_text": "413 Timberlane Road, Tallahassee, FL 32312"
+    },
+    {
+      "name": "Tallahassee Big Dog Rescue",
+      "website_url": "http://www.bigdogrescue.com",
+      "phone": "850-562-3200",
+      "email": "info@bigdogrescue.com",
+      "address_text": "PO Box 15571, Tallahassee, FL 32317"
+    },
+    {
+      "name": "Companion Animal Rescue Endeavor (CARE)",
+      "website_url": "http://www.careintallahassee.org",
+      "phone": "850-385-8181",
+      "email": "katiecavell@gmail.com",
+      "address_text": "1881-B N. Martin Luther King Jr. Blvd, Tallahassee, FL 32303"
+    },
+    {
+      "name": "ECAH Animals, Inc.",
+      "website_url": "http://www.ecahanimals.org",
+      "phone": "850-668-1004",
+      "email": "info@ecahanimals.org",
+      "address_text": "PO Box 10250, Tallahassee, FL 32302"
+    },
+    {
+      "name": "Last Hope Rescue",
+      "website_url": "https://www.lasthoperescue.org",
+      "phone": "850-251-5784",
+      "email": "lasthoperescuefl@gmail.com",
+      "address_text": "PO Box 13532, Tallahassee, FL 32317"
+    },
+    {
+      "name": "Cauzican Care",
+      "website_url": "http://www.cauzican.org",
+      "phone": "850-524-6997",
+      "email": "cauzican@gmail.com",
+      "address_text": "PO Box 38435, Tallahassee, FL 32315"
+    },
+    {
+      "name": "Big Bend Rescue",
+      "website_url": "http://www.bigbendrescue.org",
+      "phone": null,
+      "email": "info@bigbendrescue.org",
+      "address_text": "Tallahassee, FL"
+    },
+    {
+      "name": "Miss Kitty's Feline Sanctuary",
+      "website_url": "https://www.misskittysfeline-sanctuary.org",
+      "phone": "850-567-1238",
+      "email": "mkfsoffice@gmail.com",
+      "address_text": "425 E Virginia St, Tallahassee, FL 32301"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Tallahassee / Leon County",
+    "Tallahassee Lost and Found Pets",
+    "Missing & Found Pets of Tallahassee, FL",
+    "Leon County/Tallahassee, FL - Lost & Found Pets",
+    "Tallahassee, FL - Lost Dogs, Cats & Pets",
+    "Lost/Found Pets In Tallahassee FL",
+    "Lost and Found Pets Tallahassee and surrounding areas",
+    "Tallahassee Lost/Found/Stolen Pets"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Garland",
+    "city_slug": "garland",
+    "canonical_path": "/united-states/texas/garland",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Garland Animal Services",
+      "website_url": "https://www.garlandtx.gov/3931/Animal-Services",
+      "phone": "972-205-3570",
+      "email": "animalservices@garlandtx.gov",
+      "address_text": "6600 Cedarcreek Dr, Garland, TX 75043"
+    },
+    {
+      "name": "SPCA of Texas",
+      "website_url": "https://spca.org/",
+      "phone": "214-742-7722",
+      "email": "spca@spca.org",
+      "address_text": "2400 Lone Star Dr, Dallas, TX 75212"
+    },
+    {
+      "name": "Operation Kindness",
+      "website_url": "https://www.operationkindness.org/",
+      "phone": "972-416-3443",
+      "email": "ok@operationkindness.org",
+      "address_text": "3201 Earhart Dr, Carrollton, TX 75006"
+    },
+    {
+      "name": "Garland Pawsibilities",
+      "website_url": "https://garlandpaws.org/",
+      "phone": null,
+      "email": "info@garlandpaws.org",
+      "address_text": "6600 Cedarcreek Dr, Garland, TX 75043"
+    },
+    {
+      "name": "Duck Team 6 Dog Rescue",
+      "website_url": "https://duckteam6.org/",
+      "phone": "214-432-3538",
+      "email": "info@duckteam6.org",
+      "address_text": "P.O. Box 550671, Dallas, TX 75355"
+    },
+    {
+      "name": "Feral Friends Community Cat Alliance",
+      "website_url": "https://feralfriends.org/",
+      "phone": "972-671-0429",
+      "email": "info@feralfriends.org",
+      "address_text": "P.O. Box 832857, Richardson, TX 75083"
+    },
+    {
+      "name": "Dallas Cat Lady Food and Rescue",
+      "website_url": "https://dallascatlady.org/",
+      "phone": "214-221-1227",
+      "email": "dallascatladyinfo@gmail.com",
+      "address_text": "4145 N Service Rd #200, Dallas, TX 75244"
+    },
+    {
+      "name": "Take Me Home Pet Rescue",
+      "website_url": "https://tmhpr.com/",
+      "phone": "214-446-0553",
+      "email": "info@tmhpr.com",
+      "address_text": "561 W Campbell Rd #303, Richardson, TX 75080"
+    },
+    {
+      "name": "Paws in the City",
+      "website_url": "https://pawsinthecity.org/",
+      "phone": "214-310-0671",
+      "email": "info@pawsinthecity.org",
+      "address_text": "3108 Routh St, Dallas, TX 75201"
+    },
+    {
+      "name": "DFW Rescue Me",
+      "website_url": "https://www.dfwrescueme.org/",
+      "phone": null,
+      "email": "info@dfwrescueme.org",
+      "address_text": "P.O. Box 12333, Dallas, TX 75225"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Garland, TX",
+    "Garland TX Lost and Found Pets",
+    "Lost and Found Pets Garland/Mesquite/Rowlett",
+    "DFW Lost & Found Pets",
+    "Lost and Found Pets of North Texas",
+    "Rowlett/Garland Lost and Found Pets",
+    "Lost and Found Pets of Dallas, TX",
+    "North Texas Lost and Found Pets"
+  ],
+  "social_groups": []
+}

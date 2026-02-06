@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "ON",
+    "province_slug": "ontario",
+    "city_name": "Brampton",
+    "city_slug": "brampton",
+    "canonical_path": "/canada/ontario/brampton",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Brampton Animal Services",
+      "website_url": "https://www.brampton.ca/EN/residents/Animal-Services/Pages/welcome.aspx",
+      "phone": "905-458-5800",
+      "email": "animal.services@brampton.ca",
+      "address_text": "475 Chrysler Dr, Brampton, ON L6S 6G3"
+    },
+    {
+      "name": "Mississauga Humane Society",
+      "website_url": "https://mississaugahumanesociety.com",
+      "phone": "905-271-0883",
+      "email": "info@mississaugahumanesociety.com",
+      "address_text": "PO Box 53046, Mississauga, ON L5E 3G1"
+    },
+    {
+      "name": "All Paws Rescue",
+      "website_url": "https://allpawsrescue.ca",
+      "phone": null,
+      "email": "info@allpawsrescue.ca",
+      "address_text": "PO Box 92534, Brampton, ON L6W 4R1"
+    },
+    {
+      "name": "Peel Animal Rescue Society",
+      "website_url": "https://peelanimalrescue.com",
+      "phone": "416-524-8141",
+      "email": "info@peelanimalrescue.com",
+      "address_text": null
+    },
+    {
+      "name": "Team Dog Rescue",
+      "website_url": "https://teamdogrescue.ca",
+      "phone": null,
+      "email": "info@teamdogrescue.ca",
+      "address_text": null
+    },
+    {
+      "name": "Save Me Dog Rescue",
+      "website_url": "https://savemedogrescue.ca",
+      "phone": null,
+      "email": "info@savemedogrescue.ca",
+      "address_text": null
+    },
+    {
+      "name": "Ninth Life Cat Rescue",
+      "website_url": "https://ninthlifecatrescue.org",
+      "phone": null,
+      "email": "info@ninthlifecatrescue.org",
+      "address_text": null
+    },
+    {
+      "name": "Fetch + Releash",
+      "website_url": "https://www.fetchandreleash.ca",
+      "phone": null,
+      "email": "hello@fetchandreleash.ca",
+      "address_text": null
+    },
+    {
+      "name": "Help Paw It Forward",
+      "website_url": "https://helppawitforward.com",
+      "phone": null,
+      "email": "info@helppawitforward.com",
+      "address_text": null
+    },
+    {
+      "name": "Upper Credit Humane Society",
+      "website_url": "https://uppercredit.com",
+      "phone": "519-833-2287",
+      "email": "info@uppercredit.com",
+      "address_text": "5383 Trafalgar Rd N, Erin, ON N0B 1T0"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Brampton",
+    "Lost & Found Pets Brampton and Mississauga",
+    "Peel Region Lost and Found Pets",
+    "Missing Pets - Brampton, Ontario",
+    "Brampton/Mississauga Lost and Found Pets",
+    "Lost and Found Pets of Brampton (Peel Region)",
+    "Brampton Pets Lost and Found"
+  ],
+  "social_groups": []
+}

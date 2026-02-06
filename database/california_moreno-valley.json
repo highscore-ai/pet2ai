@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Moreno Valley",
+    "city_slug": "moreno-valley",
+    "canonical_path": "/united-states/california/moreno-valley",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Moreno Valley Animal Shelter",
+      "website_url": "http://www.moval.org/animals",
+      "phone": "951-413-3790",
+      "email": "animalshelter@moval.org",
+      "address_text": "14041 Elsworth Street, Moreno Valley, CA 92553"
+    },
+    {
+      "name": "Riverside County Department of Animal Services",
+      "website_url": "https://rcdas.org",
+      "phone": "951-358-7387",
+      "email": "shelterinfo@rivco.org",
+      "address_text": "6851 Van Buren Blvd, Jurupa Valley, CA 92509"
+    },
+    {
+      "name": "Mary S. Roberts Pet Adoption Center",
+      "website_url": "https://petsadoption.org",
+      "phone": "951-688-4340",
+      "email": "info@petsadoption.org",
+      "address_text": "6165 Industrial Avenue, Riverside, CA 92504"
+    },
+    {
+      "name": "Humane Society of San Bernardino Valley",
+      "website_url": "https://hssbv.org",
+      "phone": "909-386-1400",
+      "email": "hssbv@hssbv.org",
+      "address_text": "374 West Belmont Street, San Bernardino, CA 92401"
+    },
+    {
+      "name": "Foster Army Animal Rescue",
+      "website_url": "https://www.fosterarmy.org",
+      "phone": "951-222-2104",
+      "email": "info@fosterarmy.org",
+      "address_text": "3564 Central Avenue, Riverside, CA 92506"
+    },
+    {
+      "name": "Room 8 Memorial Cat Foundation",
+      "website_url": "https://www.room8cats.org",
+      "phone": "951-681-9609",
+      "email": "info@room8cats.org",
+      "address_text": "8259 Mission Blvd, Jurupa Valley, CA 92509"
+    },
+    {
+      "name": "Yucaipa Animal Placement Society",
+      "website_url": "https://www.yaps.org",
+      "phone": "909-790-1440",
+      "email": "info@yaps.org",
+      "address_text": "11974 2nd Street, Yucaipa, CA 92399"
+    },
+    {
+      "name": "Redlands Animal Shelter",
+      "website_url": "https://www.cityofredlands.org/animal-shelter",
+      "phone": "909-798-7644",
+      "email": null,
+      "address_text": "504 N. Kansas Street, Redlands, CA 92373"
+    },
+    {
+      "name": "San Bernardino County Animal Care & Control",
+      "website_url": "https://animalcare.sbcounty.gov",
+      "phone": "800-472-5609",
+      "email": null,
+      "address_text": "19777 Shelter Way, Devore, CA 92407"
+    },
+    {
+      "name": "Areane's Animal Rescue",
+      "website_url": "https://www.areanesanimalrescue.com",
+      "phone": "951-357-5555",
+      "email": "areanesanimalrescue@gmail.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Moreno Valley",
+    "Moreno Valley Lost and Found Pets",
+    "Lost & Found Pets Moreno Valley/Riverside CA",
+    "LOST AND FOUND PETS IN MORENO VALLEY CA",
+    "Moreno Valley/Riverside Pets - Lost, Found & Rehoming",
+    "Moreno Valley & Perris Lost and Found Pets",
+    "Lost & Found Animals of Riverside/Moreno Valley",
+    "Inland Empire Lost and Found Pets"
+  ],
+  "social_groups": []
+}

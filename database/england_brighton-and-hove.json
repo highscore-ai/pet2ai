@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "ENG",
+    "province_slug": "england",
+    "city_name": "Brighton and Hove",
+    "city_slug": "brighton-and-hove",
+    "canonical_path": "/united-kingdom/england/brighton-and-hove",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "Brighton & Hove City Council Animal Welfare Team",
+      "website_url": "https://www.brighton-hove.gov.uk/report-lost-or-found-dog",
+      "phone": "01273 294266",
+      "email": "animalwardens@brighton-hove.gov.uk",
+      "address_text": "Hove Town Hall, Norton Road, Hove, BN3 3BQ"
+    },
+    {
+      "name": "RSPCA Brighton & The Heart of Sussex Branch",
+      "website_url": "https://rspca-brighton.org.uk/",
+      "phone": "01273 554218",
+      "email": "info@rspcabrighton.org.uk",
+      "address_text": "Patcham Animal Centre, Braypool Lane, Brighton, BN1 8ZH"
+    },
+    {
+      "name": "Dogs Trust Shoreham",
+      "website_url": "https://www.dogstrust.org.uk/our-centres/shoreham",
+      "phone": "01273 452576",
+      "email": "info@dogstrust.org.uk",
+      "address_text": "Brighton Road, Shoreham-by-Sea, BN43 5LT"
+    },
+    {
+      "name": "Raystede Centre for Animal Welfare",
+      "website_url": "https://www.raystede.org/",
+      "phone": "01825 840252",
+      "email": "info@raystede.org",
+      "address_text": "The Broyle, Ringmer, East Sussex, BN8 5AJ"
+    },
+    {
+      "name": "Wadars Animal Rescue",
+      "website_url": "https://www.wadars.co.uk/",
+      "phone": "01903 247111",
+      "email": "enquiries@wadars.co.uk",
+      "address_text": "Hangleton Lane, Ferring, Worthing, BN12 6PP"
+    },
+    {
+      "name": "The Kit Wilson Trust for Animal Welfare",
+      "website_url": "https://www.kitwilsontrust.org.uk/",
+      "phone": "01825 830444",
+      "email": "reception@kitwilsontrust.org.uk",
+      "address_text": "Stonehurst Lane, Hadlow Down, Near Uckfield, East Sussex, TN22 4ED"
+    },
+    {
+      "name": "Sussex Pet Rescue",
+      "website_url": "http://www.sussexpetrescue.org/",
+      "phone": "01444 882037",
+      "email": "enquiries@sussexpetrescue.org",
+      "address_text": null
+    },
+    {
+      "name": "Lost Cats Brighton",
+      "website_url": "https://www.lostcatsbrighton.org.uk/",
+      "phone": "01273 076944",
+      "email": "info@lostcatsbrighton.org.uk",
+      "address_text": null
+    },
+    {
+      "name": "Cats Protection Brighton & Hove Branch",
+      "website_url": "https://www.cats.org.uk/brighton",
+      "phone": "01273 610306",
+      "email": "lostandfound@brighton.cats.org.uk",
+      "address_text": null
+    },
+    {
+      "name": "City Cat Shelter",
+      "website_url": "https://citycatshelter.co.uk/",
+      "phone": "01273 606843",
+      "email": "info@citycatshelter.co.uk",
+      "address_text": "14 Ingham Drive, Brighton, BN1 9GL"
+    }
+  ],
+  "facebook_groups": [
+    "Brighton Dogwatch",
+    "Lost and Found Pets in Brighton and Hove",
+    "Hove and Portslade Lost and Found Pets",
+    "Sussex Lost and Found Pets",
+    "Brighton Cats - Lost, Found & Advice",
+    "Brighton and Hove Dog Community",
+    "Lost Cats Brighton",
+    "Brighton & Hove Lost and Found"
+  ],
+  "social_groups": []
+}

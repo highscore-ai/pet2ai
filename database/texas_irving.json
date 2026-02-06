@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Irving",
+    "city_slug": "irving",
+    "canonical_path": "/united-states/texas/irving",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Irving Animal Services",
+      "website_url": "https://www.cityofirving.org/388/Animal-Services",
+      "phone": "(972) 721-2256",
+      "email": "animal-services@cityofirving.org",
+      "address_text": "4140 Valley View Ln, Irving, TX 75038"
+    },
+    {
+      "name": "DFW Humane Society",
+      "website_url": "https://www.dfwhumane.com",
+      "phone": "(972) 721-7788",
+      "email": "info@dfwhumane.com",
+      "address_text": "4140 Valley View Ln, Irving, TX 75038"
+    },
+    {
+      "name": "Operation Kindness",
+      "website_url": "https://www.operationkindness.org",
+      "phone": "(972) 418-7297",
+      "email": "ok@operationkindness.org",
+      "address_text": "3201 Earhart Drive, Carrollton, TX 75006"
+    },
+    {
+      "name": "SPCA of Texas",
+      "website_url": "https://spca.org",
+      "phone": "(214) 742-7722",
+      "email": "spca@spca.org",
+      "address_text": "2400 Lone Star Dr, Dallas, TX 75212"
+    },
+    {
+      "name": "Dallas Animal Services",
+      "website_url": "https://bedallas90.org",
+      "phone": "(214) 670-6800",
+      "email": "dasadopt@dallascityhall.com",
+      "address_text": "1818 N Westmoreland Rd, Dallas, TX 75212"
+    },
+    {
+      "name": "Animal Rescue of Texas",
+      "website_url": "https://www.animalrescuetx.org",
+      "phone": "(214) 363-2704",
+      "email": "animalrescuetexas@gmail.com",
+      "address_text": "PO Box 600652, Dallas, TX 75360"
+    },
+    {
+      "name": "Paws in the City",
+      "website_url": "https://www.pawsinthecity.org",
+      "phone": "(214) 614-8255",
+      "email": "info@pawsinthecity.org",
+      "address_text": "PO Box 7035, Dallas, TX 75209"
+    },
+    {
+      "name": "DFW Rescue Me",
+      "website_url": "https://www.dfwrescueme.org",
+      "phone": "(214) 732-5205",
+      "email": "info@dfwrescueme.org",
+      "address_text": "10008 Creek De Berry, Aubrey, TX 76227"
+    },
+    {
+      "name": "Feral Friends Community Cat Alliance",
+      "website_url": "https://feralfriends.org",
+      "phone": "(972) 671-0429",
+      "email": "info@feralfriends.org",
+      "address_text": "PO Box 832857, Richardson, TX 75083"
+    },
+    {
+      "name": "Golden Retriever Rescue of North Texas",
+      "website_url": "https://grrnt.org",
+      "phone": "(214) 750-4776",
+      "email": "info@grrnt.org",
+      "address_text": "PO Box 670403, Dallas, TX 75267"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Irving, TX",
+    "Irving, TX - Lost Dogs, Cats & Pets",
+    "Lost & Found Pets of Dallas / Fort Worth",
+    "DFW Lost and Found Pets",
+    "Lost Pets of Irving, TX",
+    "Irving Animal Services - Lost & Found",
+    "North Texas Lost and Found Pets",
+    "Lost and Found Pets of DFW"
+  ],
+  "social_groups": []
+}

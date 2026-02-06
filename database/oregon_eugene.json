@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "OR",
+    "province_slug": "oregon",
+    "city_name": "Eugene",
+    "city_slug": "eugene",
+    "canonical_path": "/united-states/oregon/eugene",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Greenhill Humane Society",
+      "website_url": "https://www.green-hill.org",
+      "phone": "(541) 689-1503",
+      "email": "info@green-hill.org",
+      "address_text": "88530 Green Hill Rd, Eugene, OR 97402"
+    },
+    {
+      "name": "Lane County Animal Services",
+      "website_url": "https://www.lanecounty.org/animalservices",
+      "phone": "(541) 682-3645",
+      "email": "lcas@lanecounty.org",
+      "address_text": "3040 N Delta Hwy, Eugene, OR 97408"
+    },
+    {
+      "name": "S.A.R.A. (Shelter Animal Rescue Alliance)",
+      "website_url": "https://www.sarasavesanimals.org",
+      "phone": "(541) 607-8892",
+      "email": "info@sarasavesanimals.org",
+      "address_text": "871 River Rd, Eugene, OR 97404"
+    },
+    {
+      "name": "West Coast Dog and Cat Rescue",
+      "website_url": "https://www.westcoastdogandcat.org",
+      "phone": "(541) 225-4955",
+      "email": "info@westcoastdogandcat.org",
+      "address_text": "PO Box 72501, Springfield, OR 97475"
+    },
+    {
+      "name": "Cat Rescue & Adoption Network",
+      "website_url": "https://www.catrescues.org",
+      "phone": "(541) 225-4955",
+      "email": "info@catrescues.org",
+      "address_text": "PO Box 7251, Springfield, OR 97475"
+    },
+    {
+      "name": "SevaDog",
+      "website_url": "https://www.sevadog.org",
+      "phone": "(541) 225-8321",
+      "email": "sevadogrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Luv-A-Bull Dog Rescue",
+      "website_url": "https://www.luv-a-bull.com",
+      "phone": "(541) 513-5831",
+      "email": "luvabullrescue@gmail.com",
+      "address_text": "PO Box 40483, Eugene, OR 97404"
+    },
+    {
+      "name": "Lucky Paws Rescue",
+      "website_url": "https://www.luckypawsrescue.org",
+      "phone": "(541) 914-1845",
+      "email": "luckypawsrescue@hotmail.com",
+      "address_text": "PO Box 41492, Eugene, OR 97404"
+    },
+    {
+      "name": "Save the Pets",
+      "website_url": "https://www.savethepets.net",
+      "phone": "(541) 246-4442",
+      "email": "info@savethepets.net",
+      "address_text": "PO Box 511, Eugene, OR 97440"
+    },
+    {
+      "name": "Pro-Bone-O",
+      "website_url": "https://www.proboneo.org",
+      "phone": "(541) 607-8089",
+      "email": "info@proboneo.org",
+      "address_text": "PO Box 11211, Eugene, OR 97440"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Eugene and Springfield Oregon",
+    "Lane County, OR - Lost & Found Pets",
+    "Eugene / Springfield Lost and Found Pets",
+    "Lost & Found Pets of Lane County",
+    "Eugene Springfield Area Lost & Found Cats",
+    "Creswell/Eugene/Springfield/Cottage Grove Lost & Found Pets",
+    "Lost/Found/Sighted Pets Eugene Springfield & Surrounding Areas"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,93 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Midland",
+    "city_slug": "midland",
+    "canonical_path": "/united-states/texas/midland",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Midland Animal Services",
+      "website_url": "https://www.midlandtexas.gov/221/Animal-Services",
+      "phone": "432-685-7420",
+      "email": "animalservices@midlandtexas.gov",
+      "address_text": "1200 N Fairgrounds Rd, Midland, TX 79701"
+    },
+    {
+      "name": "Midland Humane Coalition",
+      "website_url": "https://www.midlandhumane.org/",
+      "phone": "432-553-4122",
+      "email": "info@midlandhumane.org",
+      "address_text": "4206 W Loop 250 N, Midland, TX 79707"
+    },
+    {
+      "name": "Lone Star Sanctuary for Animals",
+      "website_url": "https://www.lonestarsanctuary.org/",
+      "phone": "432-683-7387",
+      "email": "lsanimal@yahoo.com",
+      "address_text": "4200 Fairgrounds Rd, Midland, TX 79705"
+    },
+    {
+      "name": "Fix West Texas",
+      "website_url": "https://fixwesttexas.org/",
+      "phone": "432-999-3878",
+      "email": "info@fixwesttexas.org",
+      "address_text": "4910 W Cuthbert Ave, Midland, TX 79707"
+    },
+    {
+      "name": "Grand Companions",
+      "website_url": "https://www.grandcompanions.org/",
+      "phone": "432-426-3724",
+      "email": "info@grandcompanions.org",
+      "address_text": "701 Sheffield St, Fort Davis, TX 79734"
+    },
+    {
+      "name": "Midland Cat Wranglers",
+      "website_url": "https://www.midlandcatwranglers.org/",
+      "phone": null,
+      "email": "midlandcatwranglers@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Paws of the Basin",
+      "website_url": "https://www.pawsofthebasin.org/",
+      "phone": null,
+      "email": "info@pawsofthebasin.org",
+      "address_text": null
+    },
+    {
+      "name": "Bust Em' Boot Em' Texas Rescue",
+      "website_url": "https://www.bustembootem.org/",
+      "phone": "432-416-0441",
+      "email": "bustembootem@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Safe Place Animal Rescue",
+      "website_url": "https://www.safeplaceanimalrescue.com/",
+      "phone": null,
+      "email": "sparwesttexas@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Dusty Puddles Dachshund Rescue",
+      "website_url": "https://www.dustypuddles.org/",
+      "phone": "806-535-6490",
+      "email": "dustypuddlesdr@gmail.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Midland, TX",
+    "Lost & Found Pets - Midland/Odessa",
+    "Lost and Found Pets of the Permian Basin",
+    "Midland/Odessa Lost & Found Pets",
+    "Midland TX - Lost & Found Pets",
+    "Missing Pets of Midland & Odessa"
+  ],
+  "social_groups": []
+}

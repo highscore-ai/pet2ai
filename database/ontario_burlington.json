@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "ON",
+    "province_slug": "ontario",
+    "city_name": "Burlington",
+    "city_slug": "burlington",
+    "canonical_path": "/canada/ontario/burlington",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Burlington Animal Services",
+      "website_url": "https://www.burlington.ca/en/animals-and-pets/animal-services.aspx",
+      "phone": "905-335-3030",
+      "email": "animalservices@burlington.ca",
+      "address_text": "2424 Industrial St, Burlington, ON L7P 1A5"
+    },
+    {
+      "name": "Burlington Humane Society",
+      "website_url": "https://burlingtonhumane.ca/",
+      "phone": "905-637-7325",
+      "email": "info@burlingtonhumane.ca",
+      "address_text": "740 Appleby Line, Burlington, ON L7L 2Y7"
+    },
+    {
+      "name": "Hamilton/Burlington SPCA",
+      "website_url": "https://www.hbspca.com/",
+      "phone": "905-574-7722",
+      "email": "info@hbspca.com",
+      "address_text": "245 Dartnall Rd, Hamilton, ON L8W 3V9"
+    },
+    {
+      "name": "Oakville & Milton Humane Society",
+      "website_url": "https://omhs.ca/",
+      "phone": "905-845-1551",
+      "email": "shelter@omhs.ca",
+      "address_text": "445 Cornwall Rd, Oakville, ON L6J 7S8"
+    },
+    {
+      "name": "Animal Adoptions of Flamborough",
+      "website_url": "https://www.anadoptflam.com/",
+      "phone": "905-689-7801",
+      "email": "anadoptflam@gmail.com",
+      "address_text": "1269 Centre Rd, Waterdown, ON L8B 1K3"
+    },
+    {
+      "name": "Team Dog Rescue",
+      "website_url": "https://teamdogrescue.ca/",
+      "phone": null,
+      "email": "info@teamdogrescue.ca",
+      "address_text": null
+    },
+    {
+      "name": "Save Me Dog Rescue",
+      "website_url": "https://savemedogrescue.ca/",
+      "phone": null,
+      "email": "info@savemedogrescue.ca",
+      "address_text": null
+    },
+    {
+      "name": "Pantry Four Paws",
+      "website_url": "https://www.pantryfourpaws.ca/",
+      "phone": null,
+      "email": "pantryfourpaws@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Ninth Life Cat Rescue",
+      "website_url": "https://ninthlifecatrescue.org/",
+      "phone": "905-301-3532",
+      "email": "info@ninthlifecatrescue.org",
+      "address_text": null
+    },
+    {
+      "name": "Abandoned Cat Rescue",
+      "website_url": "https://abandonedcatrescue.org/",
+      "phone": "905-634-1520",
+      "email": "abandonedcatrescue@hotmail.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Burlington, Ontario",
+    "Lost and Found Pets - Hamilton, Burlington, Oakville and surrounding areas",
+    "Lost and Found Pets - Halton Region",
+    "Lost Dogs Ontario",
+    "Helping Lost Pets Ontario",
+    "Burlington, Ontario - Lost & Found Pets",
+    "Pet Sighting/Lost and Found Hamilton, Burlington, Oakville, Milton & Area",
+    "Lost and Found Cats Ontario"
+  ],
+  "social_groups": []
+}

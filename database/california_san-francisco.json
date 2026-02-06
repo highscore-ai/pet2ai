@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "San Francisco",
+    "city_slug": "san-francisco",
+    "canonical_path": "/united-states/california/san-francisco",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "San Francisco Animal Care & Control",
+      "website_url": "https://www.sfanimalcare.org",
+      "phone": "(415) 554-6364",
+      "email": "acc@sfgov.org",
+      "address_text": "1419 Bryant St, San Francisco, CA 94103"
+    },
+    {
+      "name": "San Francisco SPCA",
+      "website_url": "https://www.sfspca.org",
+      "phone": "(415) 554-3000",
+      "email": "info@sfspca.org",
+      "address_text": "201 Alabama St, San Francisco, CA 94103"
+    },
+    {
+      "name": "Muttville Senior Dog Rescue",
+      "website_url": "https://muttville.org",
+      "phone": "(415) 272-4172",
+      "email": "info@muttville.org",
+      "address_text": "255 Alabama St, San Francisco, CA 94103"
+    },
+    {
+      "name": "Family Dog Rescue",
+      "website_url": "https://www.familydogrescue.org",
+      "phone": "(415) 902-1404",
+      "email": "info@familydogrescue.org",
+      "address_text": "2253 Shafter Ave, San Francisco, CA 94124"
+    },
+    {
+      "name": "Rocket Dog Rescue",
+      "website_url": "https://www.rocketdogrescue.org",
+      "phone": "(415) 757-6733",
+      "email": "info@rocketdogrescue.org",
+      "address_text": "P.O. Box 460826, San Francisco, CA 94146"
+    },
+    {
+      "name": "Wonder Dog Rescue",
+      "website_url": "https://wonderdogrescue.org",
+      "phone": "(415) 621-3647",
+      "email": "info@wonderdogrescue.org",
+      "address_text": "2926 16th St, San Francisco, CA 94103"
+    },
+    {
+      "name": "Grateful Dogs Rescue",
+      "website_url": "https://www.gratefuldogsrescue.org",
+      "phone": "(415) 902-2336",
+      "email": "info@gratefuldogsrescue.org",
+      "address_text": "P.O. Box 411013, San Francisco, CA 94141"
+    },
+    {
+      "name": "Give Me Shelter Cat Rescue",
+      "website_url": "https://www.givemeshelterinc.org",
+      "phone": null,
+      "email": "info@givemeshelterinc.org",
+      "address_text": "P.O. Box 411013, San Francisco, CA 94141"
+    },
+    {
+      "name": "Saving Grace Rescue",
+      "website_url": "http://www.savinggracerescue.com",
+      "phone": "(415) 305-6490",
+      "email": "info@savinggracerescue.com",
+      "address_text": "San Francisco, CA"
+    },
+    {
+      "name": "Toni's Kitty Rescue",
+      "website_url": "https://www.toniskittyrescue.org",
+      "phone": "(415) 515-5197",
+      "email": "info@toniskittyrescue.org",
+      "address_text": "San Francisco, CA"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of San Francisco, CA",
+    "Lost and Found Pets of the San Francisco Bay Area",
+    "San Francisco Community Pets Lost and Found",
+    "Lost & Found Cats of San Francisco",
+    "SF Bay Area Lost and Found Pets",
+    "Lost Cats San Francisco",
+    "Lost Dogs San Francisco",
+    "San Francisco, CA - Lost & Found Pets, Help Them Get Home"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "AZ",
+    "province_slug": "arizona",
+    "city_name": "Surprise",
+    "city_slug": "surprise",
+    "canonical_path": "/united-states/arizona/surprise",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "City of Surprise Animal Control",
+      "website_url": "https://www.surpriseaz.gov/155/Animal-Control",
+      "phone": "623-222-4000",
+      "email": "animal.control@surpriseaz.gov",
+      "address_text": "14250 W. Statler Blvd, Surprise, AZ 85374"
+    },
+    {
+      "name": "Maricopa County Animal Care and Control",
+      "website_url": "https://www.maricopa.gov/436/Animal-Care-Control",
+      "phone": "602-506-7387",
+      "email": null,
+      "address_text": "2500 S 27th Ave, Phoenix, AZ 85009"
+    },
+    {
+      "name": "Arizona Humane Society",
+      "website_url": "https://www.azhumane.org",
+      "phone": "602-997-7585",
+      "email": "info@azhumane.org",
+      "address_text": "1515 S. 22nd Ave, Phoenix, AZ 85009"
+    },
+    {
+      "name": "Friends of Surprise Animal Shelter",
+      "website_url": "https://www.friendsofsurpriseanimalshelter.com",
+      "phone": "623-466-5058",
+      "email": "info@friendsofsurpriseanimalshelter.com",
+      "address_text": "13450 W. Village Dr. #101, Surprise, AZ 85374"
+    },
+    {
+      "name": "Sun Cities 4 Paws Rescue",
+      "website_url": "https://4pawsrescue.org",
+      "phone": "623-876-8778",
+      "email": "4pawsrescue@outlook.com",
+      "address_text": "11129 W Michigan Ave, Youngtown, AZ 85363"
+    },
+    {
+      "name": "HALO Animal Rescue",
+      "website_url": "https://www.halorescue.org",
+      "phone": "602-506-3240",
+      "email": "info@halorescue.org",
+      "address_text": "3227 E. Bell Road, Suite D151, Phoenix, AZ 85032"
+    },
+    {
+      "name": "Arizona Animal Welfare League & SPCA",
+      "website_url": "https://aawl.org",
+      "phone": "602-273-6852",
+      "email": "info@aawl.org",
+      "address_text": "25 N. 40th St, Phoenix, AZ 85034"
+    },
+    {
+      "name": "Sun City West Animal Rescue",
+      "website_url": "https://scw-animal-rescue.com",
+      "phone": "623-455-2236",
+      "email": null,
+      "address_text": "13575 W Camino Del Sol, Sun City West, AZ 85375"
+    },
+    {
+      "name": "Valley Dogs Rescue",
+      "website_url": "http://www.valleydogs.org",
+      "phone": "480-415-3850",
+      "email": "valleydogsrescue@gmail.com",
+      "address_text": "PO Box 1134, Gilbert, AZ 85299"
+    },
+    {
+      "name": "Lucky Dog Rescue",
+      "website_url": "http://www.luckydogrescue.org",
+      "phone": "480-704-4628",
+      "email": "info@luckydogrescue.org",
+      "address_text": "PO Box 25211, Scottsdale, AZ 85255"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Surprise AZ",
+    "Lost & Found Pets of Surprise, AZ and surrounding West Valley",
+    "West Valley Lost and Found Pets",
+    "Lost and Found Pets of Maricopa County",
+    "Lost and Found Pets in Surprise/El Mirage/Sun City/Youngtown AZ",
+    "Arizona Lost and Found Pets",
+    "Surprise, AZ Lost/Found/Sightings",
+    "Stray and Lost Pets of Surprise AZ"
+  ],
+  "social_groups": []
+}

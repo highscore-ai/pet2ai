@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "GA",
+    "province_slug": "georgia",
+    "city_name": "Atlanta",
+    "city_slug": "atlanta",
+    "canonical_path": "/united-states/georgia/atlanta",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Fulton County Animal Services",
+      "website_url": "https://fultonanimalservices.com",
+      "phone": "(404) 613-0358",
+      "email": "info@fultonanimalservices.com",
+      "address_text": "1251 Fulton Industrial Blvd NW, Atlanta, GA 30336"
+    },
+    {
+      "name": "DeKalb County Animal Services",
+      "website_url": "https://dekalbanimalservices.com",
+      "phone": "(404) 294-2996",
+      "email": "info@dekalbanimalservices.com",
+      "address_text": "3280 Chamblee Dunwoody Rd, Chamblee, GA 30341"
+    },
+    {
+      "name": "Atlanta Humane Society",
+      "website_url": "https://atlantahumane.org",
+      "phone": "(404) 875-5331",
+      "email": "info@atlantahumane.org",
+      "address_text": "1551 Perry Blvd NW, Atlanta, GA 30318"
+    },
+    {
+      "name": "Lifeline Animal Project",
+      "website_url": "https://lifelineanimal.org",
+      "phone": "(404) 292-8800",
+      "email": "info@lifelineanimal.org",
+      "address_text": "3180 Presidential Dr, Atlanta, GA 30340"
+    },
+    {
+      "name": "PAWS Atlanta",
+      "website_url": "https://www.pawsatlanta.org",
+      "phone": "(770) 593-1155",
+      "email": "info@pawsatlanta.org",
+      "address_text": "5287 Covington Hwy, Decatur, GA 30035"
+    },
+    {
+      "name": "Best Friends Animal Society - Atlanta",
+      "website_url": "https://bestfriends.org/atlanta",
+      "phone": "(404) 815-6680",
+      "email": "atlanta@bestfriends.org",
+      "address_text": "1692 Oak St SE, Marietta, GA 30060"
+    },
+    {
+      "name": "Furkids",
+      "website_url": "https://furkids.org",
+      "phone": "(770) 613-0009",
+      "email": "info@furkids.org",
+      "address_text": "5235 Union Hill Rd, Cumming, GA 30040"
+    },
+    {
+      "name": "Angels Among Us Pet Rescue",
+      "website_url": "https://angelsrescue.org",
+      "phone": "(877) 404-5874",
+      "email": "info@angelsrescue.org",
+      "address_text": "PO Box 821, Alpharetta, GA 30009"
+    },
+    {
+      "name": "Atlanta Lab Rescue",
+      "website_url": "https://www.atlantalabrescue.com",
+      "phone": null,
+      "email": "info@atlantalabrescue.com",
+      "address_text": "PO Box 247, Alpharetta, GA 30009"
+    },
+    {
+      "name": "Golden Retriever Rescue of Atlanta",
+      "website_url": "https://www.grra.com",
+      "phone": "(678) 357-8610",
+      "email": "info@grra.com",
+      "address_text": "PO Box 76243, Atlanta, GA 30358"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Greater Atlanta",
+    "Lost and Found Pets Atlanta GA",
+    "Fulton County Lost and Found Pets",
+    "DeKalb County GA - Lost and Found Pets",
+    "Lost and Found Pets of Metro Atlanta",
+    "Buckhead Lost and Found Pets",
+    "Lost Pets - Atlanta",
+    "Found and Lost Pets of Georgia"
+  ],
+  "social_groups": []
+}

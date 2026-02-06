@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "FL",
+    "province_slug": "florida",
+    "city_name": "Pembroke Pines",
+    "city_slug": "pembroke-pines",
+    "canonical_path": "/united-states/florida/pembroke-pines",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Broward County Animal Care",
+      "website_url": "https://www.broward.org/Animal",
+      "phone": "954-359-1313",
+      "email": "animalcare@broward.org",
+      "address_text": "2400 SW 42nd St, Fort Lauderdale, FL 33312"
+    },
+    {
+      "name": "Humane Society of Broward County",
+      "website_url": "https://humanebroward.com",
+      "phone": "954-989-3977",
+      "email": "info@hsbroward.com",
+      "address_text": "2070 Griffin Rd, Fort Lauderdale, FL 33312"
+    },
+    {
+      "name": "Pooches in Pines",
+      "website_url": "https://www.poochesinpines.com",
+      "phone": "954-431-2200",
+      "email": "info@poochesinpines.com",
+      "address_text": "9500 Pines Blvd, Pembroke Pines, FL 33024"
+    },
+    {
+      "name": "Abandoned Pet Rescue",
+      "website_url": "https://abandonedpetrescue.org",
+      "phone": "954-728-9010",
+      "email": "info@abandonedpetrescue.org",
+      "address_text": "1137 NE 9th Ave, Fort Lauderdale, FL 33304"
+    },
+    {
+      "name": "Good Karma Pet Rescue",
+      "website_url": "https://www.goodkarmapetrescue.org",
+      "phone": "754-200-1738",
+      "email": "info@goodkarmapetrescue.org",
+      "address_text": "3601 W Commercial Blvd, Fort Lauderdale, FL 33309"
+    },
+    {
+      "name": "Saving Sage Animal Rescue",
+      "website_url": "https://savingsagerescue.org",
+      "phone": "954-648-2793",
+      "email": "savingsagerescue@gmail.com",
+      "address_text": "2875 W Broward Blvd, Fort Lauderdale, FL 33312"
+    },
+    {
+      "name": "Stray Aid & Rescue",
+      "website_url": "https://strayaid.org",
+      "phone": "754-223-5378",
+      "email": null,
+      "address_text": "2131 Stirling Rd, Fort Lauderdale, FL 33312"
+    },
+    {
+      "name": "Wonder Paws Rescue",
+      "website_url": "https://www.wonderpawsrescue.com",
+      "phone": "954-701-4437",
+      "email": "info@wonderpawsrescue.com",
+      "address_text": "1335 SW 17th St, Fort Lauderdale, FL 33315"
+    },
+    {
+      "name": "Beyond Nine Cat Rescue",
+      "website_url": "https://beyondninecatrescue.org",
+      "phone": "954-200-5847",
+      "email": "beyondninecatrescue@gmail.com",
+      "address_text": "5900 NW 1st Ave, Pompano Beach, FL 33064"
+    },
+    {
+      "name": "Grateful Paws Dog & Cat Rescue",
+      "website_url": "https://gratefulpaws.org",
+      "phone": "954-462-8840",
+      "email": "info@gratefulpaws.org",
+      "address_text": "1335 SW 17th St, Fort Lauderdale, FL 33315"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Pembroke Pines",
+    "Lost and Found Pets of Broward County",
+    "Lost and Found Pets Miramar & Pembroke Pines",
+    "Lost and Found Pets Miami and Broward",
+    "Lost & Found Pets of South Florida",
+    "Broward County Lost and Found Pets",
+    "Lost and Found Pets - Broward & Palm Beach Counties",
+    "Pembroke Pines Community Lost and Found Pets"
+  ],
+  "social_groups": []
+}

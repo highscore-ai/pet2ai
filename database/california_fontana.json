@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Fontana",
+    "city_slug": "fontana",
+    "canonical_path": "/united-states/california/fontana",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Fontana Animal Services",
+      "website_url": "https://www.fontana.org/211/Animal-Services",
+      "phone": "(909) 350-7620",
+      "email": null,
+      "address_text": "17788 Miller Ave, Fontana, CA 92336"
+    },
+    {
+      "name": "San Bernardino County Animal Care - Devore Shelter",
+      "website_url": "https://animalcare.sbcounty.gov/",
+      "phone": "(909) 386-9820",
+      "email": "animalcare@dph.sbcounty.gov",
+      "address_text": "19777 Shelter Way, San Bernardino, CA 92407"
+    },
+    {
+      "name": "Inland Valley Humane Society & SPCA",
+      "website_url": "https://www.ivhsspca.org/",
+      "phone": "(909) 623-9777",
+      "email": "info@ivhsspca.org",
+      "address_text": "500 Humane Way, Pomona, CA 91766"
+    },
+    {
+      "name": "Rancho Cucamonga Animal Care Center",
+      "website_url": "https://www.rcpark.com/services/animal-care-center",
+      "phone": "(909) 466-7387",
+      "email": null,
+      "address_text": "11780 Arrow Route, Rancho Cucamonga, CA 91730"
+    },
+    {
+      "name": "Mary S. Roberts Pet Adoption Center",
+      "website_url": "https://petsadoption.org/",
+      "phone": "(951) 688-4340",
+      "email": "info@petsadoption.org",
+      "address_text": "6165 Industrial Ave, Riverside, CA 92504"
+    },
+    {
+      "name": "Friends of Upland Animal Shelter",
+      "website_url": "https://www.friendsofuplandanimalshelter.org/",
+      "phone": "(909) 931-4185",
+      "email": "info@friendsofupland.org",
+      "address_text": "1275 San Bernardino Rd, Upland, CA 91786"
+    },
+    {
+      "name": "Priceless Pets",
+      "website_url": "https://pricelesspetsrescue.org/",
+      "phone": "(909) 203-3695",
+      "email": "info@pricelesspetsrescue.org",
+      "address_text": "15330 Central Ave, Chino, CA 91710"
+    },
+    {
+      "name": "It’s A Dog’s Life Rescue",
+      "website_url": "https://itsadogsliferescue.com/",
+      "phone": "(909) 941-8300",
+      "email": "itsadogsliferescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Rescue and Rehome",
+      "website_url": "https://www.rescueandrehome.org/",
+      "phone": "(951) 203-1250",
+      "email": "rescueandrehome.riverside@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Humane Society of San Bernardino Valley",
+      "website_url": "https://hssbv.org/",
+      "phone": "(909) 386-1400",
+      "email": null,
+      "address_text": "374 W Orange Show Rd, San Bernardino, CA 92408"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Fontana & Surrounding areas",
+    "Fontana/Rialto/Bloomington Lost and Found Pets",
+    "LOST AND FOUND PETS INLAND EMPIRE",
+    "Missing Pets Fontana",
+    "San Bernardino County Lost & Found Pets",
+    "Lost and Found Pets of Fontana",
+    "Lost and Found Pets Inland Empire CA",
+    "Lost Dogs of the Inland Empire"
+  ],
+  "social_groups": []
+}

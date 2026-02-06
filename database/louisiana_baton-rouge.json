@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "LA",
+    "province_slug": "louisiana",
+    "city_name": "Baton Rouge",
+    "city_slug": "baton-rouge",
+    "canonical_path": "/united-states/louisiana/baton-rouge",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "East Baton Rouge Parish Animal Control and Rescue Center",
+      "website_url": "https://www.brla.gov/148/Animal-Control",
+      "phone": "225-774-7700",
+      "email": "animalcontrol@brla.gov",
+      "address_text": "2680 Progress Rd, Baton Rouge, LA 70807"
+    },
+    {
+      "name": "Companion Animal Alliance",
+      "website_url": "https://www.caabr.org",
+      "phone": "225-408-3040",
+      "email": "info@caabr.org",
+      "address_text": "2550 Gourrier Ave, Baton Rouge, LA 70820"
+    },
+    {
+      "name": "Capital Area Animal Welfare Society (CAAWS)",
+      "website_url": "https://www.caaws.org",
+      "phone": "225-752-5229",
+      "email": "caawsmail@gmail.com",
+      "address_text": "6357 Quinn Dr, Baton Rouge, LA 70817"
+    },
+    {
+      "name": "Cat Haven",
+      "website_url": "https://www.cathaven.org",
+      "phone": "225-636-2680",
+      "email": "info@cathaven.org",
+      "address_text": "11130 N Harrell's Ferry Rd, Baton Rouge, LA 70816"
+    },
+    {
+      "name": "Friends of the Animals Baton Rouge",
+      "website_url": "https://www.friendsoftheanimalsbr.org",
+      "phone": "225-239-2254",
+      "email": "friendsoftheanimalsbr@gmail.com",
+      "address_text": "8476 Highland Rd, Baton Rouge, LA 70808"
+    },
+    {
+      "name": "Yelp! Baton Rouge",
+      "website_url": "https://www.yelpbr.com",
+      "phone": "225-246-8610",
+      "email": "info@yelpbr.com",
+      "address_text": "10459 Airline Hwy, Baton Rouge, LA 70816"
+    },
+    {
+      "name": "Dante's Hope",
+      "website_url": "https://www.danteshope.com",
+      "phone": "225-936-3914",
+      "email": "danteshope@gmail.com",
+      "address_text": "PO Box 82301, Baton Rouge, LA 70884"
+    },
+    {
+      "name": "Animal Rescue of Louisiana",
+      "website_url": "https://www.arlouisiana.org",
+      "phone": "225-933-2810",
+      "email": "arlouisiana@gmail.com",
+      "address_text": "Baton Rouge, LA 70898"
+    },
+    {
+      "name": "Project Purr BR",
+      "website_url": "https://www.projectpurrbr.org",
+      "phone": "225-235-4340",
+      "email": "projectpurrbr@gmail.com",
+      "address_text": "Baton Rouge, LA 70810"
+    },
+    {
+      "name": "Rescue, Rehab, Rehome",
+      "website_url": "https://www.rrr-la.org",
+      "phone": null,
+      "email": "info@rrr-la.org",
+      "address_text": "Baton Rouge, LA 70817"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Baton Rouge",
+    "Baton Rouge Lost and Found Pets",
+    "Lost & Found Pets of East Baton Rouge Parish",
+    "Lost/Found/Sightings - Pets of Baton Rouge Area",
+    "Central, LA - Lost and Found Pets",
+    "Lost and Found Pets - Zachary & Baton Rouge Area",
+    "Baton Rouge, Louisiana Lost & Found Pets",
+    "Ascension and East Baton Rouge Parish Lost and Found Pets"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "San Bernardino",
+    "city_slug": "san-bernardino",
+    "canonical_path": "/united-states/california/san-bernardino",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "San Bernardino City Animal Services",
+      "website_url": "https://www.sbcity.org/city_hall/animal_services",
+      "phone": "(909) 384-1304",
+      "email": "animalservices@sbcity.org",
+      "address_text": "333 Chandler Place, San Bernardino, CA 92408"
+    },
+    {
+      "name": "San Bernardino County Animal Care - Devore Shelter",
+      "website_url": "https://animalcare.sbcounty.gov/",
+      "phone": "(909) 386-9820",
+      "email": "animalcare@dph.sbcounty.gov",
+      "address_text": "19777 Shelter Way, San Bernardino, CA 92407"
+    },
+    {
+      "name": "Humane Society of San Bernardino Valley",
+      "website_url": "https://hssbv.org/",
+      "phone": "(909) 386-1400",
+      "email": "info@hssbv.org",
+      "address_text": "374 W Orange Show Ln, San Bernardino, CA 92408"
+    },
+    {
+      "name": "Friends of San Bernardino City Animals",
+      "website_url": "https://www.friendsofsbcityanimals.org/",
+      "phone": "(909) 384-1304",
+      "email": "friendsofsbcityanimals@gmail.com",
+      "address_text": "333 Chandler Place, San Bernardino, CA 92408"
+    },
+    {
+      "name": "Cause for SB Paws",
+      "website_url": "https://www.causeforsbpaws.org/",
+      "phone": "(909) 312-3200",
+      "email": "cause4sbpaws@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Redlands Humane Society",
+      "website_url": "https://www.redlandshumane.org/",
+      "phone": "(909) 792-6199",
+      "email": "redlandshumane@igc.org",
+      "address_text": "P.O. Box 741, Redlands, CA 92373"
+    },
+    {
+      "name": "Mary S. Roberts Pet Adoption Center",
+      "website_url": "https://www.petsadoption.org/",
+      "phone": "(951) 688-4340",
+      "email": "info@petsadoption.org",
+      "address_text": "6165 Industrial Ave, Riverside, CA 92504"
+    },
+    {
+      "name": "Yucaipa Valley Animal Placement Society (YAPS)",
+      "website_url": "https://www.yaps.org/",
+      "phone": "(909) 790-1440",
+      "email": "info@yaps.org",
+      "address_text": "11937 13th Street, Yucaipa, CA 92399"
+    },
+    {
+      "name": "Hope to Home Dog Rescue",
+      "website_url": "https://www.hopetohomedogrescue.org/",
+      "phone": "(909) 645-0371",
+      "email": "hopetohomedogrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "It's All About the Cats",
+      "website_url": "https://www.itsallaboutthecats.org/",
+      "phone": "(909) 522-3498",
+      "email": "itsallaboutthecats@yahoo.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of San Bernardino",
+    "San Bernardino Lost and Found Pets",
+    "San Bernardino City & County - Lost and Found Pets",
+    "Lost & Found Pets - Inland Empire, CA",
+    "Lost and Found Pets of San Bernardino County",
+    "LOST AND FOUND PETS IN SAN BERNARDINO CITY AND COUNTY",
+    "San Bernardino Community Pet Page",
+    "Lost Pets of San Bernardino County"
+  ],
+  "social_groups": []
+}

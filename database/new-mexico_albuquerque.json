@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NM",
+    "province_slug": "new-mexico",
+    "city_name": "Albuquerque",
+    "city_slug": "albuquerque",
+    "canonical_path": "/united-states/new-mexico/albuquerque",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Albuquerque Animal Welfare Department",
+      "website_url": "https://www.cabq.gov/pets",
+      "phone": "505-768-2000",
+      "email": "animalwelfare@cabq.gov",
+      "address_text": "8920 Lomas Blvd NE, Albuquerque, NM 87112"
+    },
+    {
+      "name": "Animal Humane New Mexico",
+      "website_url": "https://animalhumanenm.org",
+      "phone": "505-255-5523",
+      "email": "info@animalhumanenm.org",
+      "address_text": "615 Virginia St SE, Albuquerque, NM 87108"
+    },
+    {
+      "name": "Bernalillo County Animal Care Services",
+      "website_url": "https://www.bernco.gov/animal-care-services/",
+      "phone": "505-468-7387",
+      "email": "animalcare@bernco.gov",
+      "address_text": "3001 2nd St SW, Albuquerque, NM 87105"
+    },
+    {
+      "name": "Watermelon Mountain Ranch",
+      "website_url": "https://www.wmranch.org",
+      "phone": "505-771-0140",
+      "email": "info@wmranch.org",
+      "address_text": "3251 Westphalia Blvd NE, Rio Rancho, NM 87144"
+    },
+    {
+      "name": "NMDOG",
+      "website_url": "https://www.nmdog.org",
+      "phone": "505-886-1744",
+      "email": "info@nmdog.org",
+      "address_text": "7820 Pan American Fwy NE, Ste 5, Albuquerque, NM 87109"
+    },
+    {
+      "name": "PACA (People's Anti-Cruelty Association)",
+      "website_url": "https://www.paca-nm.org",
+      "phone": "505-255-0544",
+      "email": "pacanm@aol.com",
+      "address_text": "PO Box 10305, Albuquerque, NM 87184"
+    },
+    {
+      "name": "Street Cat Hub",
+      "website_url": "https://www.streetcathub.org",
+      "phone": "505-247-9357",
+      "email": "info@streetcathub.org",
+      "address_text": "1516 1st St NW, Albuquerque, NM 87102"
+    },
+    {
+      "name": "Albuquerque Cat Action Team",
+      "website_url": "https://www.abqcat.org",
+      "phone": "505-323-2228",
+      "email": "info@abqcat.org",
+      "address_text": "10100 Trumbull Ave SE, Albuquerque, NM 87123"
+    },
+    {
+      "name": "Fat Katz",
+      "website_url": "https://www.fatkatz.org",
+      "phone": "505-293-2849",
+      "email": "fatkatznm@gmail.com",
+      "address_text": "1424 Eubank Blvd NE, Albuquerque, NM 87112"
+    },
+    {
+      "name": "Lap Dog Rescue of New Mexico",
+      "website_url": "https://www.lapdogrescue.org",
+      "phone": "505-934-2202",
+      "email": "info@lapdogrescue.org",
+      "address_text": "PO Box 1316, Tijeras, NM 87059"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Albuquerque",
+    "Lost and Found Pets of Albuquerque, NM",
+    "Lost and Found Pets - Albuquerque/Rio Rancho",
+    "Albuquerque & Surrounding Areas Lost & Found Pets",
+    "Westside Albuquerque Lost and Found Pets",
+    "Eastside Albuquerque Lost and Found Pets",
+    "Lost & Found Pets of Bernalillo County"
+  ],
+  "social_groups": []
+}

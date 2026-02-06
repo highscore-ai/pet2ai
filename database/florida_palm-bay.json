@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "FL",
+    "province_slug": "florida",
+    "city_name": "Palm Bay",
+    "city_slug": "palm-bay",
+    "canonical_path": "/united-states/florida/palm-bay",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Palm Bay Police Department Animal Control",
+      "website_url": "https://www.palmbayflorida.org/government/departments/police/animal-control",
+      "phone": "321-952-3456",
+      "email": null,
+      "address_text": "130 Malabar Rd SE, Palm Bay, FL 32907"
+    },
+    {
+      "name": "Brevard County Sheriff's Office Animal Services",
+      "website_url": "https://www.brevardsheriff.com/home/commands-services/operational-services/animal-services/",
+      "phone": "321-633-2024",
+      "email": "animal.services@bcso.us",
+      "address_text": "1515 Sarno Rd, Melbourne, FL 32935"
+    },
+    {
+      "name": "Brevard Humane Society",
+      "website_url": "https://brevardhumanesociety.org/",
+      "phone": "321-636-3343",
+      "email": "contact@brevardhumanesociety.org",
+      "address_text": "1020 Cox Rd, Cocoa, FL 32926"
+    },
+    {
+      "name": "SPCA of Brevard",
+      "website_url": "https://www.spcabrevard.com/",
+      "phone": "321-567-3615",
+      "email": "info@spcabrevard.com",
+      "address_text": "6035 Sisson Rd, Titusville, FL 32780"
+    },
+    {
+      "name": "H.A.L.O. No-Kill Rescue",
+      "website_url": "https://halorescuefl.org/",
+      "phone": "772-581-8032",
+      "email": "info@halorescuefl.org",
+      "address_text": "710 Jackson St, Sebastian, FL 32958"
+    },
+    {
+      "name": "Coastal Poodle Rescue",
+      "website_url": "https://www.coastalpoodlerescue.org/",
+      "phone": "321-459-2652",
+      "email": "info@coastalpoodlerescue.org",
+      "address_text": "P.O. Box 121142, Melbourne, FL 32912"
+    },
+    {
+      "name": "Touch of Grey Rescue",
+      "website_url": "https://www.touchofgreyrescue.org/",
+      "phone": null,
+      "email": "info@touchofgreyrescue.org",
+      "address_text": "P.O. Box 410427, Melbourne, FL 32941"
+    },
+    {
+      "name": "Purrs & Whiskers Shelter",
+      "website_url": "https://www.purrsandwhiskers.org/",
+      "phone": "321-480-4513",
+      "email": "purrsandwhiskers@purrsandwhiskers.org",
+      "address_text": "2902 Post Rd, Melbourne, FL 32935"
+    },
+    {
+      "name": "Space Coast Feline Rescue",
+      "website_url": "https://www.spacecoastfelinerescue.com/",
+      "phone": "321-806-0377",
+      "email": "spacecoastfelinerescue@gmail.com",
+      "address_text": "1220 Sarno Rd, Melbourne, FL 32935"
+    },
+    {
+      "name": "Hope for Brevard",
+      "website_url": "https://www.hopeforbrevard.org/",
+      "phone": "321-222-3837",
+      "email": "info@hopeforbrevard.org",
+      "address_text": "P.O. Box 033324, Indialantic, FL 32903"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Brevard County Florida",
+    "Palm Bay & Melbourne Lost and Found Pets",
+    "Lost & Found Pets of Palm Bay",
+    "Brevard County Florida - Lost & Found Pets",
+    "Lost and Found Pets Melbourne, Palm Bay, and Surrounding Areas",
+    "Space Coast Lost & Found Pets",
+    "Lost/Found Pets of Palm Bay FL",
+    "Lost and Found Pets - Melbourne / Palm Bay / Beachside"
+  ],
+  "social_groups": []
+}

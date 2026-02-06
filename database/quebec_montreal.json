@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "QC",
+    "province_slug": "quebec",
+    "city_name": "Montreal",
+    "city_slug": "montreal",
+    "canonical_path": "/canada/quebec/montreal",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "SPCA de Montréal",
+      "website_url": "https://www.spca.com",
+      "phone": "514-735-2711",
+      "email": "info@spca.com",
+      "address_text": "5215 rue Jean-Talon Ouest, Montréal, QC H4P 1X4"
+    },
+    {
+      "name": "Le Berger Blanc",
+      "website_url": "https://bergerblanc.com",
+      "phone": "514-272-7129",
+      "email": "info@bergerblanc.com",
+      "address_text": "1544 rue des Carrières, Montréal, QC H2G 1M9"
+    },
+    {
+      "name": "SPCA Ouest de l'Île",
+      "website_url": "https://spcaouest.ca",
+      "phone": "514-457-2014",
+      "email": "info@spcaouest.ca",
+      "address_text": "36 avenue de l’Église, Sainte-Anne-de-Bellevue, QC H9X 1W4"
+    },
+    {
+      "name": "Gerdy's Rescues & Adoptions",
+      "website_url": "https://gerdysrescue.org",
+      "phone": "514-639-4443",
+      "email": "info@gerdysrescue.org",
+      "address_text": "P.O. Box 21, Beaconsfield, QC H9W 5T6"
+    },
+    {
+      "name": "Rosie Animal Adoption",
+      "website_url": "https://rosieanimaladoption.ca",
+      "phone": "514-694-8255",
+      "email": "info@rosieanimaladoption.ca",
+      "address_text": "P.O. Box 303, Beaconsfield, QC H9W 5T8"
+    },
+    {
+      "name": "Animatch",
+      "website_url": "https://animatch.ca",
+      "phone": "450-452-2621",
+      "email": "info@animatch.ca",
+      "address_text": "801 Route 342, Pointe-Fortune, QC J0P 1N0"
+    },
+    {
+      "name": "Réseau Secours Animal",
+      "website_url": "https://reseausecoursanimal.org",
+      "phone": "514-362-0211",
+      "email": "info@reseausecoursanimal.org",
+      "address_text": "C.P. 32203, Succursale St-André, Montréal, QC H2L 4Y5"
+    },
+    {
+      "name": "Chatopia",
+      "website_url": "https://chatopia.ca",
+      "phone": "514-939-2222",
+      "email": "info@chatopia.ca",
+      "address_text": "P.O. Box 26522, Montreal, QC H3G 2V3"
+    },
+    {
+      "name": "Refuge Kitty Kat",
+      "website_url": "https://refugekittykat.com",
+      "phone": null,
+      "email": "info@refugekittykat.com",
+      "address_text": null
+    },
+    {
+      "name": "Refuge AMR",
+      "website_url": "https://refugeamr.com",
+      "phone": "450-454-0418",
+      "email": "info@refugeamr.com",
+      "address_text": "792 Chemin Saint-François, Saint-Rémi, QC J0L 2L0"
+    }
+  ],
+  "facebook_groups": [
+    "Animaux perdus et trouvés - Montréal / Lost and found pets - Montreal",
+    "LOST AND FOUND PETS MONTREAL - Animaux perdus et trouvés Montréal",
+    "West Island Lost and Found Pets",
+    "Chiens perdus/trouvés (Montréal et environs)",
+    "Chats perdus/trouvés Montréal - Lost and found cats Montreal",
+    "Animaux trouvés et aperçus Montréal et environs",
+    "Lost and Found Pets Montreal and Greater Areas",
+    "Pet Alert Québec"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lost &amp; Found Pet Resources | Open Source Database</title>
+    <meta
+      name="description"
+      content="Open-source shelter and rescue database with verified city resources for lost and found pets. Community-updated and free to use."
+    />
+    <meta
+      name="keywords"
+      content="lost pet resources, shelter database, rescue database, lost and found pets, pet2ai, open source"
+    />
+    <link rel="stylesheet" href="./assets/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="top-bar container"></div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1>Lost &amp; Found Pet Resources</h1>
+        <p class="hero-subtitle">Open-source shelter &amp; rescue database</p>
+        <ul class="hero-list">
+          <li>
+            Learn about the free Pet2AI Lost &amp; Found service:
+            <a href="https://pet2.ai/lostfound" target="_blank" rel="noreferrer">
+              https://pet2.ai/lostfound
+            </a>
+          </li>
+          <li>
+            Why this database exists: when a pet is lost, the first hours matter.
+            We provide a fast, organized list of local shelters, rescues, and
+            groups so people can act immediately.
+          </li>
+          <li>
+            Value to the community: open data, free access, and city-level
+            coverage that anyone can reuse, audit, and improve.
+          </li>
+          <li>
+            This open database is AI-generated and community-updated. Please
+            help us correct or improve the data via
+            <a
+              href="https://github.com/highscore-ai/pet2ai"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub
+            </a>
+            or
+            <a href="mailto:support@pet2.ai">support@pet2.ai</a>.
+          </li>
+        </ul>
+        <div class="country-tabs">
+          <button class="tab-button" data-country="canada">Canada</button>
+          <button class="tab-button" data-country="united-states">
+            United States
+          </button>
+          <button class="tab-button" data-country="united-kingdom">
+            United Kingdom
+          </button>
+        </div>
+      </section>
+
+      <section class="filters">
+        <div class="field">
+          <label for="searchInput">Search</label>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search city or organization name"
+            autocomplete="off"
+          />
+        </div>
+        <div class="field">
+          <label for="countrySelect">Country</label>
+          <select id="countrySelect">
+            <option value="">All countries</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="provinceSelect">Province/State</label>
+          <select id="provinceSelect" disabled>
+            <option value="">All provinces/states</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="citySelect">City</label>
+          <select id="citySelect" disabled>
+            <option value="">All cities</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>&nbsp;</label>
+          <button class="button tertiary" id="clearFilters">Clear</button>
+        </div>
+      </section>
+
+      <section class="status" id="statusMessage">Loading data...</section>
+
+      <section class="city-list" id="cityListSection">
+        <div class="city-list-header">
+          <h2 id="cityListTitle">Cities</h2>
+          <span class="city-count" id="cityListCount"></span>
+        </div>
+        <div class="city-list-grid" id="cityList"></div>
+      </section>
+
+      <section class="results" id="results"></section>
+
+      <section class="how-to">
+        <h2>Help keep the database accurate</h2>
+        <p>
+          If you want to update or add a shelter/rescue/group, open an issue in
+          the GitHub repository or email us at
+          <a
+            href="mailto:support@pet2.ai"
+            data-support-email
+            data-support-email-text
+          >
+            support@pet2.ai
+          </a>.
+        </p>
+      </section>
+
+      <section class="footer-cities">
+        <h3>All cities</h3>
+        <!-- ALL_CITIES_START -->
+        <div class="footer-country-grid">
+        <div class="footer-country">
+          <h4>Canada</h4>
+          <div class="footer-city-links">
+            <a href="resources/canada/brampton/">Brampton</a> <a href="resources/canada/burlington/">Burlington</a> <a href="resources/canada/burnaby/">Burnaby</a> <a href="resources/canada/calgary/">Calgary</a> <a href="resources/canada/edmonton/">Edmonton</a> <a href="resources/canada/gatineau/">Gatineau</a> <a href="resources/canada/halifax/">Halifax</a> <a href="resources/canada/hamilton/">Hamilton</a> <a href="resources/canada/kitchener/">Kitchener</a> <a href="resources/canada/laval/">Laval</a> <a href="resources/canada/london/">London</a> <a href="resources/canada/longueuil/">Longueuil</a> <a href="resources/canada/markham/">Markham</a> <a href="resources/canada/mississauga/">Mississauga</a> <a href="resources/canada/montreal/">Montreal</a> <a href="resources/canada/oakville/">Oakville</a> <a href="resources/canada/oshawa/">Oshawa</a> <a href="resources/canada/ottawa/">Ottawa</a> <a href="resources/canada/quebec-city/">Quebec City</a> <a href="resources/canada/regina/">Regina</a> <a href="resources/canada/richmond/">Richmond</a> <a href="resources/canada/richmond-hill/">Richmond Hill</a> <a href="resources/canada/saskatoon/">Saskatoon</a> <a href="resources/canada/sherbrooke/">Sherbrooke</a> <a href="resources/canada/surrey/">Surrey</a> <a href="resources/canada/toronto/">Toronto</a> <a href="resources/canada/vancouver/">Vancouver</a> <a href="resources/canada/vaughan/">Vaughan</a> <a href="resources/canada/windsor/">Windsor</a> <a href="resources/canada/winnipeg/">Winnipeg</a>
+          </div>
+        </div>
+        <div class="footer-country">
+          <h4>United Kingdom</h4>
+          <div class="footer-city-links">
+            <a href="resources/united-kingdom/belfast/">Belfast</a> <a href="resources/united-kingdom/birmingham/">Birmingham</a> <a href="resources/united-kingdom/bradford/">Bradford</a> <a href="resources/united-kingdom/brighton-and-hove/">Brighton and Hove</a> <a href="resources/united-kingdom/bristol/">Bristol</a> <a href="resources/united-kingdom/cardiff/">Cardiff</a> <a href="resources/united-kingdom/coventry/">Coventry</a> <a href="resources/united-kingdom/derby/">Derby</a> <a href="resources/united-kingdom/edinburgh/">Edinburgh</a> <a href="resources/united-kingdom/glasgow/">Glasgow</a> <a href="resources/united-kingdom/kingston-upon-hull/">Kingston upon Hull</a> <a href="resources/united-kingdom/leeds/">Leeds</a> <a href="resources/united-kingdom/leicester/">Leicester</a> <a href="resources/united-kingdom/liverpool/">Liverpool</a> <a href="resources/united-kingdom/london/">London</a> <a href="resources/united-kingdom/manchester/">Manchester</a> <a href="resources/united-kingdom/newcastle-upon-tyne/">Newcastle upon Tyne</a> <a href="resources/united-kingdom/nottingham/">Nottingham</a> <a href="resources/united-kingdom/plymouth/">Plymouth</a> <a href="resources/united-kingdom/sheffield/">Sheffield</a>
+          </div>
+        </div>
+        <div class="footer-country">
+          <h4>United States</h4>
+          <div class="footer-city-links">
+            <a href="resources/united-states/akron/">Akron</a> <a href="resources/united-states/albuquerque/">Albuquerque</a> <a href="resources/united-states/alexandria/">Alexandria</a> <a href="resources/united-states/amarillo/">Amarillo</a> <a href="resources/united-states/anaheim/">Anaheim</a> <a href="resources/united-states/anchorage/">Anchorage</a> <a href="resources/united-states/arlington/">Arlington</a> <a href="resources/united-states/atlanta/">Atlanta</a> <a href="resources/united-states/augusta/">Augusta</a> <a href="resources/united-states/aurora/">Aurora</a> <a href="resources/united-states/austin/">Austin</a> <a href="resources/united-states/bakersfield/">Bakersfield</a> <a href="resources/united-states/baltimore/">Baltimore</a> <a href="resources/united-states/baton-rouge/">Baton Rouge</a> <a href="resources/united-states/bellevue/">Bellevue</a> <a href="resources/united-states/birmingham/">Birmingham</a> <a href="resources/united-states/boise/">Boise</a> <a href="resources/united-states/boston/">Boston</a> <a href="resources/united-states/bridgeport/">Bridgeport</a> <a href="resources/united-states/brownsville/">Brownsville</a> <a href="resources/united-states/buffalo/">Buffalo</a> <a href="resources/united-states/cape-coral/">Cape Coral</a> <a href="resources/united-states/cary/">Cary</a> <a href="resources/united-states/chandler/">Chandler</a> <a href="resources/united-states/charleston/">Charleston</a> <a href="resources/united-states/charlotte/">Charlotte</a> <a href="resources/united-states/chattanooga/">Chattanooga</a> <a href="resources/united-states/chesapeake/">Chesapeake</a> <a href="resources/united-states/chicago/">Chicago</a> <a href="resources/united-states/chula-vista/">Chula Vista</a> <a href="resources/united-states/cincinnati/">Cincinnati</a> <a href="resources/united-states/clarksville/">Clarksville</a> <a href="resources/united-states/cleveland/">Cleveland</a> <a href="resources/united-states/colorado-springs/">Colorado Springs</a> <a href="resources/united-states/columbia/">Columbia</a> <a href="resources/united-states/columbus/">Columbus</a> <a href="resources/united-states/coral-springs/">Coral Springs</a> <a href="resources/united-states/corona/">Corona</a> <a href="resources/united-states/corpus-christi/">Corpus Christi</a> <a href="resources/united-states/dallas/">Dallas</a> <a href="resources/united-states/denton/">Denton</a> <a href="resources/united-states/denver/">Denver</a> <a href="resources/united-states/des-moines/">Des Moines</a> <a href="resources/united-states/detroit/">Detroit</a> <a href="resources/united-states/durham/">Durham</a> <a href="resources/united-states/el-paso/">El Paso</a> <a href="resources/united-states/elk-grove/">Elk Grove</a> <a href="resources/united-states/escondido/">Escondido</a> <a href="resources/united-states/eugene/">Eugene</a> <a href="resources/united-states/fayetteville/">Fayetteville</a> <a href="resources/united-states/fontana/">Fontana</a> <a href="resources/united-states/fort-collins/">Fort Collins</a> <a href="resources/united-states/fort-lauderdale/">Fort Lauderdale</a> <a href="resources/united-states/fort-wayne/">Fort Wayne</a> <a href="resources/united-states/fort-worth/">Fort Worth</a> <a href="resources/united-states/fremont/">Fremont</a> <a href="resources/united-states/fresno/">Fresno</a> <a href="resources/united-states/frisco/">Frisco</a> <a href="resources/united-states/gainesville/">Gainesville</a> <a href="resources/united-states/garden-grove/">Garden Grove</a> <a href="resources/united-states/garland/">Garland</a> <a href="resources/united-states/gilbert/">Gilbert</a> <a href="resources/united-states/glendale/">Glendale</a> <a href="resources/united-states/grand-prairie/">Grand Prairie</a> <a href="resources/united-states/grand-rapids/">Grand Rapids</a> <a href="resources/united-states/greensboro/">Greensboro</a> <a href="resources/united-states/hayward/">Hayward</a> <a href="resources/united-states/henderson/">Henderson</a> <a href="resources/united-states/hialeah/">Hialeah</a> <a href="resources/united-states/hollywood/">Hollywood</a> <a href="resources/united-states/honolulu/">Honolulu</a> <a href="resources/united-states/houston/">Houston</a> <a href="resources/united-states/huntington-beach/">Huntington Beach</a> <a href="resources/united-states/huntsville/">Huntsville</a> <a href="resources/united-states/indianapolis/">Indianapolis</a> <a href="resources/united-states/irvine/">Irvine</a> <a href="resources/united-states/irving/">Irving</a> <a href="resources/united-states/jackson/">Jackson</a> <a href="resources/united-states/jacksonville/">Jacksonville</a> <a href="resources/united-states/jersey-city/">Jersey City</a> <a href="resources/united-states/joliet/">Joliet</a> <a href="resources/united-states/kansas-city/">Kansas City</a> <a href="resources/united-states/killeen/">Killeen</a> <a href="resources/united-states/knoxville/">Knoxville</a> <a href="resources/united-states/lakewood/">Lakewood</a> <a href="resources/united-states/lancaster/">Lancaster</a> <a href="resources/united-states/laredo/">Laredo</a> <a href="resources/united-states/las-vegas/">Las Vegas</a> <a href="resources/united-states/lexington/">Lexington</a> <a href="resources/united-states/lincoln/">Lincoln</a> <a href="resources/united-states/little-rock/">Little Rock</a> <a href="resources/united-states/long-beach/">Long Beach</a> <a href="resources/united-states/los-angeles/">Los Angeles</a> <a href="resources/united-states/louisville/">Louisville</a> <a href="resources/united-states/lubbock/">Lubbock</a> <a href="resources/united-states/macon/">Macon</a> <a href="resources/united-states/madison/">Madison</a> <a href="resources/united-states/mcallen/">McAllen</a> <a href="resources/united-states/mckinney/">McKinney</a> <a href="resources/united-states/memphis/">Memphis</a> <a href="resources/united-states/mesa/">Mesa</a> <a href="resources/united-states/mesquite/">Mesquite</a> <a href="resources/united-states/miami/">Miami</a> <a href="resources/united-states/midland/">Midland</a> <a href="resources/united-states/milwaukee/">Milwaukee</a> <a href="resources/united-states/minneapolis/">Minneapolis</a> <a href="resources/united-states/miramar/">Miramar</a> <a href="resources/united-states/mobile/">Mobile</a> <a href="resources/united-states/modesto/">Modesto</a> <a href="resources/united-states/montgomery/">Montgomery</a> <a href="resources/united-states/moreno-valley/">Moreno Valley</a> <a href="resources/united-states/murfreesboro/">Murfreesboro</a> <a href="resources/united-states/naperville/">Naperville</a> <a href="resources/united-states/nashville/">Nashville</a> <a href="resources/united-states/new-orleans/">New Orleans</a> <a href="resources/united-states/new-york/">New York</a> <a href="resources/united-states/newark/">Newark</a> <a href="resources/united-states/newport-news/">Newport News</a> <a href="resources/united-states/norfolk/">Norfolk</a> <a href="resources/united-states/north-las-vegas/">North Las Vegas</a> <a href="resources/united-states/oakland/">Oakland</a> <a href="resources/united-states/oceanside/">Oceanside</a> <a href="resources/united-states/oklahoma-city/">Oklahoma City</a> <a href="resources/united-states/olathe/">Olathe</a> <a href="resources/united-states/omaha/">Omaha</a> <a href="resources/united-states/ontario/">Ontario</a> <a href="resources/united-states/orlando/">Orlando</a> <a href="resources/united-states/overland-park/">Overland Park</a> <a href="resources/united-states/oxnard/">Oxnard</a> <a href="resources/united-states/palm-bay/">Palm Bay</a> <a href="resources/united-states/palmdale/">Palmdale</a> <a href="resources/united-states/pasadena/">Pasadena</a> <a href="resources/united-states/paterson/">Paterson</a> <a href="resources/united-states/pembroke-pines/">Pembroke Pines</a> <a href="resources/united-states/peoria/">Peoria</a> <a href="resources/united-states/philadelphia/">Philadelphia</a> <a href="resources/united-states/phoenix/">Phoenix</a> <a href="resources/united-states/pittsburgh/">Pittsburgh</a> <a href="resources/united-states/plano/">Plano</a> <a href="resources/united-states/pomona/">Pomona</a> <a href="resources/united-states/port-st-lucie/">Port St. Lucie</a> <a href="resources/united-states/portland/">Portland</a> <a href="resources/united-states/providence/">Providence</a> <a href="resources/united-states/raleigh/">Raleigh</a> <a href="resources/united-states/rancho-cucamonga/">Rancho Cucamonga</a> <a href="resources/united-states/reno/">Reno</a> <a href="resources/united-states/riverside/">Riverside</a> <a href="resources/united-states/rochester/">Rochester</a> <a href="resources/united-states/rockford/">Rockford</a> <a href="resources/united-states/roseville/">Roseville</a> <a href="resources/united-states/sacramento/">Sacramento</a> <a href="resources/united-states/saint-paul/">Saint Paul</a> <a href="resources/united-states/salem/">Salem</a> <a href="resources/united-states/salinas/">Salinas</a> <a href="resources/united-states/salt-lake-city/">Salt Lake City</a> <a href="resources/united-states/san-antonio/">San Antonio</a> <a href="resources/united-states/san-bernardino/">San Bernardino</a> <a href="resources/united-states/san-diego/">San Diego</a> <a href="resources/united-states/san-francisco/">San Francisco</a> <a href="resources/united-states/san-jose/">San Jose</a> <a href="resources/united-states/santa-ana/">Santa Ana</a> <a href="resources/united-states/santa-clarita/">Santa Clarita</a> <a href="resources/united-states/santa-rosa/">Santa Rosa</a> <a href="resources/united-states/savannah/">Savannah</a> <a href="resources/united-states/scottsdale/">Scottsdale</a> <a href="resources/united-states/seattle/">Seattle</a> <a href="resources/united-states/shreveport/">Shreveport</a> <a href="resources/united-states/sioux-falls/">Sioux Falls</a> <a href="resources/united-states/spokane/">Spokane</a> <a href="resources/united-states/springfield/">Springfield</a> <a href="resources/united-states/st-louis/">St. Louis</a> <a href="resources/united-states/st-petersburg/">St. Petersburg</a> <a href="resources/united-states/stockton/">Stockton</a> <a href="resources/united-states/sunnyvale/">Sunnyvale</a> <a href="resources/united-states/surprise/">Surprise</a> <a href="resources/united-states/syracuse/">Syracuse</a> <a href="resources/united-states/tacoma/">Tacoma</a> <a href="resources/united-states/tallahassee/">Tallahassee</a> <a href="resources/united-states/tampa/">Tampa</a> <a href="resources/united-states/tempe/">Tempe</a> <a href="resources/united-states/thornton/">Thornton</a> <a href="resources/united-states/toledo/">Toledo</a> <a href="resources/united-states/tucson/">Tucson</a> <a href="resources/united-states/tulsa/">Tulsa</a> <a href="resources/united-states/virginia-beach/">Virginia Beach</a> <a href="resources/united-states/visalia/">Visalia</a> <a href="resources/united-states/waco/">Waco</a> <a href="resources/united-states/washington/">Washington</a> <a href="resources/united-states/wichita/">Wichita</a> <a href="resources/united-states/winston-salem/">Winston-Salem</a> <a href="resources/united-states/worcester/">Worcester</a> <a href="resources/united-states/yonkers/">Yonkers</a>
+          </div>
+        </div>
+        </div>
+<!-- ALL_CITIES_END -->
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h4>Pet2AI</h4>
+            <p>
+              Free AI-powered tools for pet owners. Please verify data before
+              visiting a shelter.
+            </p>
+          </div>
+          <div>
+            <h5>Tools</h5>
+            <ul>
+              <li>Memorial Generator</li>
+              <li>Lost Pet</li>
+              <li>Birth Certificate</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Resource</h5>
+            <ul>
+              <li>Canada</li>
+              <li>United States</li>
+              <li>United Kingdom</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Explore</h5>
+            <ul>
+              <li>AI Pet Gallery</li>
+              <li>Public Stories</li>
+              <li>Meet Amethyst</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          © 2026 • Pet2AI - AI Pet Memorial Gift &amp; Story Creator • All rights
+          reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script src="./assets/app.js"></script>
+  </body>
+</html>

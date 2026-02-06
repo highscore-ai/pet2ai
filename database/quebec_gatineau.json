@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "QC",
+    "province_slug": "quebec",
+    "city_name": "Gatineau",
+    "city_slug": "gatineau",
+    "canonical_path": "/canada/quebec/gatineau",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "SPCA de l'Outaouais",
+      "website_url": "https://spca-outaouais.org/",
+      "phone": "819-243-2004",
+      "email": "info@spca-outaouais.org",
+      "address_text": "132 de la Savane, Gatineau, QC J8T 3M6"
+    },
+    {
+      "name": "Ottawa Humane Society",
+      "website_url": "https://ottawahumane.ca/",
+      "phone": "613-725-3166",
+      "email": "ohs@ottawahumane.ca",
+      "address_text": "245 W Hunt Club Rd, Nepean, ON K2E 1A6"
+    },
+    {
+      "name": "Refuge AMR",
+      "website_url": "https://www.refugeamr.com/",
+      "phone": "819-332-1555",
+      "email": "info@refugeamr.com",
+      "address_text": "494 Chemin d’Aylmer, Gatineau, QC J9H 1A5"
+    },
+    {
+      "name": "Freedom Dog Rescue",
+      "website_url": "https://www.freedomdogrescue.ca/",
+      "phone": null,
+      "email": "info@freedomdogrescue.ca",
+      "address_text": null
+    },
+    {
+      "name": "Sit With Me Dog Rescue",
+      "website_url": "https://www.sitwithme.ca/",
+      "phone": null,
+      "email": "info@sitwithme.ca",
+      "address_text": null
+    },
+    {
+      "name": "Rescue All Dogs (RAD)",
+      "website_url": "https://www.rescuealldogs.org/",
+      "phone": null,
+      "email": "info@rescuealldogs.org",
+      "address_text": null
+    },
+    {
+      "name": "Under My Wing Pug Rescue",
+      "website_url": "https://undermywingpugrescue.com/",
+      "phone": null,
+      "email": "info@undermywingpugrescue.com",
+      "address_text": null
+    },
+    {
+      "name": "Pawsitive Difference Animal Rescue",
+      "website_url": "https://pawsitivedifference.ca/",
+      "phone": null,
+      "email": "info@pawsitivedifference.ca",
+      "address_text": null
+    },
+    {
+      "name": "Cat Rescue Network",
+      "website_url": "https://www.catrescuenetwork.org/",
+      "phone": null,
+      "email": "info@catrescuenetwork.org",
+      "address_text": null
+    },
+    {
+      "name": "Ottawa Stray Cat Rescue",
+      "website_url": "https://www.oscatr.ca/",
+      "phone": null,
+      "email": "intake@oscatr.ca",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Animaux perdus/trouvés Gatineau",
+    "Lost and Found Pets - Ottawa/Gatineau",
+    "Animaux perdus et trouvés - Aylmer, Gatineau",
+    "Lost and Found Pets of Outaouais",
+    "Missing Pets - Ottawa / Gatineau / Outaouais",
+    "Gatineau Lost and Found Pets",
+    "Animaux trouvés/perdus Gatineau/Ottawa",
+    "Pets Lost and Found Ottawa-Gatineau"
+  ],
+  "social_groups": []
+}

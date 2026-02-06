@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "San Diego",
+    "city_slug": "san-diego",
+    "canonical_path": "/united-states/california/san-diego",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "San Diego Humane Society",
+      "website_url": "https://www.sdhumane.org",
+      "phone": "(619) 299-7012",
+      "email": "info@sdhumane.org",
+      "address_text": "5500 Gaines St, San Diego, CA 92110"
+    },
+    {
+      "name": "County of San Diego Department of Animal Services",
+      "website_url": "https://www.sddac.com",
+      "phone": "(619) 767-2675",
+      "email": "dasinfo@sdcounty.ca.gov",
+      "address_text": "5821 Sweetwater Rd, Bonita, CA 91902"
+    },
+    {
+      "name": "Chula Vista Animal Services",
+      "website_url": "https://www.chulavistaca.gov/departments/animal-care",
+      "phone": "(619) 691-5123",
+      "email": "animalcare@chulavistaca.gov",
+      "address_text": "130 Beyer Way, Chula Vista, CA 91911"
+    },
+    {
+      "name": "Rancho Coastal Humane Society",
+      "website_url": "https://rchumanesociety.org",
+      "phone": "(760) 753-6413",
+      "email": "frontdesk@sdpets.org",
+      "address_text": "389 Requeza St, Encinitas, CA 92024"
+    },
+    {
+      "name": "Helen Woodward Animal Center",
+      "website_url": "https://animalcenter.org",
+      "phone": "(858) 756-4117",
+      "email": "outreach@animalcenter.org",
+      "address_text": "6461 El Apajo Rd, Rancho Santa Fe, CA 92067"
+    },
+    {
+      "name": "A Way Home For Dogs",
+      "website_url": "https://www.awayhomefordogs.com",
+      "phone": "(619) 249-2221",
+      "email": "babs@awayhomefordogs.com",
+      "address_text": "5073 Central Ave, Bonita, CA 91908"
+    },
+    {
+      "name": "Lionel's Legacy",
+      "website_url": "https://lionelslegacyrescue.org",
+      "phone": "(619) 212-5623",
+      "email": "seniors@lionelslegacy.org",
+      "address_text": "11937 Woodside Ave, Lakeside, CA 92040"
+    },
+    {
+      "name": "Labradors and Friends Dog Rescue",
+      "website_url": "https://www.labradorsandfriends.org",
+      "phone": "(619) 990-7455",
+      "email": "dogs@labradorsandfriends.org",
+      "address_text": "2307 Fenton Parkway #107-160, San Diego, CA 92108"
+    },
+    {
+      "name": "The Rescue House",
+      "website_url": "https://www.rescuehouse.org",
+      "phone": "(760) 591-1211",
+      "email": "info@rescuehouse.org",
+      "address_text": "1150 Garden View Rd Unit 231336, Encinitas, CA 92023"
+    },
+    {
+      "name": "Friends of Cats",
+      "website_url": "https://www.friendsofcats.org",
+      "phone": "(619) 561-0361",
+      "email": "info@friendsofcats.org",
+      "address_text": "15587 Olde Hwy 80, El Cajon, CA 92021"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets San Diego",
+    "Lost and Found Pets of San Diego County",
+    "North County San Diego Lost and Found Pets",
+    "South Bay Lost and Found Pets (San Diego, CA)",
+    "Lost and Found Pets of East County San Diego",
+    "Missing Pets Chula Vista",
+    "San Diego Lost and Found Dogs",
+    "San Diego Lost and Found Cats"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "NIR",
+    "province_slug": "northern-ireland",
+    "city_name": "Belfast",
+    "city_slug": "belfast",
+    "canonical_path": "/united-kingdom/northern-ireland/belfast",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "Belfast City Council Dog Wardens",
+      "website_url": "https://www.belfastcity.gov.uk/dogwardens",
+      "phone": "028 9027 0431",
+      "email": "dogwardens@belfastcity.gov.uk",
+      "address_text": "Cecil Ward Building, 4-10 Linenhall Street, Belfast, BT2 8BP"
+    },
+    {
+      "name": "USPCA (Ulster Society for the Prevention of Cruelty to Animals)",
+      "website_url": "https://www.uspca.co.uk",
+      "phone": "028 3025 1000",
+      "email": "enquiries@uspca.co.uk",
+      "address_text": "Units 5-6 Carnbane East Industrial Estate, Newry, BT35 6PQ"
+    },
+    {
+      "name": "Cats Protection - Belfast Adoption Centre",
+      "website_url": "https://www.cats.org.uk/belfast",
+      "phone": "028 9048 0202",
+      "email": "belfast@cats.org.uk",
+      "address_text": "270 Belfast Road, Dundonald, Newtownards, BT16 1UE"
+    },
+    {
+      "name": "Dogs Trust Ballymena",
+      "website_url": "https://www.dogstrust.org.uk/rehoming/our-centres/ballymena",
+      "phone": "028 2565 2977",
+      "email": null,
+      "address_text": "60 Teeshan Road, Ballymena, BT43 5PN"
+    },
+    {
+      "name": "Mid Antrim Animal Sanctuary",
+      "website_url": "https://midantrim.org",
+      "phone": "028 9446 3993",
+      "email": "contact@midantrim.org",
+      "address_text": "60 Greystone Road, Antrim, BT41 2QN"
+    },
+    {
+      "name": "Assisi Animal Sanctuary",
+      "website_url": "https://www.assisi-ni.org",
+      "phone": "028 9181 2622",
+      "email": "info@assisi-ni.org",
+      "address_text": "1 Old Bangor Road, Conlig, Newtownards, BT23 7PU"
+    },
+    {
+      "name": "Almost Home Animal Rescue NI",
+      "website_url": "https://www.almosthome-ni.org",
+      "phone": "07922 921852",
+      "email": "almosthomeni@gmail.com",
+      "address_text": "6 Grovehill Road, Moira, Craigavon, BT67 0PW"
+    },
+    {
+      "name": "7th Heaven Animal Rescue Trust",
+      "website_url": "https://www.7thheaven.org.uk",
+      "phone": "028 9443 2229",
+      "email": "animalrescuetrust@hotmail.com",
+      "address_text": "PO Box 198, Newtownabbey, County Antrim, BT36 9BP"
+    },
+    {
+      "name": "Lucy's Trust",
+      "website_url": "https://www.lucystrust.org",
+      "phone": "07936 575706",
+      "email": "lucystrust@yahoo.co.uk",
+      "address_text": null
+    },
+    {
+      "name": "Crosskennan Lane Animal Sanctuary",
+      "website_url": "https://www.crosskennanlane.co.uk",
+      "phone": "028 9446 5384",
+      "email": "crosskennan@hotmail.co.uk",
+      "address_text": "26 Crosskennan Lane, Antrim, BT41 2RR"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Belfast",
+    "Missing Pets Belfast and Surrounding Areas",
+    "Lost and Found Pets NI",
+    "Lost and Found Cats Belfast",
+    "Lost Paws NI",
+    "Missing Dogs NI",
+    "Belfast Lost and Found Pets",
+    "Pets Lost and Found Northern Ireland"
+  ],
+  "social_groups": []
+}

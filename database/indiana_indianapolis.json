@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "IN",
+    "province_slug": "indiana",
+    "city_name": "Indianapolis",
+    "city_slug": "indianapolis",
+    "canonical_path": "/united-states/indiana/indianapolis",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Indianapolis Animal Care Services",
+      "website_url": "https://www.indy.gov/agency/animal-care-services",
+      "phone": "317-327-1397",
+      "email": "iacscustomerservice@indy.gov",
+      "address_text": "2600 S Harding St, Indianapolis, IN 46221"
+    },
+    {
+      "name": "IndyHumane",
+      "website_url": "https://indyhumane.org",
+      "phone": "317-872-5650",
+      "email": "info@indyhumane.org",
+      "address_text": "7929 N Michigan Rd, Indianapolis, IN 46268"
+    },
+    {
+      "name": "Indy Lost Pet Alert",
+      "website_url": "https://indylostpetalert.com",
+      "phone": null,
+      "email": "info@indylostpetalert.com",
+      "address_text": "PO Box 55430, Indianapolis, IN 46205"
+    },
+    {
+      "name": "Southside Animal Shelter",
+      "website_url": "https://southsideanimalshelter.org",
+      "phone": "317-781-0719",
+      "email": "info@southsideanimalshelter.org",
+      "address_text": "1614 W Edgewood Ave, Indianapolis, IN 46217"
+    },
+    {
+      "name": "Hamilton County Humane Society",
+      "website_url": "https://www.hamiltonhumane.com",
+      "phone": "317-773-4974",
+      "email": "info@hamiltonhumane.com",
+      "address_text": "10501 Hague Rd, Fishers, IN 46038"
+    },
+    {
+      "name": "FIDO (Friends of Indianapolis Dogs Outside)",
+      "website_url": "https://fidoindy.org",
+      "phone": "317-221-1314",
+      "email": "info@fidoindy.org",
+      "address_text": "1505 N Sherman Dr, Indianapolis, IN 46201"
+    },
+    {
+      "name": "Mended Hearts Rescue",
+      "website_url": "https://mendedheartsrescue.org",
+      "phone": "317-753-4112",
+      "email": "mendedheartsrescue@gmail.com",
+      "address_text": "PO Box 17702, Indianapolis, IN 46217"
+    },
+    {
+      "name": "Indy Neighborhood Cats",
+      "website_url": "https://www.indyneighborhoodcats.org",
+      "phone": "317-386-6916",
+      "email": "info@indyneighborhoodcats.org",
+      "address_text": "PO Box 30121, Indianapolis, IN 46230"
+    },
+    {
+      "name": "Alliance for Responsible Pet Ownership (ARPO)",
+      "website_url": "https://adoptarpo.org",
+      "phone": "317-774-8292",
+      "email": "info@adoptarpo.org",
+      "address_text": "PO Box 6385, Fishers, IN 46038"
+    },
+    {
+      "name": "Animal Protection Coalition",
+      "website_url": "https://apc-indiana.org",
+      "phone": "317-565-3856",
+      "email": "info@apc-indiana.org",
+      "address_text": "PO Box 209, Zionsville, IN 46077"
+    }
+  ],
+  "facebook_groups": [
+    "Indy Lost Pet Alert",
+    "Lost and Found Pets of Indianapolis, IN",
+    "Lost and Found Pets - Indianapolis, Indiana",
+    "Indianapolis, IN - Lost & Found Pets, Animal Shelters & Rescues",
+    "Indy Cat Rescue, Rehome & Lost/Found",
+    "Lost and Found Pets of Hamilton County, IN",
+    "Lost and Found Pets of Johnson County, IN",
+    "Lost and Found Pets of Hendricks County, Indiana"
+  ],
+  "social_groups": []
+}

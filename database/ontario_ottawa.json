@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "ON",
+    "province_slug": "ontario",
+    "city_name": "Ottawa",
+    "city_slug": "ottawa",
+    "canonical_path": "/canada/ontario/ottawa",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "City of Ottawa By-law and Regulatory Services - Animal Control",
+      "website_url": "https://ottawa.ca",
+      "phone": "3-1-1",
+      "email": "311@ottawa.ca",
+      "address_text": "110 Laurier Avenue West, Ottawa, ON K1P 1J1"
+    },
+    {
+      "name": "Ottawa Humane Society",
+      "website_url": "https://ottawahumane.ca",
+      "phone": "613-725-3166",
+      "email": "ohs@ottawahumane.ca",
+      "address_text": "245 West Hunt Club Road, Ottawa, ON K2E 1A6"
+    },
+    {
+      "name": "Ottawa Valley Lost Pet Services",
+      "website_url": "https://ovlps.ca",
+      "phone": null,
+      "email": "info@ovlps.ca",
+      "address_text": null
+    },
+    {
+      "name": "Ottawa Dog Rescue",
+      "website_url": "https://ottawadogrescue.com",
+      "phone": null,
+      "email": "info@ottawadogrescue.com",
+      "address_text": null
+    },
+    {
+      "name": "Sit With Me Rescue",
+      "website_url": "https://sitwithme.ca",
+      "phone": null,
+      "email": "info@sitwithme.ca",
+      "address_text": null
+    },
+    {
+      "name": "Freedom Dog Rescue",
+      "website_url": "https://freedomdogrescue.ca",
+      "phone": null,
+      "email": "freedomdogrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Bytown Association for Rescued Kanines (B.A.R.K.)",
+      "website_url": "https://bark-ottawa.com",
+      "phone": "613-738-0119",
+      "email": "info@bark-ottawa.com",
+      "address_text": null
+    },
+    {
+      "name": "Ottawa Stray Cat Rescue",
+      "website_url": "https://oscr.ca",
+      "phone": null,
+      "email": "info@oscr.ca",
+      "address_text": null
+    },
+    {
+      "name": "Cat Rescue Network",
+      "website_url": "https://catrescuenetwork.org",
+      "phone": null,
+      "email": "info@catrescuenetwork.org",
+      "address_text": null
+    },
+    {
+      "name": "Hungry and Homeless Cat Rescue",
+      "website_url": "https://hungryandhomelesscatrescue.com",
+      "phone": null,
+      "email": "hungryandhomelesscatrescue@gmail.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Ottawa and Surrounding Areas",
+    "Ottawa Valley Lost Pet Services",
+    "Lost & Found Pets of Ottawa",
+    "Ottawa Lost/Found/Sighted Pets",
+    "West End Ottawa Lost and Found Pets",
+    "Lost & Found Pets Orleans / Blackburn Hamlet / Cumberland",
+    "Lost and Found Pets Nepean/Kanata/Stittsville",
+    "Lost & Found Pets of South Ottawa/Gloucester"
+  ],
+  "social_groups": []
+}

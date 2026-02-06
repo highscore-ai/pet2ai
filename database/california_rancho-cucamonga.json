@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Rancho Cucamonga",
+    "city_slug": "rancho-cucamonga",
+    "canonical_path": "/united-states/california/rancho-cucamonga",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Rancho Cucamonga Animal Care and Services",
+      "website_url": "https://www.rcanimalcenter.com/",
+      "phone": "909-466-7387",
+      "email": "rcanimalcenter@cityofrc.us",
+      "address_text": "11780 Arrow Route, Rancho Cucamonga, CA 91730"
+    },
+    {
+      "name": "Inland Valley Humane Society & S.P.C.A.",
+      "website_url": "https://www.ivhsspca.org/",
+      "phone": "909-623-9777",
+      "email": "info@ivhsspca.org",
+      "address_text": "500 Humane Way, Pomona, CA 91766"
+    },
+    {
+      "name": "San Bernardino County Animal Care & Control",
+      "website_url": "https://animalcare.sbcounty.gov/",
+      "phone": "800-472-5609",
+      "email": "acc@dph.sbcounty.gov",
+      "address_text": "19777 Shelter Way, San Bernardino, CA 92407"
+    },
+    {
+      "name": "Friends of Upland Animal Shelter",
+      "website_url": "https://www.friendsofuplandanimalshelter.org/",
+      "phone": "909-931-4185",
+      "email": "info@friendsofuplandanimalshelter.org",
+      "address_text": "1275 San Bernardino Rd, Upland, CA 91786"
+    },
+    {
+      "name": "Priceless Pet Rescue",
+      "website_url": "https://pricelesspetrescue.org/",
+      "phone": "909-251-0571",
+      "email": "info@pricelesspetrescue.org",
+      "address_text": "15350 Central Ave, Chino, CA 91710"
+    },
+    {
+      "name": "West End Animal Rescue",
+      "website_url": "https://westendanimalrescue.com/",
+      "phone": "909-702-7634",
+      "email": "westendanimalrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Paws Squad",
+      "website_url": "http://pawssquad.org/",
+      "phone": "909-214-6351",
+      "email": "pawssquad@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Cats in Need of Human Care - Rancho Cucamonga",
+      "website_url": "https://www.catsinneed.com/",
+      "phone": "909-622-0128",
+      "email": "catsinneed@gmail.com",
+      "address_text": "10500 Sea Gull Way, Rancho Cucamonga, CA 91730"
+    },
+    {
+      "name": "Sunny Day Dog Rescue",
+      "website_url": "https://www.sunnydaydogrescue.org/",
+      "phone": null,
+      "email": "info@sunnydaydogrescue.org",
+      "address_text": null
+    },
+    {
+      "name": "Mutts in Need",
+      "website_url": "https://www.muttsinneed.org/",
+      "phone": "949-394-9106",
+      "email": "info@muttsinneed.org",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Rancho Cucamonga",
+    "Rancho Cucamonga Lost and Found Pets",
+    "Lost and Found Pets - Rancho Cucamonga & Surrounding Cities",
+    "Rancho Cucamonga / Fontana / Ontario Lost & Found Pets",
+    "Lost and Found Pets Inland Empire",
+    "Lost & Found Pets of San Bernardino County",
+    "Inland Empire Lost and Found Pets",
+    "Lost & Found Pets - Inland Empire (San Bernardino/Riverside County)"
+  ],
+  "social_groups": []
+}

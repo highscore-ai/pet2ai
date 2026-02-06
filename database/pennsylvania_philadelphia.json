@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "PA",
+    "province_slug": "pennsylvania",
+    "city_name": "Philadelphia",
+    "city_slug": "philadelphia",
+    "canonical_path": "/united-states/pennsylvania/philadelphia",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "ACCT Philly",
+      "website_url": "http://www.acctphilly.org",
+      "phone": "267-385-3800",
+      "email": "info@acctphilly.org",
+      "address_text": "111 W Hunting Park Ave, Philadelphia, PA 19140"
+    },
+    {
+      "name": "Pennsylvania SPCA",
+      "website_url": "https://www.pspca.org",
+      "phone": "215-426-6300",
+      "email": "info@pspca.org",
+      "address_text": "350 E Erie Ave, Philadelphia, PA 19134"
+    },
+    {
+      "name": "Morris Animal Refuge",
+      "website_url": "https://www.morrisanimalrefuge.org",
+      "phone": "215-735-9570",
+      "email": "info@morrisanimalrefuge.org",
+      "address_text": "1242 Lombard St, Philadelphia, PA 19147"
+    },
+    {
+      "name": "Philadelphia Animal Welfare Society (PAWS)",
+      "website_url": "https://phillypaws.org",
+      "phone": "215-238-9901",
+      "email": "donorcare@phillypaws.org",
+      "address_text": "100 N 2nd St, Philadelphia, PA 19106"
+    },
+    {
+      "name": "Street Tails Animal Rescue",
+      "website_url": "https://www.streettails.org",
+      "phone": "267-761-9434",
+      "email": "info@streettails.org",
+      "address_text": "1003 N 2nd St, Philadelphia, PA 19123"
+    },
+    {
+      "name": "Saved Me Rescue",
+      "website_url": "https://savedme.org",
+      "phone": "215-240-1240",
+      "email": "info@savedme.org",
+      "address_text": "860 N 3rd St, Philadelphia, PA 19123"
+    },
+    {
+      "name": "Tiny Paws Rescue",
+      "website_url": "https://www.tinypawsrescue.com",
+      "phone": "215-310-0080",
+      "email": "info@tinypawsrescue.com",
+      "address_text": "PO Box 13, Yardley, PA 19067"
+    },
+    {
+      "name": "Home At Last Dog Rescue",
+      "website_url": "https://www.homeatlastdogrescue.com",
+      "phone": "484-232-0402",
+      "email": "info@homeatlastdogrescue.com",
+      "address_text": "PO Box 1341, North Wales, PA 19454"
+    },
+    {
+      "name": "Philly Rescue Angels",
+      "website_url": "https://www.phillyrescueangels.org",
+      "phone": null,
+      "email": "phillyrescueangels@gmail.com",
+      "address_text": "PO Box 52207, Philadelphia, PA 19115"
+    },
+    {
+      "name": "Project Meow",
+      "website_url": "http://www.projectmeow.org",
+      "phone": null,
+      "email": "info@projectmeow.org",
+      "address_text": "PO Box 32057, Philadelphia, PA 19143"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Philadelphia",
+    "Lost & Found Pets of NE Philadelphia",
+    "Lost/Found Pets Roxborough, Manayunk, East Falls & Wissahickon",
+    "South Philly Lost and Found Pets",
+    "West Philly Lost & Found Pets",
+    "Lost & Found Pets - Port Richmond, Bridesburg, Kensington & Fishtown",
+    "Lost Pets of Philadelphia (PA)",
+    "Philadelphia Community - Lost & Found Pets"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Brownsville",
+    "city_slug": "brownsville",
+    "canonical_path": "/united-states/texas/brownsville",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Brownsville Animal Regulation & Care Center (BARCC)",
+      "website_url": "https://www.brownsvilletx.gov/220/Animal-Regulation-Care-Center",
+      "phone": "956-544-7351",
+      "email": "barcc@brownsvilletx.gov",
+      "address_text": "416 FM 511, Brownsville, TX 78575"
+    },
+    {
+      "name": "Cameron County Animal Shelter",
+      "website_url": "https://www.cameroncountytx.gov/public-health/environmental-health/animal-shelter/",
+      "phone": "956-361-8206",
+      "email": "stephanie.salinas@co.cameron.tx.us",
+      "address_text": "1390 W. Expressway 83, San Benito, TX 78586"
+    },
+    {
+      "name": "Isabel Y. Garcia Animal Shelter",
+      "website_url": "http://portisabel-texas.com/animal-shelter/",
+      "phone": "956-943-3888",
+      "email": "animalshelter@copitx.com",
+      "address_text": "262 Woody Lane, Port Isabel, TX 78578"
+    },
+    {
+      "name": "Brownsville Animal Defense",
+      "website_url": "https://www.brownsvilleanimaldefense.org/",
+      "phone": "956-551-0119",
+      "email": "badinfo2010@aol.com",
+      "address_text": "1740 Old Port Isabel Rd, Brownsville, TX 78520"
+    },
+    {
+      "name": "Laguna Madre Humane Society",
+      "website_url": "http://lmhsclinic.com/",
+      "phone": "956-266-3140",
+      "email": "lmhstoday@gmail.com",
+      "address_text": "407 1/2 Maxan St, Port Isabel, TX 78578"
+    },
+    {
+      "name": "Friends of Animal Rescue",
+      "website_url": "https://www.spifriendsofanimalrescue.com/",
+      "phone": "956-772-1171",
+      "email": "friendsofanimalrescue@gmail.com",
+      "address_text": "4908 Padre Blvd, South Padre Island, TX 78597"
+    },
+    {
+      "name": "Texas Pet Rescue",
+      "website_url": "https://texaspetrescue.net/",
+      "phone": "956-641-3844",
+      "email": "texaspetrescue@gmail.com",
+      "address_text": "Brownsville, TX 78521"
+    },
+    {
+      "name": "Palm Valley Animal Society",
+      "website_url": "https://www.pvas.org/",
+      "phone": "956-686-1141",
+      "email": "info@pvas.org",
+      "address_text": "2501 W Trenton Rd, Edinburg, TX 78539"
+    },
+    {
+      "name": "Rio Grande Valley Humane Society",
+      "website_url": "https://www.rgvhs.org/",
+      "phone": "956-425-7297",
+      "email": "info@rgvhs.org",
+      "address_text": "1106 Markowsky Ave, Harlingen, TX 78550"
+    },
+    {
+      "name": "Valley Animal Rescue",
+      "website_url": "https://valleyanimalrescue.org/",
+      "phone": "956-252-4467",
+      "email": "info@valleyanimalrescue.org",
+      "address_text": "P.O. Box 4855, Mission, TX 78573"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Brownsville, Tx",
+    "Lost & Found Pets of the Rio Grande Valley (RGV)",
+    "Brownsville Texas Lost and Found Pets",
+    "BROWNSVILLE TX LOST AND FOUND PETS",
+    "Lost and Found Pets Cameron County",
+    "Pets Lost and Found in Brownsville, Texas",
+    "Lost & Found Pets of South Texas (RGV)",
+    "Lost & Found Pets of the RGV"
+  ],
+  "social_groups": []
+}

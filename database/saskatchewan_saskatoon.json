@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "SK",
+    "province_slug": "saskatchewan",
+    "city_name": "Saskatoon",
+    "city_slug": "saskatoon",
+    "canonical_path": "/canada/saskatchewan/saskatoon",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Saskatoon Animal Control Agency",
+      "website_url": "https://saskatoonanimalcontrol.ca",
+      "phone": "306-384-7387",
+      "email": "info@saskatoonanimalcontrol.ca",
+      "address_text": "1925 Avenue B North, Saskatoon, SK S7L 1H9"
+    },
+    {
+      "name": "Saskatoon SPCA",
+      "website_url": "https://www.saskatoonspca.com",
+      "phone": "306-374-7387",
+      "email": "info@saskatoonspca.com",
+      "address_text": "2250 Hanselman Ave, Saskatoon, SK S7L 6A4"
+    },
+    {
+      "name": "SCAT Street Cat Rescue",
+      "website_url": "https://www.streetcat.ca",
+      "phone": "306-244-7228",
+      "email": "contact@streetcat.ca",
+      "address_text": "108-2750 Faithfull Ave, Saskatoon, SK S7K 6M6"
+    },
+    {
+      "name": "New Hope Dog Rescue",
+      "website_url": "https://www.newhoperescue.org",
+      "phone": null,
+      "email": "info@newhoperescue.org",
+      "address_text": null
+    },
+    {
+      "name": "Size Small Dog Rescue",
+      "website_url": "https://www.ssdr.ca",
+      "phone": null,
+      "email": "info@ssdr.ca",
+      "address_text": null
+    },
+    {
+      "name": "Running Wild Rescue",
+      "website_url": "https://www.runningwildrescue.ca",
+      "phone": null,
+      "email": "runningwildrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Saskatoon Street Cat Rescue",
+      "website_url": "https://www.saskatoonstreetcatrescue.org",
+      "phone": null,
+      "email": "saskatoonstreetcatrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Saskatchewan SPCA",
+      "website_url": "https://saskspca.ca",
+      "phone": "306-382-7722",
+      "email": "info@saskspca.ca",
+      "address_text": "511 45th St W, Saskatoon, SK S7L 5Z9"
+    },
+    {
+      "name": "Bridge City Rescue",
+      "website_url": "https://www.bridgecityrescue.com",
+      "phone": null,
+      "email": "bridgecityrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Spitfire Rescue",
+      "website_url": "https://www.spitfirerescue.com",
+      "phone": null,
+      "email": "spitfirerescue@gmail.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Saskatoon, SK",
+    "Saskatoon and Area Lost and Found Pets",
+    "Saskatoon Lost and Found Pets and Sightings",
+    "Missing Pets Saskatoon",
+    "Saskatoon Pet Search",
+    "Lost & Found Pets - Saskatoon & Area",
+    "Lost and Found Pets in Saskatoon and Surroundings"
+  ],
+  "social_groups": []
+}

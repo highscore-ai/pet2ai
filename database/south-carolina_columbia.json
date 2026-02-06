@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "SC",
+    "province_slug": "south-carolina",
+    "city_name": "Columbia",
+    "city_slug": "columbia",
+    "canonical_path": "/united-states/south-carolina/columbia",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "City of Columbia Animal Services",
+      "website_url": "https://columbianimalservices.com",
+      "phone": "(803) 776-7387",
+      "email": "animalservices@columbiasc.gov",
+      "address_text": "127 Humane Lane, Columbia, SC 29209"
+    },
+    {
+      "name": "Richland County Animal Care",
+      "website_url": "https://richlandcountysc.gov/Government/Departments/Animal-Care",
+      "phone": "(803) 576-2461",
+      "email": "animalcare@richlandcountysc.gov",
+      "address_text": "400 Powell Road, Columbia, SC 29203"
+    },
+    {
+      "name": "Lexington County Animal Services",
+      "website_url": "https://lex-co.sc.gov/departments/animal-services",
+      "phone": "(803) 785-8149",
+      "email": "animalservices@lex-co.com",
+      "address_text": "321 Ball Park Rd, Lexington, SC 29072"
+    },
+    {
+      "name": "Humane Society of South Carolina",
+      "website_url": "https://humanesc.org",
+      "phone": "(803) 783-1267",
+      "email": "info@humanesc.org",
+      "address_text": "405 Greenlawn Drive, Columbia, SC 29209"
+    },
+    {
+      "name": "Pawmetto Lifeline",
+      "website_url": "https://pawmettolifeline.org",
+      "phone": "(803) 465-9150",
+      "email": "info@pawmettolifeline.org",
+      "address_text": "1275 Bower Pkwy, Columbia, SC 29212"
+    },
+    {
+      "name": "PETSinc",
+      "website_url": "https://petsinc.org",
+      "phone": "(803) 739-9333",
+      "email": "petsincinfo@gmail.com",
+      "address_text": "300 Orchard Dr, West Columbia, SC 29170"
+    },
+    {
+      "name": "Final Victory Animal Rescue",
+      "website_url": "https://www.finalvictoryrescue.com",
+      "phone": "(803) 567-1721",
+      "email": "info@finalvictoryrescue.com",
+      "address_text": "820 Corley St, West Columbia, SC 29169"
+    },
+    {
+      "name": "Homeward Bound Pet Rescue",
+      "website_url": "https://www.homewardboundrescue.org",
+      "phone": "(803) 454-9094",
+      "email": "homewardboundsc@gmail.com",
+      "address_text": "PO Box 4335, Irmo, SC 29063"
+    },
+    {
+      "name": "SQ Rescue",
+      "website_url": "https://sqrescueinc.org",
+      "phone": "(803) 238-2124",
+      "email": "sqrescue@gmail.com",
+      "address_text": "PO Box 291432, Columbia, SC 29229"
+    },
+    {
+      "name": "Cat Around Town Project",
+      "website_url": "https://cataroundtownproject.org",
+      "phone": "(803) 814-5310",
+      "email": "info@cataroundtownproject.org",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Columbia SC",
+    "Midlands SC Lost and Found Pets",
+    "Lost and Found Pets of the Midlands, SC",
+    "Lexington and Richland County SC - Lost and Found Pets",
+    "Lost & Found Pets of Columbia/Irmo/Lexington SC",
+    "SC Lost and Found Pets",
+    "Columbia, SC - Lost & Found Pets",
+    "Lost and Found Pets of South Carolina"
+  ],
+  "social_groups": []
+}

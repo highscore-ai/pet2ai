@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "IL",
+    "province_slug": "illinois",
+    "city_name": "Joliet",
+    "city_slug": "joliet",
+    "canonical_path": "/united-states/illinois/joliet",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Joliet Township Animal Control",
+      "website_url": "https://joliettownship.net/animal-control/",
+      "phone": "815-725-0333",
+      "email": "animalcontrol@joliettownship.net",
+      "address_text": "2807 E McDonough St, Joliet, IL 60433"
+    },
+    {
+      "name": "Will County Animal Control",
+      "website_url": "https://www.willcounty.gov/Government/Departments/Health-Safety/Animal-Control",
+      "phone": "815-462-5633",
+      "email": "animalcontrol@willcountyillinois.com",
+      "address_text": "1200 S Cedar Rd, New Lenox, IL 60451"
+    },
+    {
+      "name": "Will County Humane Society",
+      "website_url": "https://willcountyhumane.com/",
+      "phone": "815-741-0695",
+      "email": "info@willcountyhumane.com",
+      "address_text": "24109 W Seil Rd, Shorewood, IL 60404"
+    },
+    {
+      "name": "Hopeful Tails Animal Rescue",
+      "website_url": "https://hopefultailsanimalrescue.org/",
+      "phone": "779-456-5121",
+      "email": "hopefultailsadoptions@outlook.com",
+      "address_text": "2303 Oak Leaf St, Joliet, IL 60436"
+    },
+    {
+      "name": "Help Save Pets",
+      "website_url": "https://helpsavepets.org/",
+      "phone": "815-436-2700",
+      "email": "info@helpsavepets.org",
+      "address_text": "14411 Route 59, Plainfield, IL 60544"
+    },
+    {
+      "name": "Wags 2 Wishes Animal Rescue",
+      "website_url": "https://www.w2wrescue.com/",
+      "phone": "815-254-3110",
+      "email": "w2wrescue@gmail.com",
+      "address_text": "23907 W Industrial Dr N, Plainfield, IL 60585"
+    },
+    {
+      "name": "NAWS (National Animal Welfare Society)",
+      "website_url": "https://www.nawsillinois.org/",
+      "phone": "708-478-5102",
+      "email": "info@nawsillinois.org",
+      "address_text": "9981 W 190th St, Mokena, IL 60448"
+    },
+    {
+      "name": "Friends of Community Cats",
+      "website_url": "https://friendsofcommunitycats.org/",
+      "phone": "815-302-3908",
+      "email": "info@friendsofcommunitycats.org",
+      "address_text": "PO Box 1121, Joliet, IL 60434"
+    },
+    {
+      "name": "ADOPT Pet Shelter",
+      "website_url": "https://adoptpetshelter.org/",
+      "phone": "630-355-2299",
+      "email": "info@adoptpetshelter.org",
+      "address_text": "420 Industrial Dr, Naperville, IL 60563"
+    },
+    {
+      "name": "Paws Up 4 Rescue",
+      "website_url": "https://pawsup4rescue.org/",
+      "phone": "815-302-1833",
+      "email": "pawsup4rescue@gmail.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Will County, IL",
+    "Lost/Found Pets of Joliet, IL",
+    "Lost & Found Pets of Joliet & Shorewood",
+    "Lost and Found Pets of Plainfield, Joliet and Crest Hill",
+    "Lost and Found Dogs of Will County",
+    "Joliet/Will County IL - Lost & Found Pets",
+    "Will County, IL Lost & Found Cats and Dogs"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,93 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Elk Grove",
+    "city_slug": "elk-grove",
+    "canonical_path": "/united-states/california/elk-grove",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Elk Grove Animal Services",
+      "website_url": "https://www.elkgrovecity.org/animal-services",
+      "phone": "916-687-3042",
+      "email": "animalcontrol@elkgrovecity.org",
+      "address_text": "9150 Union Park Way, Elk Grove, CA 95624"
+    },
+    {
+      "name": "Sacramento County Animal Care Services",
+      "website_url": "https://animalcare.saccounty.gov/",
+      "phone": "916-875-4311",
+      "email": "animalcare@saccounty.net",
+      "address_text": "3839 Bradshaw Rd, Sacramento, CA 95827"
+    },
+    {
+      "name": "Sacramento SPCA",
+      "website_url": "https://www.sspca.org/",
+      "phone": "916-383-7387",
+      "email": "info@sspca.org",
+      "address_text": "6201 Florin-Perkins Rd, Sacramento, CA 95828"
+    },
+    {
+      "name": "Front Street Animal Shelter",
+      "website_url": "https://www.cityofsacramento.org/animal-care",
+      "phone": "916-808-7387",
+      "email": "cityanimals@cityofsacramento.org",
+      "address_text": "2127 Front St, Sacramento, CA 95818"
+    },
+    {
+      "name": "Friends of Elk Grove Animal Shelter",
+      "website_url": "https://www.fegas.org/",
+      "phone": "916-240-3522",
+      "email": "info@fegas.org",
+      "address_text": "P.O. Box 2302, Elk Grove, CA 95759"
+    },
+    {
+      "name": "Lapcats",
+      "website_url": "https://www.lapcats.org/",
+      "phone": "916-203-3184",
+      "email": "info@lapcats.org",
+      "address_text": "9150 Union Park Way, Elk Grove, CA 95624"
+    },
+    {
+      "name": "Homeward Bound Golden Retriever Rescue",
+      "website_url": "https://homewardboundgoldens.org/",
+      "phone": "916-655-1410",
+      "email": "admin@homewardboundgoldens.org",
+      "address_text": "7495 Natomas Rd, Elverta, CA 95626"
+    },
+    {
+      "name": "Happy Tails Pet Sanctuary",
+      "website_url": "https://www.happytails.org/",
+      "phone": "916-556-1150",
+      "email": "purr@happytails.org",
+      "address_text": "6001 Folsom Blvd, Sacramento, CA 95819"
+    },
+    {
+      "name": "Hearts for Paws Rescue",
+      "website_url": "https://www.heartsforpawsrescue.com/",
+      "phone": null,
+      "email": "heartsforpawsrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "NorCal Family Dog Rescue",
+      "website_url": "https://www.norcalfamilydogrescue.org/",
+      "phone": null,
+      "email": "info@norcalfamilydogrescue.org",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost & Found Pets of Elk Grove, CA",
+    "Lost and Found Pets Sacramento County",
+    "Elk Grove Pets - Lost and Found",
+    "Sacramento Lost and Found Pets",
+    "Lost & Found Pets of Elk Grove / Sacramento",
+    "Missing Pets in Sacramento and Surrounding Areas"
+  ],
+  "social_groups": []
+}

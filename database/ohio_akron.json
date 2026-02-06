@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "OH",
+    "province_slug": "ohio",
+    "city_name": "Akron",
+    "city_slug": "akron",
+    "canonical_path": "/united-states/ohio/akron",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Summit County Animal Control",
+      "website_url": "https://scas.summitoh.net/",
+      "phone": "(330) 643-2845",
+      "email": "scas@summitoh.net",
+      "address_text": "250 Opportunity Pkwy, Akron, OH 44307"
+    },
+    {
+      "name": "Humane Society of Summit County",
+      "website_url": "https://www.summithumane.org/",
+      "phone": "(330) 487-0333",
+      "email": "info@summithumane.org",
+      "address_text": "7996 Darrow Rd, Twinsburg, OH 44087"
+    },
+    {
+      "name": "One of a Kind Pet Rescue",
+      "website_url": "https://www.oneofakindpets.com/",
+      "phone": "(330) 865-6200",
+      "email": "info@oneofakindpets.com",
+      "address_text": "1929 W Market St, Akron, OH 44313"
+    },
+    {
+      "name": "Paws and Prayers Pet Rescue",
+      "website_url": "https://pawsandprayers.org/",
+      "phone": "(330) 475-8300",
+      "email": "info@pawsandprayers.org",
+      "address_text": "PO Box 2864, Akron, OH 44309"
+    },
+    {
+      "name": "Maggie's Mission Dog & Cat Rescue",
+      "website_url": "https://maggiesmissionrescue.org/",
+      "phone": null,
+      "email": "maggiesmissionrescue@gmail.com",
+      "address_text": "PO Box 528, Barberton, OH 44203"
+    },
+    {
+      "name": "Save Ohio Strays",
+      "website_url": "https://saveohiostrays.org/",
+      "phone": "(440) 567-3585",
+      "email": "info@saveohiostrays.org",
+      "address_text": "PO Box 110, Wadsworth, OH 44282"
+    },
+    {
+      "name": "Rose's Rescue",
+      "website_url": "https://www.rosesrescue.net/",
+      "phone": "(330) 850-7886",
+      "email": "rosesrescue@gmail.com",
+      "address_text": "PO Box 33, Rootstown, OH 44272"
+    },
+    {
+      "name": "Give Pets a Chance",
+      "website_url": "https://givepetsachanceus.org/",
+      "phone": "(330) 548-7387",
+      "email": "givepetsachanceus@gmail.com",
+      "address_text": "PO Box 1104, Akron, OH 44309"
+    },
+    {
+      "name": "Lucky Penny Rescue",
+      "website_url": "https://luckypennyrescue.com/",
+      "phone": null,
+      "email": "luckypennyrescue@gmail.com",
+      "address_text": "PO Box 13032, Akron, OH 44334"
+    },
+    {
+      "name": "Rubber City Rescue",
+      "website_url": "https://rubbercityrescue.org/",
+      "phone": null,
+      "email": "rubbercityrescue@gmail.com",
+      "address_text": "PO Box 13182, Akron, OH 44334"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Summit County, Ohio",
+    "Lost and Found Pets Akron Ohio",
+    "Lost and Found Pets of Akron/Canton Area",
+    "Lost and Found Pets Cuyahoga Falls, Silver Lake, Stow and Akron OH",
+    "LOST DOGS OHIO",
+    "Lost & Found Pets NE Ohio",
+    "Akron/Canton/Stow Lost & Found Pets",
+    "For the Love of Pets Summit County Lost and Found"
+  ],
+  "social_groups": []
+}

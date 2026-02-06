@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NV",
+    "province_slug": "nevada",
+    "city_name": "Reno",
+    "city_slug": "reno",
+    "canonical_path": "/united-states/nevada/reno",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Washoe County Regional Animal Services",
+      "website_url": "https://www.washoecounty.gov/animal/",
+      "phone": "775-322-3647",
+      "email": "animal@washoecounty.gov",
+      "address_text": "2825 Longley Ln, Reno, NV 89502"
+    },
+    {
+      "name": "Nevada Humane Society",
+      "website_url": "https://nevadahumanesociety.org/",
+      "phone": "775-856-2000",
+      "email": "info@nevadahumanesociety.org",
+      "address_text": "2825 Longley Ln, Reno, NV 89502"
+    },
+    {
+      "name": "SPCA of Northern Nevada",
+      "website_url": "https://spcanevada.org/",
+      "phone": "775-324-7773",
+      "email": "info@spcanevada.org",
+      "address_text": "4950 Spectrum Blvd, Reno, NV 89512"
+    },
+    {
+      "name": "Resque",
+      "website_url": "https://www.resque.org/",
+      "phone": "775-432-6112",
+      "email": "info@resque.org",
+      "address_text": "1121 S Rock Blvd, Suite 101, Reno, NV 89502"
+    },
+    {
+      "name": "Boxer Rescue of Northern Nevada",
+      "website_url": "https://boxerrescuenevada.com/",
+      "phone": "775-475-4200",
+      "email": "boxerrescuenevada@gmail.com",
+      "address_text": "PO Box 18833, Reno, NV 89511"
+    },
+    {
+      "name": "Humane Society of Truckee-Tahoe (Reno Office)",
+      "website_url": "https://hstt.org/",
+      "phone": "775-448-6377",
+      "email": "info@hstt.org",
+      "address_text": "3201 Airway Dr, Ste 101, Reno, NV 89511"
+    },
+    {
+      "name": "Feline Rescue of Northern Nevada",
+      "website_url": "https://frnn.org/",
+      "phone": "775-856-1772",
+      "email": "feline.rescue.nn@gmail.com",
+      "address_text": "3500 Barron Way, Reno, NV 89511"
+    },
+    {
+      "name": "Reno Rabbit Rescue",
+      "website_url": "https://renorabbitrescue.org/",
+      "phone": "775-430-1777",
+      "email": "info@renorabbitrescue.org",
+      "address_text": null
+    },
+    {
+      "name": "Pet Network Humane Society",
+      "website_url": "https://petnetwork.org/",
+      "phone": "775-832-4404",
+      "email": "info@petnetwork.org",
+      "address_text": "401 Village Blvd, Incline Village, NV 89451"
+    },
+    {
+      "name": "Canine Rehabilitation Center & Cat Sanctuary",
+      "website_url": "https://crcsreno.org/",
+      "phone": "775-800-1906",
+      "email": "info@crcsreno.org",
+      "address_text": "555 US-395 N, Washoe Valley, NV 89704"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Northern Nevada",
+    "Lost & Found Pets - Reno / Sparks / Washoe County",
+    "Reno / Sparks Lost and Found Pets",
+    "Northwest Reno Lost and Found Pets",
+    "South Reno Lost and Found Pets",
+    "Lost and Found Pets Sparks/Reno/Sun Valley",
+    "North Valleys Reno - Lost & Found Pets",
+    "Hidden Valley Reno Lost and Found Pets"
+  ],
+  "social_groups": []
+}

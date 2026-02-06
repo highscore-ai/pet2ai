@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "FL",
+    "province_slug": "florida",
+    "city_name": "Tampa",
+    "city_slug": "tampa",
+    "canonical_path": "/united-states/florida/tampa",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Hillsborough County Pet Resource Center",
+      "website_url": "https://www.hillsboroughcounty.org/en/residents/animals-and-pets",
+      "phone": "813-744-5660",
+      "email": "petresourcecenter@hcfl.gov",
+      "address_text": "440 N Falkenburg Rd, Tampa, FL 33619"
+    },
+    {
+      "name": "Humane Society of Tampa Bay",
+      "website_url": "https://humanesocietytampa.org",
+      "phone": "813-876-7138",
+      "email": "info@humanesocietytampa.org",
+      "address_text": "3607 N Armenia Ave, Tampa, FL 33607"
+    },
+    {
+      "name": "SPCA Tampa Bay",
+      "website_url": "https://spcatampabay.org",
+      "phone": "727-586-3591",
+      "email": "info@spcatampabay.org",
+      "address_text": "9099 130th Ave N, Largo, FL 33773"
+    },
+    {
+      "name": "St. Francis Society Animal Rescue",
+      "website_url": "https://stfrancisrescue.org",
+      "phone": "813-961-6300",
+      "email": "info@stfrancisrescue.org",
+      "address_text": "P.O. Box 261614, Tampa, FL 33685"
+    },
+    {
+      "name": "Mercy Full Project",
+      "website_url": "https://mercyfullproject.org",
+      "phone": "813-533-5110",
+      "email": "info@mercyfullproject.org",
+      "address_text": "910 E Yukon St, Tampa, FL 33604"
+    },
+    {
+      "name": "Animal Luvr's Dream Rescue",
+      "website_url": "https://animalluvrs.org",
+      "phone": "813-480-1411",
+      "email": "animalluvrs@hotmail.com",
+      "address_text": "10459 S US Hwy 41, Gibsonton, FL 33534"
+    },
+    {
+      "name": "Suncoast Animal League",
+      "website_url": "https://suncoastanimalleague.org",
+      "phone": "727-786-1330",
+      "email": "info@suncoastanimalleague.org",
+      "address_text": "1030 Pennsylvania Ave, Palm Harbor, FL 34683"
+    },
+    {
+      "name": "Second Chance Friends",
+      "website_url": "https://secondchancefriends.com",
+      "phone": null,
+      "email": "scfrescue@gmail.com",
+      "address_text": "PO Box 2302, Lutz, FL 33548"
+    },
+    {
+      "name": "Heidi's Legacy Dog Rescue",
+      "website_url": "https://heidislegacydogrescue.com",
+      "phone": null,
+      "email": "info@heidislegacydogrescue.com",
+      "address_text": "15410 S US Hwy 301, Wimauma, FL 33598"
+    },
+    {
+      "name": "Friends of Hillsborough County Animal Services",
+      "website_url": "https://friendsofhcas.org",
+      "phone": null,
+      "email": "info@friendsofhcas.org",
+      "address_text": "440 N Falkenburg Rd, Tampa, FL 33619"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Hillsborough County",
+    "Lost and Found Pets of Tampa Bay",
+    "Missing & Found Pets of Tampa Bay",
+    "Lost and Found Pets Hillsborough County - Tampa, Florida",
+    "Tampa Bay Lost and Found Pets",
+    "Lost and Found Pets - Tampa Area",
+    "Hillsborough County Lost and Found Pets"
+  ],
+  "social_groups": []
+}

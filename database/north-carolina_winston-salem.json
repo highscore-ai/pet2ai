@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NC",
+    "province_slug": "north-carolina",
+    "city_name": "Winston-Salem",
+    "city_slug": "winston-salem",
+    "canonical_path": "/united-states/north-carolina/winston-salem",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Forsyth County Animal Services",
+      "website_url": "https://www.forsyth.cc/AnimalServices/",
+      "phone": "(336) 703-2480",
+      "email": "animalservices@forsyth.cc",
+      "address_text": "5580 Sturmer Park Cir, Winston-Salem, NC 27105"
+    },
+    {
+      "name": "Forsyth Humane Society",
+      "website_url": "https://forsythhumane.org/",
+      "phone": "(336) 721-1932",
+      "email": "info@forsythhumane.org",
+      "address_text": "4881 Country Club Rd, Winston-Salem, NC 27104"
+    },
+    {
+      "name": "Animal Adoption and Rescue Foundation (AARF)",
+      "website_url": "https://www.aarfanimals.org/",
+      "phone": "(336) 768-7387",
+      "email": "info@aarfanimals.org",
+      "address_text": "311 Harvey St, Winston-Salem, NC 27103"
+    },
+    {
+      "name": "Stepping Stones Canine Rescue",
+      "website_url": "https://www.steppingstonescaninerescue.com/",
+      "phone": "(336) 306-4447",
+      "email": "info@steppingstonescaninerescue.com",
+      "address_text": "PO Box 21252, Winston-Salem, NC 27120"
+    },
+    {
+      "name": "Unchain Winston",
+      "website_url": "https://www.unchainwinston.org/",
+      "phone": "(336) 414-0466",
+      "email": "info@unchainwinston.org",
+      "address_text": "PO Box 24412, Winston-Salem, NC 27114"
+    },
+    {
+      "name": "Humane Animal Rescue Team (HART)",
+      "website_url": "https://www.hartnc.com/",
+      "phone": null,
+      "email": "hartanimalrescue@gmail.com",
+      "address_text": "PO Box 10331, Winston-Salem, NC 27108"
+    },
+    {
+      "name": "Furry Friends Rescue",
+      "website_url": "https://www.furryfriendsnc.org/",
+      "phone": "(336) 991-6454",
+      "email": "furryfriendsnc@gmail.com",
+      "address_text": "603 S Marshall St, Winston-Salem, NC 27101"
+    },
+    {
+      "name": "Red Dog Farm Animal Rescue Network",
+      "website_url": "https://reddogfarm.com/",
+      "phone": "(336) 288-7006",
+      "email": "info@reddogfarm.com",
+      "address_text": "8648 Millard Road, Stokesdale, NC 27357"
+    },
+    {
+      "name": "Juliet's House Animal Rescue",
+      "website_url": "https://www.julietshouse.org/",
+      "phone": null,
+      "email": "julietshouseanimalrescue@gmail.com",
+      "address_text": "PO Box 25301, Winston-Salem, NC 27114"
+    },
+    {
+      "name": "Pawprints Animal Rescue",
+      "website_url": "http://www.pawprintsrescue.org/",
+      "phone": "(336) 945-5332",
+      "email": "info@pawprintsrescue.org",
+      "address_text": "PO Box 404, Lewisville, NC 27023"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Winston-Salem, NC",
+    "Lost and Found Pets of Forsyth County NC",
+    "WINSTON SALEM NC - Lost & Found Pets, Rescues & Shelters",
+    "Lost and Found Pets of the Triad",
+    "Forsyth County NC Lost and Found Animals",
+    "Winston-Salem Lost & Found Dogs, Cats & Pets",
+    "Lost & Found Pets of Forsyth County North Carolina"
+  ],
+  "social_groups": []
+}

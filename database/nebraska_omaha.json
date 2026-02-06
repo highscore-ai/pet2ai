@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NE",
+    "province_slug": "nebraska",
+    "city_name": "Omaha",
+    "city_slug": "omaha",
+    "canonical_path": "/united-states/nebraska/omaha",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Nebraska Humane Society",
+      "website_url": "https://www.nehumanesociety.org",
+      "phone": "402-444-7800",
+      "email": "info@nehumanesociety.org",
+      "address_text": "8929 Fort Street, Omaha, NE 68134"
+    },
+    {
+      "name": "Town & Country Humane Society",
+      "website_url": "https://townandcountryhumanesociety.org",
+      "phone": "402-339-5355",
+      "email": "info@townandcountryhumanesociety.org",
+      "address_text": "11611 S 108th St, Papillion, NE 68046"
+    },
+    {
+      "name": "Midlands Humane Society",
+      "website_url": "https://www.midlandshumanesociety.org",
+      "phone": "712-396-2270",
+      "email": "info@midlandshumanesociety.org",
+      "address_text": "1020 Railroad Avenue, Council Bluffs, IA 51503"
+    },
+    {
+      "name": "Muddy Paws Second Chance Rescue",
+      "website_url": "https://www.muddypawsrescue.com",
+      "phone": "402-699-2843",
+      "email": "info@muddypawsrescue.com",
+      "address_text": "11402 Dayton St, Omaha, NE 68137"
+    },
+    {
+      "name": "Hands, Hearts and Paws",
+      "website_url": "http://www.handsheartsandpaws.org",
+      "phone": "402-312-5334",
+      "email": "handsheartsandpaws@gmail.com",
+      "address_text": "P.O. Box 45091, Omaha, NE 68145"
+    },
+    {
+      "name": "Little White Dog Rescue",
+      "website_url": "https://www.littlewhitedogrescue.org",
+      "phone": null,
+      "email": "littlewhitedogrescue@gmail.com",
+      "address_text": "P.O. Box 45143, Omaha, NE 68145"
+    },
+    {
+      "name": "Feline Friendz in NE",
+      "website_url": "http://www.felinefriendz.org",
+      "phone": "402-778-1032",
+      "email": "info@felinefriendz.org",
+      "address_text": "P.O. Box 641822, Omaha, NE 68164"
+    },
+    {
+      "name": "Taysia Blue Rescue",
+      "website_url": "https://taysiablue.com",
+      "phone": "855-228-2583",
+      "email": "info@taysiablue.com",
+      "address_text": "P.O. Box 241311, Omaha, NE 68124"
+    },
+    {
+      "name": "Good Life Rescue",
+      "website_url": "https://www.goodliferescue.org",
+      "phone": "402-541-4560",
+      "email": "info@goodliferescue.org",
+      "address_text": "P.O. Box 45293, Omaha, NE 68145"
+    },
+    {
+      "name": "Scatter Joy Acres",
+      "website_url": "https://www.scatterjoyacres.org",
+      "phone": "402-305-2651",
+      "email": "info@scatterjoyacres.org",
+      "address_text": "4966 S 40th St, Omaha, NE 68107"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Omaha, NE",
+    "Lost and Found Pets - Omaha, Nebraska & Surrounding Areas",
+    "Lost/Found Pets of Douglas and Sarpy Counties",
+    "Lost and Found Pets - Council Bluffs/Omaha",
+    "Omaha Lost and Found Pets",
+    "Lost and Found Pets of Millard, NE",
+    "Bellevue/Offutt/Omaha/Sarpy Lost and Found Pets",
+    "Lost and Found Pets Omaha Metro"
+  ],
+  "social_groups": []
+}

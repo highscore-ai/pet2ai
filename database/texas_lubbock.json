@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Lubbock",
+    "city_slug": "lubbock",
+    "canonical_path": "/united-states/texas/lubbock",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Lubbock Animal Services",
+      "website_url": "https://ci.lubbock.tx.us/departments/animal-services",
+      "phone": "(806) 775-2057",
+      "email": "animalservices@mylubbock.us",
+      "address_text": "3323 Southeast Dr, Lubbock, TX 79404"
+    },
+    {
+      "name": "Humane Society of West Texas",
+      "website_url": "https://www.hswt.org",
+      "phone": "(806) 799-4798",
+      "email": "info@hswt.org",
+      "address_text": "P.O. Box 94788, Lubbock, TX 79493"
+    },
+    {
+      "name": "South Plains SPCA",
+      "website_url": "https://www.southplainsspca.org",
+      "phone": "(806) 319-3382",
+      "email": "spspca.info@gmail.com",
+      "address_text": "8901 US-87 #119, Lubbock, TX 79423"
+    },
+    {
+      "name": "The Haven Animal Care Shelter",
+      "website_url": "https://havenacs.org",
+      "phone": "(806) 763-0092",
+      "email": "info@havenacs.org",
+      "address_text": "4501 FM 1729, Lubbock, TX 79403"
+    },
+    {
+      "name": "Lubbock Pets Alive!",
+      "website_url": "https://lubbockpetsalive.org",
+      "phone": "(806) 410-1845",
+      "email": "info@lubbockpetsalive.org",
+      "address_text": "P.O. Box 93233, Lubbock, TX 79493"
+    },
+    {
+      "name": "Saving Grace Rescue LBK",
+      "website_url": "https://www.savinggracelbk.com",
+      "phone": null,
+      "email": "savinggracelbk@gmail.com",
+      "address_text": "Lubbock, TX"
+    },
+    {
+      "name": "Morris Rest Stop",
+      "website_url": "https://www.morrisreststop.org",
+      "phone": "(806) 790-2804",
+      "email": "info@morrisreststop.org",
+      "address_text": "Lubbock, TX"
+    },
+    {
+      "name": "Kat's Alley Cat Rescue",
+      "website_url": "https://katsalleycats.org",
+      "phone": "(806) 781-4267",
+      "email": "katsalleycats@gmail.com",
+      "address_text": "Lubbock, TX"
+    },
+    {
+      "name": "Dog Rescue of West Texas",
+      "website_url": "https://dogrescuewesttexas.com",
+      "phone": null,
+      "email": "dogrescuewesttexas@gmail.com",
+      "address_text": "Lubbock, TX"
+    },
+    {
+      "name": "Dusty Puddles Dachshund Rescue",
+      "website_url": "https://www.dustypuddles.org",
+      "phone": "(806) 789-2321",
+      "email": "dustypuddles@yahoo.com",
+      "address_text": "Lubbock, TX"
+    }
+  ],
+  "facebook_groups": [
+    "Lubbock Lost and Found Pets",
+    "Lost and Found Pets Lubbock TX",
+    "LOST & FOUND PETS LUBBOCK, TEXAS & SURROUNDING AREAS",
+    "Missing and Found Pets of Lubbock",
+    "West Texas Lost & Found Pets",
+    "Lubbock Lost Pets and Found Pets",
+    "Lost and Found Pets Lubbock County"
+  ],
+  "social_groups": []
+}

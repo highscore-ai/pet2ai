@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "AZ",
+    "province_slug": "arizona",
+    "city_name": "Chandler",
+    "city_slug": "chandler",
+    "canonical_path": "/united-states/arizona/chandler",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Maricopa County Animal Care and Control",
+      "website_url": "https://www.maricopa.gov/animalcare",
+      "phone": "602-506-7387",
+      "email": "shelter@maricopa.gov",
+      "address_text": "2630 W Rio Salado Pkwy, Mesa, AZ 85201"
+    },
+    {
+      "name": "Arizona Humane Society",
+      "website_url": "https://www.azhumane.org",
+      "phone": "602-997-7585",
+      "email": "ahs@azhumane.org",
+      "address_text": "5501 E Van Buren St, Phoenix, AZ 85008"
+    },
+    {
+      "name": "Arizona Animal Welfare League & SPCA",
+      "website_url": "https://aawl.org",
+      "phone": "602-273-6852",
+      "email": "info@aawl.org",
+      "address_text": "25 N 40th St, Phoenix, AZ 85034"
+    },
+    {
+      "name": "Lost Our Home Pet Rescue",
+      "website_url": "https://www.lostourhome.org",
+      "phone": "602-445-7387",
+      "email": "info@lostourhome.org",
+      "address_text": "2323 S Hardy Dr, Tempe, AZ 85282"
+    },
+    {
+      "name": "Friends for Life Animal Rescue",
+      "website_url": "https://azfriends.org",
+      "phone": "480-497-8296",
+      "email": "info@azfriends.org",
+      "address_text": "952 W Melody Ave, Gilbert, AZ 85233"
+    },
+    {
+      "name": "Underdog Rescue of Arizona",
+      "website_url": "https://www.underdogaz.com",
+      "phone": "480-553-9311",
+      "email": "info@underdogaz.com",
+      "address_text": "1121 W Warner Rd Suite 105, Tempe, AZ 85284"
+    },
+    {
+      "name": "Follow Your Heart Animal Rescue",
+      "website_url": "https://followyourheartanimalrescue.org",
+      "phone": "480-807-1619",
+      "email": "followyourheartanimalrescue@gmail.com",
+      "address_text": "1530 S Alma School Rd # 5, Mesa, AZ 85210"
+    },
+    {
+      "name": "Heidi's Village",
+      "website_url": "https://heidisvillage.org",
+      "phone": "602-241-4640",
+      "email": "info@heidisvillage.org",
+      "address_text": "600 N 40th St, Phoenix, AZ 85008"
+    },
+    {
+      "name": "Saving One Life",
+      "website_url": "https://www.savingonelife.org",
+      "phone": "602-761-0530",
+      "email": "info@savingonelife.org",
+      "address_text": "1742 S Village Ln, Chandler, AZ 85226"
+    },
+    {
+      "name": "HALO Animal Rescue",
+      "website_url": "https://www.halorescue.org",
+      "phone": "602-506-2425",
+      "email": "info@halorescue.org",
+      "address_text": "2500 S 27th Ave, Phoenix, AZ 85009"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Chandler AZ",
+    "Lost and Found Pets of Chandler, Gilbert, Mesa and surrounding areas",
+    "Gilbert/Chandler Lost & Found Pets",
+    "Lost and Found Pets - East Valley Phoenix",
+    "Arizona Lost and Found Pets",
+    "Maricopa County - Lost & Found Pets",
+    "Lost Cats - Phoenix Metro Area",
+    "Lost Dogs Arizona"
+  ],
+  "social_groups": []
+}

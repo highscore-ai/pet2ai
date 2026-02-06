@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "KS",
+    "province_slug": "kansas",
+    "city_name": "Overland Park",
+    "city_slug": "overland-park",
+    "canonical_path": "/united-states/kansas/overland-park",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Overland Park Animal Control",
+      "website_url": "https://www.opkansas.org/city-services/police-department/animal-control/",
+      "phone": "913-895-6300",
+      "email": null,
+      "address_text": "12400 Foster St, Overland Park, KS 66213"
+    },
+    {
+      "name": "Great Plains SPCA",
+      "website_url": "https://www.greatplainsspca.org/",
+      "phone": "913-831-7722",
+      "email": "info@greatplainsspca.org",
+      "address_text": "5424 Antioch Dr, Merriam, KS 66202"
+    },
+    {
+      "name": "Humane Society of Greater Kansas City",
+      "website_url": "https://hsgkc.org/",
+      "phone": "913-596-1000",
+      "email": "info@hsgkc.org",
+      "address_text": "5445 Parallel Pkwy, Kansas City, KS 66104"
+    },
+    {
+      "name": "Wayside Waifs",
+      "website_url": "https://waysidewaifs.org/",
+      "phone": "816-761-8151",
+      "email": "info@waysidewaifs.org",
+      "address_text": "3901 Martha Truman Rd, Kansas City, MO 64137"
+    },
+    {
+      "name": "Unleashed Pet Rescue and Adoption",
+      "website_url": "https://www.unleashedrescue.com/",
+      "phone": "913-831-7387",
+      "email": "unleashedpetrescue@gmail.com",
+      "address_text": "5918 Broadmoor St, Mission, KS 66202"
+    },
+    {
+      "name": "The Rescue Project",
+      "website_url": "https://therescueproject.net/",
+      "phone": "913-322-1234",
+      "email": "info@therescueproject.net",
+      "address_text": "PO Box 25854, Overland Park, KS 66225"
+    },
+    {
+      "name": "Melissa's Second Chances",
+      "website_url": "https://www.mscrescue.org/",
+      "phone": "913-364-1022",
+      "email": "mscrescue@gmail.com",
+      "address_text": "11015 Johnson Dr, Shawnee, KS 66203"
+    },
+    {
+      "name": "Always & Furever Midwest Animal Sanctuary",
+      "website_url": "https://www.alwaysandfurever.love/",
+      "phone": "913-336-3199",
+      "email": "info@alwaysandfurever.love",
+      "address_text": "23595 W 223rd St, Spring Hill, KS 66083"
+    },
+    {
+      "name": "Heart of America Humane Society",
+      "website_url": "https://heartofamericahumanesociety.org/",
+      "phone": "800-384-3143",
+      "email": "contact@heartofamericahumanesociety.org",
+      "address_text": "PO Box 12703, Overland Park, KS 66282"
+    },
+    {
+      "name": "Lucky 13 Rescue",
+      "website_url": "https://www.lucky13rescue.org/",
+      "phone": null,
+      "email": "info@lucky13rescue.org",
+      "address_text": "Kansas City, MO 64114"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Johnson County KS",
+    "Lost and Found Pets of Kansas City",
+    "JoCo KS Lost and Found Pets",
+    "Lost and Found Pets of Johnson County, Kansas",
+    "Overland Park/JoCo Lost & Found Pets",
+    "Lost and Found Pets KC Metro",
+    "Kansas City, Missouri and Kansas Lost and Found Pets",
+    "Lost Pets of Johnson County, Kansas"
+  ],
+  "social_groups": []
+}

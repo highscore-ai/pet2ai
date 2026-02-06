@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Arlington",
+    "city_slug": "arlington",
+    "canonical_path": "/united-states/texas/arlington",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Arlington Animal Services",
+      "website_url": "https://www.arlingtontx.gov/city_hall/departments/animal_services",
+      "phone": "817-459-5898",
+      "email": "animalservices@arlingtontx.gov",
+      "address_text": "1000 SE Green Oaks Blvd, Arlington, TX 76018"
+    },
+    {
+      "name": "Humane Society of North Texas",
+      "website_url": "https://www.hsnt.org",
+      "phone": "817-332-2144",
+      "email": "info@hsnt.org",
+      "address_text": "1840 E Lancaster Ave, Fort Worth, TX 76103"
+    },
+    {
+      "name": "SPCA of Texas",
+      "website_url": "https://spca.org",
+      "phone": "214-742-7722",
+      "email": "spca@spca.org",
+      "address_text": "2400 Lone Star Dr, Dallas, TX 75212"
+    },
+    {
+      "name": "Operation Kindness",
+      "website_url": "https://www.operationkindness.org",
+      "phone": "972-418-7297",
+      "email": "ok@operationkindness.org",
+      "address_text": "3201 Earhart Dr, Carrollton, TX 75006"
+    },
+    {
+      "name": "Arlington Resale & Animal Rescue",
+      "website_url": "https://www.arlingtonanimalrescue.org",
+      "phone": "817-801-1400",
+      "email": "info@arlingtonanimalrescue.org",
+      "address_text": "812 W Division St, Arlington, TX 76012"
+    },
+    {
+      "name": "Friends of Arlington Animal Services",
+      "website_url": "https://www.faas.org",
+      "phone": null,
+      "email": "info@faas.org",
+      "address_text": "PO Box 121511, Arlington, TX 76012"
+    },
+    {
+      "name": "Buddies Place Cat Rescue",
+      "website_url": "https://buddiesplacecatrescue.com",
+      "phone": null,
+      "email": "buddiesplacecr@gmail.com",
+      "address_text": "PO Box 150063, Arlington, TX 76015"
+    },
+    {
+      "name": "DFW Rescue Me",
+      "website_url": "https://www.dfwrescueme.org",
+      "phone": null,
+      "email": "info@dfwrescueme.org",
+      "address_text": "PO Box 12333, Dallas, TX 75225"
+    },
+    {
+      "name": "Apollo Support & Rescue",
+      "website_url": "https://apollosupportandrescue.org",
+      "phone": "817-658-9738",
+      "email": "inquire@apollosupportandrescue.org",
+      "address_text": "1170 Dove Ct, Justin, TX 76247"
+    },
+    {
+      "name": "Mid-Cities Arf",
+      "website_url": "https://midcitiesarf.org",
+      "phone": "817-571-1936",
+      "email": "info@midcitiesarf.org",
+      "address_text": "PO Box 211025, Bedford, TX 76095"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Arlington, Texas",
+    "Arlington, TX - Lost Dogs, Cats & Pets",
+    "Lost & Found Pets Tarrant County",
+    "North Texas Lost and Found Pets",
+    "DFW Lost & Found Pets",
+    "Lost and Found Pets of Mansfield & Arlington TX",
+    "Tarrant County Lost and Found Pets"
+  ],
+  "social_groups": []
+}

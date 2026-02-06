@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "OH",
+    "province_slug": "ohio",
+    "city_name": "Toledo",
+    "city_slug": "toledo",
+    "canonical_path": "/united-states/ohio/toledo",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Lucas County Canine Care & Control",
+      "website_url": "https://lucascountydogs.com",
+      "phone": "419-213-2800",
+      "email": "lc4@co.lucas.oh.us",
+      "address_text": "410 S Erie St, Toledo, OH 43604"
+    },
+    {
+      "name": "Toledo Humane Society",
+      "website_url": "https://toledohumane.org",
+      "phone": "419-891-0705",
+      "email": "info@toledohumane.org",
+      "address_text": "827 Illinois Ave, Maumee, OH 43537"
+    },
+    {
+      "name": "Toledo Animal Rescue",
+      "website_url": "https://toledoanimalrescue.org",
+      "phone": "419-382-1130",
+      "email": "info@toledoanimalrescue.org",
+      "address_text": "640 Wyman St, Toledo, OH 43609"
+    },
+    {
+      "name": "Planned Pethood, Inc.",
+      "website_url": "https://plannedpethood.org",
+      "phone": "419-826-3499",
+      "email": "pets@plannedpethood.org",
+      "address_text": "PO Box 350908, Toledo, OH 43635"
+    },
+    {
+      "name": "Toledo's PET Bull Project",
+      "website_url": "https://toledospetbullproject.com",
+      "phone": "419-215-6832",
+      "email": "info@toledospetbullproject.com",
+      "address_text": "2249 Tremainsville Rd, Toledo, OH 43613"
+    },
+    {
+      "name": "Lucas County Pit Crew",
+      "website_url": "https://lucascountypitcrew.com",
+      "phone": "419-779-1051",
+      "email": "lucascountypitcrew@gmail.com",
+      "address_text": "855 McTigue Dr, Toledo, OH 43615"
+    },
+    {
+      "name": "Paws and Whiskers Cat Shelter",
+      "website_url": "https://pawsandwhiskers.org",
+      "phone": "419-475-4848",
+      "email": "info@pawsandwhiskers.org",
+      "address_text": "32 Hillwyck Dr, Toledo, OH 43615"
+    },
+    {
+      "name": "Mailed It! Pet Rescue",
+      "website_url": "https://maileditpetrescue.com",
+      "phone": "419-482-8406",
+      "email": "maileditpetrescue@gmail.com",
+      "address_text": "PO Box 904, Holland, OH 43528"
+    },
+    {
+      "name": "Fur Angels Rescue Shelter",
+      "website_url": "https://furangelsrs.com",
+      "phone": "419-410-6311",
+      "email": "furangelsrs@yahoo.com",
+      "address_text": "5616 Lewis Ave, Toledo, OH 43612"
+    },
+    {
+      "name": "You Lucky Dog Rescue",
+      "website_url": "https://youluckydogrescue.com",
+      "phone": "419-283-8472",
+      "email": "youluckydogrescue@gmail.com",
+      "address_text": "PO Box 1104, Sylvania, OH 43560"
+    }
+  ],
+  "facebook_groups": [
+    "Lucas County Lost and Found Pets",
+    "Lost and Found Pets - Toledo, Ohio",
+    "Missing Pets of the Greater Toledo Area",
+    "Toledo Area Lost and Found Pets",
+    "Northwest Ohio Lost and Found Pets",
+    "Toledo, OH - Lost & Found Pets",
+    "Furry Friends of Toledo Lost and Found",
+    "Lost Pets of Lucas County"
+  ],
+  "social_groups": []
+}

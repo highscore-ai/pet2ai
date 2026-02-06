@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "ENG",
+    "province_slug": "england",
+    "city_name": "Leicester",
+    "city_slug": "leicester",
+    "canonical_path": "/united-kingdom/england/leicester",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "Leicester City Council - Animal Services",
+      "website_url": "https://www.leicester.gov.uk/your-council/city-warden-service/animal-services/",
+      "phone": "0116 454 1001",
+      "email": "animal.services@leicester.gov.uk",
+      "address_text": "City Hall, 115 Charles Street, Leicester, LE1 1FZ"
+    },
+    {
+      "name": "RSPCA Leicestershire, Rutland & Northamptonshire Branch (Woodside Animal Centre)",
+      "website_url": "https://www.rspca-leicester.org.uk/",
+      "phone": "0116 233 6677",
+      "email": "info@rspca-leicester.org.uk",
+      "address_text": "190 Scudamore Road, Leicester, LE3 1UQ"
+    },
+    {
+      "name": "Leicester Animal Aid",
+      "website_url": "https://www.leicesteranimalaid.org.uk/",
+      "phone": "0116 286 7950",
+      "email": "info@leicesteranimalaid.org.uk",
+      "address_text": "Elmwood Farm, Forest Road, Huncote, Leicester, LE9 3LE"
+    },
+    {
+      "name": "Leicester Animal Rescue",
+      "website_url": "http://www.leicesteranimalrescue.org.uk/",
+      "phone": "0116 259 9399",
+      "email": "info@leicesteranimalrescue.org.uk",
+      "address_text": "Northfields, Billesdon, Leicester, LE7 9FN"
+    },
+    {
+      "name": "Dogs Trust Loughborough",
+      "website_url": "https://www.dogstrust.org.uk/rehoming/our-centres/loughborough",
+      "phone": "0303 003 0000",
+      "email": "info@dogstrust.org.uk",
+      "address_text": "Hill Farm, Wide Lane, Wymeswold, Leicestershire, LE12 6SE"
+    },
+    {
+      "name": "Redgate Farm Animal Sanctuary",
+      "website_url": "https://www.redgatefarmanimalrescue.co.uk/",
+      "phone": "01530 242271",
+      "email": "redgatefarmanimal@gmail.com",
+      "address_text": "Shaw Lane, Markfield, Leicestershire, LE67 9PW"
+    },
+    {
+      "name": "Cats Protection - Leicester & District Branch",
+      "website_url": "https://www.cats.org.uk/leicester",
+      "phone": "0116 288 7315",
+      "email": "enquiries@leicester.cats.org.uk",
+      "address_text": null
+    },
+    {
+      "name": "East Midlands Dog Rescue",
+      "website_url": "https://www.emdr.org.uk/",
+      "phone": "01455 845701",
+      "email": null,
+      "address_text": "Pingle Farm, Enderby Road, Whetstone, Leicester, LE8 6BH"
+    },
+    {
+      "name": "Leicester Cat Rescue",
+      "website_url": "https://www.leicestercatrescue.co.uk/",
+      "phone": "0116 251 9797",
+      "email": "leicestercatrescue@outlook.com",
+      "address_text": null
+    },
+    {
+      "name": "Zaks Place (Lurcher and Greyhound Rescue)",
+      "website_url": "https://www.zaksplace.org.uk/",
+      "phone": "07730 011850",
+      "email": "info@zaksplace.org.uk",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets in Leicestershire",
+    "Leicester City - Lost/Found & Stolen Pets",
+    "Spotted: Lost and Found Pets Leicestershire",
+    "Missing Cats & Dogs - Leicestershire",
+    "Lost Dogs Leicestershire",
+    "Leicester & Leicestershire - Lost and Found Pets",
+    "Pets Lost and Found Leicester",
+    "Lost and Found Pets in Hinckley and Leicestershire"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "VA",
+    "province_slug": "virginia",
+    "city_name": "Newport News",
+    "city_slug": "newport-news",
+    "canonical_path": "/united-states/virginia/newport-news",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Peninsula Regional Animal Shelter",
+      "website_url": "https://www.newport-news.va.us/2342/Peninsula-Regional-Animal-Shelter",
+      "phone": "757-933-8900",
+      "email": "pras@nnva.gov",
+      "address_text": "5843 Jefferson Avenue, Newport News, VA 23605"
+    },
+    {
+      "name": "Newport News Animal Services",
+      "website_url": "https://www.nnva.gov/306/Animal-Services",
+      "phone": "757-591-7103",
+      "email": null,
+      "address_text": "9710 Jefferson Ave, Newport News, VA 23605"
+    },
+    {
+      "name": "Peninsula SPCA",
+      "website_url": "https://peninsulaspca.org/",
+      "phone": "757-595-1399",
+      "email": "info@peninsulaspca.org",
+      "address_text": "523 J. Clyde Morris Blvd, Newport News, VA 23601"
+    },
+    {
+      "name": "Heritage Humane Society",
+      "website_url": "https://heritagehumane.org/",
+      "phone": "757-221-0150",
+      "email": "info@heritagehumane.org",
+      "address_text": "430 Waller Mill Rd, Williamsburg, VA 23185"
+    },
+    {
+      "name": "Animal Aid Society",
+      "website_url": "https://animalaidsociety.org/",
+      "phone": "757-865-0511",
+      "email": "animalaidsociety@gmail.com",
+      "address_text": "80 Butler Farm Rd, Hampton, VA 23666"
+    },
+    {
+      "name": "Hampton Roads Hound Rescue",
+      "website_url": "https://www.hamptonroadshoundrescue.com/",
+      "phone": "757-550-1378",
+      "email": "hrhr@hrhoundrescue.com",
+      "address_text": null
+    },
+    {
+      "name": "SEVA GRREAT",
+      "website_url": "https://sevagrreat.org/",
+      "phone": "757-827-8561",
+      "email": "sevagrreat@gmail.com",
+      "address_text": "P.O. Box 8014, Yorktown, VA 23693"
+    },
+    {
+      "name": "Dogs Deserve Better Hampton Roads",
+      "website_url": "https://www.dogsdeservebetterhr.org/",
+      "phone": "757-354-2041",
+      "email": "info@ddbhr.org",
+      "address_text": "1915 Moonlight Rd, Smithfield, VA 23430"
+    },
+    {
+      "name": "The Cat Corner",
+      "website_url": "https://www.thecatcornerinc.com/",
+      "phone": "757-722-0590",
+      "email": "thecatcornerinc@gmail.com",
+      "address_text": "8527 J. Clyde Morris Blvd, Newport News, VA 23601"
+    },
+    {
+      "name": "Billy the Kitti",
+      "website_url": "https://www.billythekitti.org/",
+      "phone": null,
+      "email": "info@billythekitti.org",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Newport News",
+    "LOST AND FOUND PETS - Hampton, Newport News, Yorktown, Poquoson, VA",
+    "Lost and Found Pets Hampton Roads",
+    "Hampton Roads Lost and Found Animals",
+    "Peninsula Lost and Found Pets",
+    "Lost & Found Pets - Virginia",
+    "Newport News Community Lost and Found Pets",
+    "Lost Pets - Virginia Peninsula"
+  ],
+  "social_groups": []
+}

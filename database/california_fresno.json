@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Fresno",
+    "city_slug": "fresno",
+    "canonical_path": "/united-states/california/fresno",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "City of Fresno Animal Center",
+      "website_url": "https://www.fresno.gov/animalcenter/",
+      "phone": "(559) 621-7387",
+      "email": "animalcenter@fresno.gov",
+      "address_text": "5277 N. Arthur Ave, Fresno, CA 93705"
+    },
+    {
+      "name": "Fresno Humane Animal Services",
+      "website_url": "https://www.fresnohumane.org/",
+      "phone": "(559) 600-7387",
+      "email": "info@fresnohumane.org",
+      "address_text": "1510 W. Dan Ronquist Way, Fresno, CA 93706"
+    },
+    {
+      "name": "Central California SPCA",
+      "website_url": "https://www.ccspca.com/",
+      "phone": "(559) 233-7722",
+      "email": "info@ccspca.com",
+      "address_text": "103 S. Hughes Ave, Fresno, CA 93706"
+    },
+    {
+      "name": "Valley Animal Center",
+      "website_url": "https://valleyanimal.org/",
+      "phone": "(559) 233-8690",
+      "email": "info@valleyanimal.org",
+      "address_text": "3934 N. Hayston Ave, Fresno, CA 93726"
+    },
+    {
+      "name": "Miss Winkles Pet Adoption Center",
+      "website_url": "https://misswinkles.com/",
+      "phone": "(559) 324-2465",
+      "email": "info@misswinkles.com",
+      "address_text": "85 Tempel Ave, Clovis, CA 93611"
+    },
+    {
+      "name": "Animal Rescue of Fresno (ARF)",
+      "website_url": "https://arffresno.com/",
+      "phone": "(559) 225-5715",
+      "email": "arffresno1@gmail.com",
+      "address_text": "4545 E. Dakota Ave, Fresno, CA 93726"
+    },
+    {
+      "name": "Animal Compassion Team of California (ACT)",
+      "website_url": "https://www.animalcompassionteam.com/",
+      "phone": "(559) 299-6364",
+      "email": "info@animalcompassionteam.com",
+      "address_text": "2789 S. Orange Ave, Fresno, CA 93725"
+    },
+    {
+      "name": "The Cat House on the Kings",
+      "website_url": "https://www.cathouseonthekings.com/",
+      "phone": "(559) 638-0030",
+      "email": "info@cathouseonthekings.com",
+      "address_text": "7120 S. Kings River Road, Parlier, CA 93648"
+    },
+    {
+      "name": "Fresno Bully Breed Rescue",
+      "website_url": "https://www.fresnobullybreedrescue.com/",
+      "phone": "(559) 285-1175",
+      "email": "info@fresnobullybreedrescue.com",
+      "address_text": "P.O. Box 25206, Fresno, CA 93729"
+    },
+    {
+      "name": "Second Chance Animal Rescue of Fresno",
+      "website_url": "https://www.secondchanceanimalrescue.org/",
+      "phone": "(559) 355-6617",
+      "email": "info@secondchanceanimalrescue.org",
+      "address_text": "P.O. Box 923, Selma, CA 93662"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Fresno CA",
+    "Lost & Found Pets of Fresno County",
+    "FRESNO - LOST & FOUND PETS",
+    "LOST AND FOUND PETS FRESNO, CLOVIS & SURROUNDING AREAS",
+    "559 Pets - Lost & Found",
+    "Lost & Found Pets Clovis/Fresno",
+    "Fresno Lost & Found Cats",
+    "Fresno/Clovis Area - Lost and Found Pets"
+  ],
+  "social_groups": []
+}

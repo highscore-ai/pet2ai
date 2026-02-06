@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "QC",
+    "province_slug": "quebec",
+    "city_name": "Longueuil",
+    "city_slug": "longueuil",
+    "canonical_path": "/canada/quebec/longueuil",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Services Animaliers de la Rive-Sud (Proanima)",
+      "website_url": "https://www.proanima.com",
+      "phone": "450-655-2525",
+      "email": "info@proanima.com",
+      "address_text": "1470 rue de Coulomb, Boucherville, QC J4B 7K2"
+    },
+    {
+      "name": "Refuge A.M.E.R. (Association de protection des animaux de la Rive-Sud)",
+      "website_url": "http://www.refugeamer.com",
+      "phone": "450-445-5858",
+      "email": "refugeamer@hotmail.com",
+      "address_text": "1340 rue de l'Église, Saint-Hubert, QC J4T 2L7"
+    },
+    {
+      "name": "SPCA Roussillon",
+      "website_url": "https://spcaroussillon.com",
+      "phone": "450-638-9698",
+      "email": "info@spcaroussillon.com",
+      "address_text": "80 rue Goodfellow, Saint-Constant, QC J5A 2E4"
+    },
+    {
+      "name": "SPCA de Montréal",
+      "website_url": "https://www.spca.com",
+      "phone": "514-735-2711",
+      "email": "info@spca.com",
+      "address_text": "5215 rue Jean-Talon Ouest, Montréal, QC H4P 1X4"
+    },
+    {
+      "name": "Animaux en Péril",
+      "website_url": "https://animauxenperil.ca",
+      "phone": "514-604-3647",
+      "email": "info@animauxenperil.ca",
+      "address_text": "1530 Chemin de la Savane, Saint-Hubert, QC J3Y 8Y9"
+    },
+    {
+      "name": "Rosie Animal Adoption",
+      "website_url": "https://www.rosieanimaladoption.ca",
+      "phone": "514-694-8255",
+      "email": "rosieadoption@gmail.com",
+      "address_text": "C.P. 33, Kirkland, QC H9H 3L4"
+    },
+    {
+      "name": "Réseau Secours Animal (Animal Rescue Network)",
+      "website_url": "https://reseausecoursanimal.org",
+      "phone": "514-360-3300",
+      "email": "info@reseausecoursanimal.org",
+      "address_text": "C.P. 32205, Succ. Saint-André, Montréal, QC H2L 4Y5"
+    },
+    {
+      "name": "Gerdy's Rescues & Adoptions",
+      "website_url": "https://gerdysrescue.org",
+      "phone": "514-203-9180",
+      "email": "info@gerdysrescue.org",
+      "address_text": "P.O. Box 21, Postal Station Victoria, Montreal, QC H3Z 2V4"
+    },
+    {
+      "name": "CASCA (Comité d'aide et de secours aux chats abandonnés)",
+      "website_url": "https://casca.info",
+      "phone": "450-672-9112",
+      "email": "casca.stlambert@gmail.com",
+      "address_text": "C.P. 36511, Saint-Lambert, QC J4P 3S8"
+    },
+    {
+      "name": "Eleven Eleven Animal Rescue",
+      "website_url": "https://11elevenanimalrescue.com",
+      "phone": "514-550-9364",
+      "email": "11elevenanimalrescue@gmail.com",
+      "address_text": "C.P. 32095, Saint-Andre, Montreal, QC H2L 4Y5"
+    }
+  ],
+  "facebook_groups": [
+    "Animaux perdus et trouvés - Rive-Sud de Montréal",
+    "Petits et grands poilus perdus/trouvés (Rive-Sud)",
+    "Animaux perdus/trouvés/aperçus - Longueuil/St-Hubert/Greenfield Park",
+    "SOS Animaux Perdus / Trouvés Montréal et Rive-Sud",
+    "Lost and Found Pets of Montreal & South Shore",
+    "Alerte Animaux Perdus - Rive-Sud",
+    "Chiens perdus et trouvés - Québec",
+    "Chats perdus et trouvés - Québec"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "DC",
+    "province_slug": "district-of-columbia",
+    "city_name": "Washington",
+    "city_slug": "washington",
+    "canonical_path": "/united-states/district-of-columbia/washington",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Brandywine Valley SPCA - DC Animal Care and Control",
+      "website_url": "https://bvspca.org/dc-lost-and-found",
+      "phone": "(202) 888-7387",
+      "email": "info@bvspca.org",
+      "address_text": "1201 New York Ave NE, Washington, DC 20002"
+    },
+    {
+      "name": "Humane Rescue Alliance",
+      "website_url": "https://www.humanerescuealliance.org",
+      "phone": "(202) 723-5730",
+      "email": "info@humanerescuealliance.org",
+      "address_text": "71 Oglethorpe St NW, Washington, DC 20011"
+    },
+    {
+      "name": "Animal Welfare League of Arlington",
+      "website_url": "https://www.awla.org",
+      "phone": "(703) 931-9241",
+      "email": "mail@awla.org",
+      "address_text": "2650 S Arlington Mill Dr, Arlington, VA 22206"
+    },
+    {
+      "name": "Animal Welfare League of Alexandria",
+      "website_url": "https://alexandriaanimals.org",
+      "phone": "(703) 746-4774",
+      "email": "info@alexandriaanimals.org",
+      "address_text": "4101 Eisenhower Ave, Alexandria, VA 22304"
+    },
+    {
+      "name": "City Dogs & City Kitties Rescue",
+      "website_url": "https://www.citydogsrescuedc.org",
+      "phone": "(202) 567-7364",
+      "email": "info@citydogsrescuedc.org",
+      "address_text": "1535 14th St NW, Washington, DC 20005"
+    },
+    {
+      "name": "Lucky Dog Animal Rescue",
+      "website_url": "https://www.luckydoganimalrescue.org",
+      "phone": "(703) 237-5327",
+      "email": "info@luckydoganimalrescue.org",
+      "address_text": "5159 Langston Blvd, Arlington, VA 22207"
+    },
+    {
+      "name": "Homeward Trails Animal Rescue",
+      "website_url": "https://www.homewardtrails.org",
+      "phone": "(703) 249-5066",
+      "email": "info@homewardtrails.org",
+      "address_text": "11116 Fairfax Station Rd, Fairfax Station, VA 22039"
+    },
+    {
+      "name": "Rural Dog Rescue",
+      "website_url": "https://www.ruraldogrescue.com",
+      "phone": "(410) 443-6903",
+      "email": "contact@ruraldogrescue.com",
+      "address_text": "719 8th St SE, Washington, DC 20003"
+    },
+    {
+      "name": "Wolf Trap Animal Rescue",
+      "website_url": "https://wtarescue.com",
+      "phone": "(703) 635-3161",
+      "email": "info@wtarescue.com",
+      "address_text": "1512 Chain Bridge Rd, McLean, VA 22101"
+    },
+    {
+      "name": "PetConnect Rescue",
+      "website_url": "https://www.petconnectrescue.org",
+      "phone": "(877) 738-7915",
+      "email": "info@petconnectrescue.org",
+      "address_text": "10401 Connecticut Ave, Suite 400, Kensington, MD 20895"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Washington DC",
+    "DC Lost and Found Pets",
+    "Lost and Found Pets of the DMV (DC, MD, VA)",
+    "Lost and Found Pets - DC Metro Area",
+    "Capitol Hill Lost & Found Pets",
+    "Lost and Found Pets of Montgomery County MD & DC",
+    "Lost and Found Pets of Prince George's County & DC",
+    "Washington DC Lost and Found Cats"
+  ],
+  "social_groups": []
+}

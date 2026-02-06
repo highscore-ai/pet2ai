@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "WA",
+    "province_slug": "washington",
+    "city_name": "Spokane",
+    "city_slug": "spokane",
+    "canonical_path": "/united-states/washington/spokane",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Spokane County Regional Animal Protection Service (SCRAPS)",
+      "website_url": "https://www.spokanecounty.org/scraps",
+      "phone": "509-477-2532",
+      "email": "scraps@spokanecounty.org",
+      "address_text": "6815 E Trent Ave, Spokane Valley, WA 99212"
+    },
+    {
+      "name": "Spokane Humane Society",
+      "website_url": "https://spokanehumanesociety.org/",
+      "phone": "509-467-5235",
+      "email": "info@spokanehumanesociety.org",
+      "address_text": "6607 N Havana St, Spokane, WA 99217"
+    },
+    {
+      "name": "SpokAnimal C.A.R.E.",
+      "website_url": "https://spokanimal.org/",
+      "phone": "509-534-8133",
+      "email": "info@spokanimal.org",
+      "address_text": "710 N Napa St, Spokane, WA 99202"
+    },
+    {
+      "name": "New Hope Rescue",
+      "website_url": "http://www.newhoperescue.org/",
+      "phone": "509-270-1365",
+      "email": "newhoperescue@gmail.com",
+      "address_text": "PO Box 1152, Mead, WA 99021"
+    },
+    {
+      "name": "Barks and Rec Rescue",
+      "website_url": "https://barksandrecrescue.org/",
+      "phone": "509-321-7299",
+      "email": "info@barksandrecrescue.org",
+      "address_text": null
+    },
+    {
+      "name": "Rescue4All",
+      "website_url": "https://www.rescue4all.org/",
+      "phone": null,
+      "email": "rescue4all@rescue4all.org",
+      "address_text": "PO Box 13412, Spokane Valley, WA 99213"
+    },
+    {
+      "name": "Murci's Mission",
+      "website_url": "https://www.murcismission.org/",
+      "phone": "509-979-0040",
+      "email": "murcismission@gmail.com",
+      "address_text": "20202 N Windmill Rd, Mead, WA 99021"
+    },
+    {
+      "name": "Higher Ground Animal Sanctuary",
+      "website_url": "https://www.highergroundanimalsanctuary.org/",
+      "phone": "509-869-7952",
+      "email": "info@highergroundanimalsanctuary.org",
+      "address_text": "16602 N Day Mt Spokane Rd, Mead, WA 99021"
+    },
+    {
+      "name": "Partnering for Pets",
+      "website_url": "http://www.partneringforpets.org/",
+      "phone": "509-954-4740",
+      "email": "partneringforpets@yahoo.com",
+      "address_text": "PO Box 28414, Spokane, WA 99228"
+    },
+    {
+      "name": "River's Wish Animal Sanctuary",
+      "website_url": "https://www.riverswishanimalsanctuary.org/",
+      "phone": "509-953-6617",
+      "email": "info@riverswishanimalsanctuary.org",
+      "address_text": "11511 W 20th Ave, Spokane, WA 99224"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Spokane",
+    "Lost and Found Pets of Spokane County",
+    "Spokane Valley - Lost & Found Pets",
+    "Lost and Found Pets - North Spokane",
+    "South Hill Spokane Lost & Found Pets",
+    "Hillyard Lost and Found Pets",
+    "West Plains Spokane Lost and Found Pets",
+    "Lost/Found Dogs of Spokane County, WA"
+  ],
+  "social_groups": []
+}

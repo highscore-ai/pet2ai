@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Anaheim",
+    "city_slug": "anaheim",
+    "canonical_path": "/united-states/california/anaheim",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Orange County Animal Care",
+      "website_url": "https://www.ocpetinfo.com",
+      "phone": "714-935-6848",
+      "email": "occinfo@occr.ocgov.com",
+      "address_text": "1630 Victory Rd, Tustin, CA 92782"
+    },
+    {
+      "name": "Orange County Humane Society",
+      "website_url": "http://www.ochumanesociety.com",
+      "phone": "714-536-8480",
+      "email": "info@ochumanesociety.com",
+      "address_text": "21632 Newland St, Huntington Beach, CA 92646"
+    },
+    {
+      "name": "Animal Assistance League of Orange County",
+      "website_url": "https://www.aaloc.org",
+      "phone": "714-893-4393",
+      "email": "aaloc@aaloc.org",
+      "address_text": "15102 Jackson St, Midway City, CA 92655"
+    },
+    {
+      "name": "MeoowzResQ",
+      "website_url": "http://meoowzresq.org",
+      "phone": "714-997-0868",
+      "email": "meoowzresq@aol.com",
+      "address_text": "1442 E Lincoln Ave, PMB 172, Anaheim, CA 92805"
+    },
+    {
+      "name": "Friends of Orange County's Homeless Pets",
+      "website_url": "https://fochp.org",
+      "phone": "714-280-4993",
+      "email": "fochp@yahoo.com",
+      "address_text": "2125-A N Tustin Ave, Santa Ana, CA 92705"
+    },
+    {
+      "name": "Barks of Love Animal Rescue",
+      "website_url": "https://www.barksoflove.org",
+      "phone": "714-473-7729",
+      "email": "info@barksoflove.org",
+      "address_text": "Fullerton, CA"
+    },
+    {
+      "name": "German Shepherd Rescue of Orange County",
+      "website_url": "https://www.gsroc.org",
+      "phone": "714-974-7762",
+      "email": "info@gsroc.org",
+      "address_text": "120 Tustin Ave, Suite C, Newport Beach, CA 92663"
+    },
+    {
+      "name": "I.C.A.R.E. Dog Rescue",
+      "website_url": "https://www.icaredogrescue.org",
+      "phone": "800-515-2273",
+      "email": "rescue@icaredogrescue.org",
+      "address_text": "Rancho Santa Margarita, CA"
+    },
+    {
+      "name": "Pet Adoption Center of Orange County",
+      "website_url": "https://www.adoptocpets.org",
+      "phone": "949-439-5055",
+      "email": "info@adoptocpets.org",
+      "address_text": "24331 Muirlands Blvd, Suite E & F, Lake Forest, CA 92630"
+    },
+    {
+      "name": "Wags Pet Adoption",
+      "website_url": "https://www.wagspetadoption.org",
+      "phone": "714-887-6156",
+      "email": null,
+      "address_text": "6621 Westminster Blvd, Westminster, CA 92683"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets in Anaheim, CA",
+    "Lost and Found Pets of Orange County, CA",
+    "Anaheim - Lost & Found Pets, Sighting, and Fosters",
+    "Missing/Found Pets of Orange County CA",
+    "Orange County CA Lost & Found Pets",
+    "Lost and Found Pets North Orange County",
+    "Lost & Found Pets of Anaheim/Orange County",
+    "Lost Pets of Anaheim Hills"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Modesto",
+    "city_slug": "modesto",
+    "canonical_path": "/united-states/california/modesto",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Stanislaus Animal Services Agency",
+      "website_url": "http://www.stanislausanimalservices.com",
+      "phone": "(209) 558-7387",
+      "email": "sasa-pet-info@stancounty.com",
+      "address_text": "3647 Cornucopia Way, Modesto, CA 95358"
+    },
+    {
+      "name": "Humane Society of Stanislaus County",
+      "website_url": "https://www.humanestanislaus.org",
+      "phone": "(209) 550-4610",
+      "email": "info@humanestanislaus.org",
+      "address_text": "4016 Kiernan Ave, Modesto, CA 95356"
+    },
+    {
+      "name": "Pupz n Palz Rescue",
+      "website_url": "https://www.pupznpalz.org",
+      "phone": "(209) 480-8664",
+      "email": "pupznpalz@yahoo.com",
+      "address_text": null
+    },
+    {
+      "name": "Westside Animals for Adoption",
+      "website_url": "https://www.westsideanimalsforadoption.com",
+      "phone": "(209) 892-3114",
+      "email": "westsideanimalsforadoption@gmail.com",
+      "address_text": "2631 Highway 33, Patterson, CA 95363"
+    },
+    {
+      "name": "Astros Hope",
+      "website_url": "https://www.astroshope.org",
+      "phone": "(209) 604-2651",
+      "email": "astroshope@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Cat Network of Stanislaus",
+      "website_url": "https://www.catnetworkofstanislaus.org",
+      "phone": "(209) 735-0604",
+      "email": "catnetworkofstanislaus@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Pits and Giggles Rescue",
+      "website_url": "https://www.pitsandgigglesrescue.org",
+      "phone": "(209) 534-7221",
+      "email": "pitsandgigglesrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Friends of Turlock Animal Shelter",
+      "website_url": "https://www.turlockanimalfriends.org",
+      "phone": "(209) 656-1401",
+      "email": "info@turlockanimalfriends.org",
+      "address_text": "P.O. Box 3633, Turlock, CA 95381"
+    },
+    {
+      "name": "Oakdale Shelter Pet Alliance",
+      "website_url": "https://www.oakdaleshelterpetalliance.org",
+      "phone": "(209) 451-4200",
+      "email": "info@oakdaleshelterpetalliance.org",
+      "address_text": "P.O. Box 1965, Oakdale, CA 95361"
+    },
+    {
+      "name": "Modesto Family Paws",
+      "website_url": "https://www.modestofamilypaws.org",
+      "phone": "(209) 505-1811",
+      "email": "modestofamilypaws@gmail.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Stanislaus County",
+    "Modesto/Stanislaus County Lost and Found Pets",
+    "MODESTO LOST & FOUND PETS ONLY",
+    "Lost and Found Pets of Turlock/Modesto/Ceres and surrounding areas",
+    "Modesto Pet Spotters",
+    "Lost and Found Pets of Modesto, CA",
+    "Stanislaus Lost and Found Pets",
+    "Lost & Found Pets of Central Valley, CA"
+  ],
+  "social_groups": []
+}

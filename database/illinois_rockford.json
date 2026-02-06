@@ -1,0 +1,93 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "IL",
+    "province_slug": "illinois",
+    "city_name": "Rockford",
+    "city_slug": "rockford",
+    "canonical_path": "/united-states/illinois/rockford",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Winnebago County Animal Services",
+      "website_url": "https://www.winnebagoanimals.org",
+      "phone": "(815) 319-4100",
+      "email": "animalservices@winnebagocountyil.gov",
+      "address_text": "4517 N Main St, Rockford, IL 61103"
+    },
+    {
+      "name": "Noah's Ark Animal Sanctuary",
+      "website_url": "https://www.noahsarkrockford.org",
+      "phone": "(815) 962-2767",
+      "email": "noahsark@noahsarkrockford.org",
+      "address_text": "111 N 1st St, Rockford, IL 61107"
+    },
+    {
+      "name": "PAWS Humane Society of Rockford",
+      "website_url": "https://www.pawshs.org",
+      "phone": "(815) 299-7297",
+      "email": "info@pawshs.org",
+      "address_text": "7282 N Cherryvale Mall Dr, Rockford, IL 61112"
+    },
+    {
+      "name": "Care For Pets",
+      "website_url": "https://www.careforpets.org",
+      "phone": "(815) 316-2495",
+      "email": "info@careforpets.org",
+      "address_text": "P.O. Box 1133, Rockford, IL 61105"
+    },
+    {
+      "name": "Gracie's Mutts",
+      "website_url": "https://graciesmutts.org",
+      "phone": "(815) 978-8384",
+      "email": "graciesmutts@gmail.com",
+      "address_text": "1403 S Church St, Rockford, IL 61102"
+    },
+    {
+      "name": "Rickie's Rescue",
+      "website_url": "https://www.rickiesrescue.org",
+      "phone": "(815) 505-8869",
+      "email": "rickiesrescue@gmail.com",
+      "address_text": "4125 Squaw Valley Dr, Rockford, IL 61109"
+    },
+    {
+      "name": "Friends Forever Humane Society",
+      "website_url": "https://www.friendsforeverhs.org",
+      "phone": "(815) 232-6164",
+      "email": "info@friendsforeverhs.org",
+      "address_text": "966 Rudy Rd, Freeport, IL 61032"
+    },
+    {
+      "name": "Kishwaukee Valley Animal Sanctuary",
+      "website_url": "https://www.kvasinc.org",
+      "phone": "(815) 544-2453",
+      "email": "kishwaukeevalley@gmail.com",
+      "address_text": "110 W Boyd St, Cherry Valley, IL 61016"
+    },
+    {
+      "name": "Wiskers Rescue",
+      "website_url": "https://www.wiskersrescue.org",
+      "phone": "(815) 494-0818",
+      "email": "wiskersrescue@gmail.com",
+      "address_text": "4801 Harrison Ave, Rockford, IL 61108"
+    },
+    {
+      "name": "C.A.T.S. Inc.",
+      "website_url": "https://www.catsinc.org",
+      "phone": "(815) 397-6202",
+      "email": "cats_inc@outlook.com",
+      "address_text": "4296 Newburg Rd, Rockford, IL 61108"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Winnebago County, IL",
+    "Lost and Found Pets of Rockford/Winnebago County",
+    "Lost and Found Pets of Rockford, IL",
+    "Lost/Found Pets of Winnebago County and Surrounding Areas",
+    "Rockford, IL Area Lost and Found Pets",
+    "Stateline Lost and Found Pets"
+  ],
+  "social_groups": []
+}

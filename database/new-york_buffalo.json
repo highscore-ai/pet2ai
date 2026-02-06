@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NY",
+    "province_slug": "new-york",
+    "city_name": "Buffalo",
+    "city_slug": "buffalo",
+    "canonical_path": "/united-states/new-york/buffalo",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "City of Buffalo Animal Shelter",
+      "website_url": "https://buffaloanimalshelter.org",
+      "phone": "(716) 851-5694",
+      "email": "animalshelter@city-buffalo.com",
+      "address_text": "380 N Oak St, Buffalo, NY 14203"
+    },
+    {
+      "name": "SPCA Serving Erie County",
+      "website_url": "https://yourspca.org",
+      "phone": "(716) 875-7360",
+      "email": "info@yourspca.org",
+      "address_text": "300 Harlem Rd, West Seneca, NY 14224"
+    },
+    {
+      "name": "Buffalo Underdogs Rescue",
+      "website_url": "https://www.buffalounderdogs.com",
+      "phone": "(716) 430-1092",
+      "email": "info@buffalounderdogs.com",
+      "address_text": "PO Box 204, Buffalo, NY 14220"
+    },
+    {
+      "name": "Buddy's Second Chance Rescue",
+      "website_url": "https://www.buddysrescue.org",
+      "phone": "(716) 949-0447",
+      "email": "buddysrescue1@gmail.com",
+      "address_text": "PO Box 150, Buffalo, NY 14223"
+    },
+    {
+      "name": "Ten Lives Club",
+      "website_url": "https://www.tenlivesclub.com",
+      "phone": "(716) 646-5577",
+      "email": "info@tenlivesclub.com",
+      "address_text": "3741 Lake Shore Rd, Blasdell, NY 14219"
+    },
+    {
+      "name": "Queen City Pit Bull Rescue",
+      "website_url": "https://queencitypitbullrescue.org",
+      "phone": null,
+      "email": "info@queencitypitbullrescue.org",
+      "address_text": "PO Box 562, Buffalo, NY 14220"
+    },
+    {
+      "name": "Awesome Paws Rescue",
+      "website_url": "https://www.awesomepawsrescue.org",
+      "phone": null,
+      "email": "awesomepawsrescue@gmail.com",
+      "address_text": "PO Box 13, Buffalo, NY 14223"
+    },
+    {
+      "name": "Nickel City Canine Rescue",
+      "website_url": "https://www.nickelcitycaninerescue.org",
+      "phone": null,
+      "email": "info@nickelcitycaninerescue.org",
+      "address_text": "PO Box 111, Buffalo, NY 14220"
+    },
+    {
+      "name": "Tabby Town",
+      "website_url": "https://www.tabbytown.org",
+      "phone": "(716) 822-4761",
+      "email": "info@tabbytown.org",
+      "address_text": "3701 McKinley Pkwy, Ste 200, Buffalo, NY 14219"
+    },
+    {
+      "name": "Heart of Niagara Animal Rescue",
+      "website_url": "https://www.heartofniagara.org",
+      "phone": "(716) 614-7297",
+      "email": "info@heartofniagara.org",
+      "address_text": "7190 Campbell Blvd, North Tonawanda, NY 14120"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Buffalo NY",
+    "WNY Lost and Found Pets",
+    "Lost and Found Pets WNY",
+    "Erie County NY Lost and Found Pets",
+    "Missing & Found Pets of Western New York (WNY)",
+    "South Buffalo Lost and Found Pets",
+    "North Buffalo Lost and Found Pets",
+    "Buffalo New York Lost and Found Pets"
+  ],
+  "social_groups": []
+}

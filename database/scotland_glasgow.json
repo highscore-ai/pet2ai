@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "SCT",
+    "province_slug": "scotland",
+    "city_name": "Glasgow",
+    "city_slug": "glasgow",
+    "canonical_path": "/united-kingdom/scotland/glasgow",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "Glasgow City Council (Stray Dog Service)",
+      "website_url": "https://www.glasgow.gov.uk/straydogs",
+      "phone": "0141 287 1059",
+      "email": null,
+      "address_text": "425 Polmadie Road, Glasgow G42 0PJ"
+    },
+    {
+      "name": "Scottish SPCA (Glasgow Animal Rescue and Rehoming Centre)",
+      "website_url": "https://www.scottishspca.org/",
+      "phone": "03000 999 999",
+      "email": null,
+      "address_text": "125 Kinnell Avenue, Cardonald, Glasgow G52 3RY"
+    },
+    {
+      "name": "Dogs Trust Glasgow",
+      "website_url": "https://www.dogstrust.org.uk/rehoming/our-centres/glasgow",
+      "phone": "0141 773 5130",
+      "email": "info@dogstrust.org.uk",
+      "address_text": "315 Hamilton Road, Uddingston, Glasgow G71 7SL"
+    },
+    {
+      "name": "Blue Cross Glasgow Rehoming Centre",
+      "website_url": "https://www.bluecross.org.uk/scotland-glasgow-rehoming-centre",
+      "phone": "0300 777 1990",
+      "email": "glasgow@bluecross.org.uk",
+      "address_text": "271-273 Hamilton Road, Mount Vernon, Glasgow G32 9QF"
+    },
+    {
+      "name": "Cats Protection Glasgow Branch",
+      "website_url": "https://www.cats.org.uk/glasgow",
+      "phone": "0345 371 4210",
+      "email": "enquiries@glasgow.cats.org.uk",
+      "address_text": "247 Peat Rd, Glasgow G53 6SA"
+    },
+    {
+      "name": "Cat Flap",
+      "website_url": "http://www.catflapglasgow.co.uk/",
+      "phone": "0141 556 6128",
+      "email": "catflapglasgow@googlemail.com",
+      "address_text": "177 Meadowpark Street, Dennistoun, Glasgow G31 2SJ"
+    },
+    {
+      "name": "Any Dog'Il Do Rescue",
+      "website_url": "https://anydogildo.org/",
+      "phone": "07715 352136",
+      "email": "anydogildorescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Staffie Rescue Scotland",
+      "website_url": "https://www.staffierescuescotland.co.uk/",
+      "phone": null,
+      "email": "staffierescuescotland@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Underheugh Ark Rescue",
+      "website_url": "https://theunderheugharkrescue.co.uk/",
+      "phone": null,
+      "email": "theunderheugharkrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Home 4 Good Animal Rescue",
+      "website_url": "http://home4goodanimalrescue.com/",
+      "phone": "07464 615783",
+      "email": "contact@home4goodanimalrescue.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Glasgow",
+    "Lost & Found Pets Glasgow & Surrounding Areas",
+    "Missing Dogs Glasgow",
+    "Lost and Found Cats Glasgow",
+    "Lost and Found Pets Glasgow - Southside",
+    "Lost and Found Pets West End Glasgow",
+    "Missing Pets Glasgow and Surrounding Area"
+  ],
+  "social_groups": []
+}

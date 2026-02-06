@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "VA",
+    "province_slug": "virginia",
+    "city_name": "Alexandria",
+    "city_slug": "alexandria",
+    "canonical_path": "/united-states/virginia/alexandria",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Animal Welfare League of Alexandria",
+      "website_url": "https://alexandriaanimals.org",
+      "phone": "703-746-4774",
+      "email": "info@alexandriaanimals.org",
+      "address_text": "4101 Eisenhower Ave, Alexandria, VA 22304"
+    },
+    {
+      "name": "Animal Welfare League of Arlington",
+      "website_url": "https://www.awla.org",
+      "phone": "703-931-9241",
+      "email": "info@awla.org",
+      "address_text": "2650 S Arlington Mill Dr, Arlington, VA 22206"
+    },
+    {
+      "name": "Fairfax County Animal Sheltering Center",
+      "website_url": "https://www.fairfaxcounty.gov/animalshelter",
+      "phone": "703-830-1100",
+      "email": "animalshelter@fairfaxcounty.gov",
+      "address_text": "4500 West Ox Rd, Fairfax, VA 22030"
+    },
+    {
+      "name": "Lost Dog & Cat Rescue Foundation",
+      "website_url": "https://lostdogrescue.org",
+      "phone": "703-295-3647",
+      "email": "info@lostdogrescue.org",
+      "address_text": "6807 Little River Turnpike, Annandale, VA 22003"
+    },
+    {
+      "name": "King Street Cats",
+      "website_url": "https://www.kingstreetcats.org",
+      "phone": "703-231-7199",
+      "email": "contact@kingstreetcats.org",
+      "address_text": "2577 S Wheeler Ave, Alexandria, VA 22304"
+    },
+    {
+      "name": "Lucky Dog Animal Rescue",
+      "website_url": "https://www.luckydoganimalrescue.org",
+      "phone": "202-741-5428",
+      "email": "info@luckydoganimalrescue.org",
+      "address_text": "5159 Wheelers Ln, Alexandria, VA 22304"
+    },
+    {
+      "name": "Homeward Trails Animal Rescue",
+      "website_url": "https://www.homewardtrails.org",
+      "phone": "703-249-5066",
+      "email": "info@homewardtrails.org",
+      "address_text": "11116 Fairfax Station Rd, Fairfax Station, VA 22039"
+    },
+    {
+      "name": "A Forever Home Rescue Foundation",
+      "website_url": "https://www.aforeverhome.org",
+      "phone": "703-961-8690",
+      "email": "info@aforeverhome.org",
+      "address_text": "PO Box 222801, Chantilly, VA 20153"
+    },
+    {
+      "name": "Operation Paws for Homes",
+      "website_url": "https://ophrescue.org",
+      "phone": "855-674-3457",
+      "email": "info@ophrescue.org",
+      "address_text": "11440 Commerce Park Dr, Reston, VA 20191"
+    },
+    {
+      "name": "Friends of Homeless Animals",
+      "website_url": "https://foha.org",
+      "phone": "703-385-0224",
+      "email": "foha_office@foha.org",
+      "address_text": "39710 Goodpasture Rd, Aldie, VA 20105"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Northern Virginia",
+    "Alexandria & Arlington Lost and Found Pets",
+    "Lost & Found Pets - DC, MD, & VA",
+    "Del Ray / Alexandria, VA Lost & Found Pets",
+    "Old Town Alexandria - Lost and Found Pets",
+    "DMV Lost and Found Pets",
+    "Lost & Found Pets Fairfax County / Northern Virginia",
+    "Virginia Lost and Found Pets"
+  ],
+  "social_groups": []
+}

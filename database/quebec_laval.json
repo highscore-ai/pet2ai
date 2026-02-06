@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "QC",
+    "province_slug": "quebec",
+    "city_name": "Laval",
+    "city_slug": "laval",
+    "canonical_path": "/canada/quebec/laval",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Le Berger Blanc (Services animaliers Laval)",
+      "website_url": "https://bergerblanc.com/",
+      "phone": "450-629-7937",
+      "email": "info@bergerblanc.com",
+      "address_text": "3845 Boul. Industriel, Laval, QC H7L 4S3"
+    },
+    {
+      "name": "Refuge Faco",
+      "website_url": "https://www.refugefaco.com/",
+      "phone": "450-936-3226",
+      "email": "info@refugefaco.com",
+      "address_text": "2855 Boulevard de la Concorde E, Laval, QC H7E 2B5"
+    },
+    {
+      "name": "SPCA de Montréal",
+      "website_url": "https://www.spca.com/",
+      "phone": "514-735-2711",
+      "email": "info@spca.com",
+      "address_text": "5215 Jean-Talon St W, Montreal, QC H4P 1X4"
+    },
+    {
+      "name": "Les Fidèles de Saleema",
+      "website_url": "https://lesfidelesdesaleema.com/",
+      "phone": "514-945-8167",
+      "email": "info@lesfidelesdesaleema.com",
+      "address_text": "3375 Boulevard Saint-Martin Ouest, Laval, QC H7T 1A7"
+    },
+    {
+      "name": "Sophie's Dog Adoption",
+      "website_url": "https://www.sophiesdogadoption.com/",
+      "phone": "514-804-5052",
+      "email": "info@sophiesdogadoption.com",
+      "address_text": null
+    },
+    {
+      "name": "Animatch Dog Adoption",
+      "website_url": "https://animatch.ca/",
+      "phone": "450-452-2664",
+      "email": "info@animatch.ca",
+      "address_text": "331 Route 201, Hudson, QC J0P 1H0"
+    },
+    {
+      "name": "K911 Animal Ambulance",
+      "website_url": "http://k911transport.com/",
+      "phone": "514-677-4357",
+      "email": "k911animalambulance@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Animal Rescue Network",
+      "website_url": "https://www.animalrescuenetwork.org/",
+      "phone": "514-630-3446",
+      "email": "info@animalrescuenetwork.org",
+      "address_text": null
+    },
+    {
+      "name": "Gerdy's Rescues & Adoptions",
+      "website_url": "https://gerdysrescue.org/",
+      "phone": "514-203-9180",
+      "email": "info@gerdysrescue.org",
+      "address_text": null
+    },
+    {
+      "name": "Cause 4 Paws",
+      "website_url": "https://cause4pawsrescue.org/",
+      "phone": null,
+      "email": "info@cause4pawsrescue.org",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Animaux Perdus/Trouvés Laval",
+    "Lost and Found Pets of Laval / Animaux perdus et trouvés à Laval",
+    "Animaux Perdus et Trouvés (Laval et environs)",
+    "Pet Luck - Animaux perdus et trouvés (Montréal et environs)",
+    "Chats Perdus Trouvés - Montréal / Laval",
+    "Rescue Network MTL / Laval / South Shore",
+    "Alerte Animaux Perdus Québec",
+    "Pet Luck (Grand Montréal)"
+  ],
+  "social_groups": []
+}

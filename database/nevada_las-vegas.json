@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NV",
+    "province_slug": "nevada",
+    "city_name": "Las Vegas",
+    "city_slug": "las-vegas",
+    "canonical_path": "/united-states/nevada/las-vegas",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "The Animal Foundation",
+      "website_url": "https://animalfoundation.com",
+      "phone": "(702) 384-3333",
+      "email": "lostandfound@animalfoundation.com",
+      "address_text": "655 North Mojave Road, Las Vegas, NV 89101"
+    },
+    {
+      "name": "Las Vegas Animal Protection Services",
+      "website_url": "https://www.lasvegasnevada.gov/Government/Departments/Public-Safety/Animal-Protection-Services",
+      "phone": "(702) 229-6444",
+      "email": "animals@lasvegasnevada.gov",
+      "address_text": "400 Stewart Ave, Las Vegas, NV 89101"
+    },
+    {
+      "name": "Clark County Animal Control",
+      "website_url": "https://www.clarkcountynv.gov/residents/animal_control/index.php",
+      "phone": "(702) 455-7710",
+      "email": "animalcontrol@clarkcountynv.gov",
+      "address_text": "500 S. Grand Central Pkwy, Las Vegas, NV 89155"
+    },
+    {
+      "name": "Nevada SPCA",
+      "website_url": "https://nevadaspca.org",
+      "phone": "(702) 873-7722",
+      "email": "info@nevadaspca.org",
+      "address_text": "5375 S. Procyon St, Las Vegas, NV 89118"
+    },
+    {
+      "name": "Hearts Alive Village Las Vegas",
+      "website_url": "https://heartsalivevillage.org",
+      "phone": "(702) 870-0065",
+      "email": "info@heartsalivevillage.org",
+      "address_text": "1750 S. Rainbow Blvd, Suite 4, Las Vegas, NV 89146"
+    },
+    {
+      "name": "Heaven Can Wait Animal Society",
+      "website_url": "https://hcws.org",
+      "phone": "(702) 227-5555",
+      "email": "info@hcws.org",
+      "address_text": "546 N Eastern Ave, Las Vegas, NV 89101"
+    },
+    {
+      "name": "Vegas Pet Rescue Project",
+      "website_url": "https://www.vegaspetrescueproject.com",
+      "phone": "(702) 755-3432",
+      "email": "vegaspetrescueproject@gmail.com",
+      "address_text": "7338 W Post Rd #111, Las Vegas, NV 89113"
+    },
+    {
+      "name": "A Path 4 Paws Dog Rescue",
+      "website_url": "https://apath4paws.org",
+      "phone": "(702) 591-6469",
+      "email": "dogrescuenv@gmail.com",
+      "address_text": "232 N. Jones Blvd, Las Vegas, NV 89107"
+    },
+    {
+      "name": "Animal Network",
+      "website_url": "https://animalnetwork-lv.com",
+      "phone": "(702) 582-7534",
+      "email": "info@animalnetwork-lv.com",
+      "address_text": "3555 W Reno Ave, Las Vegas, NV 89118"
+    },
+    {
+      "name": "Homeward Bound Cat Adoptions",
+      "website_url": "https://homewardboundcats.org",
+      "phone": "(702) 463-9903",
+      "email": "info@homewardboundcats.org",
+      "address_text": "2675 E Flamingo Rd, Las Vegas, NV 89121"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Las Vegas",
+    "Lost and Found Pets of Las Vegas, Henderson & Summerlin",
+    "Las Vegas Lost and Found Pets",
+    "Lost and Found Pets Summerlin/NW Las Vegas",
+    "LOST AND FOUND DOGS OF LAS VEGAS",
+    "702 Lost & Found Pets",
+    "Las Vegas Valley Lost and Found Pets",
+    "Lost and Found Cats of Las Vegas"
+  ],
+  "social_groups": []
+}

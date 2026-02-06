@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "AL",
+    "province_slug": "alabama",
+    "city_name": "Montgomery",
+    "city_slug": "montgomery",
+    "canonical_path": "/united-states/alabama/montgomery",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Montgomery Humane Society",
+      "website_url": "https://montgomeryhumane.com/",
+      "phone": "334-409-0622",
+      "email": "feedback@montgomeryhumane.com",
+      "address_text": "1150 John Overton Dr, Montgomery, AL 36110"
+    },
+    {
+      "name": "City of Montgomery Animal Control",
+      "website_url": "https://www.montgomeryal.gov/city-government/departments/police/operational-divisions/animal-control",
+      "phone": "334-625-4400",
+      "email": null,
+      "address_text": "1030 North Ripley St, Montgomery, AL 36104"
+    },
+    {
+      "name": "Prattville/Autauga Humane Society",
+      "website_url": "https://pawsprattville.org/",
+      "phone": "334-358-2882",
+      "email": "info@pawsprattville.org",
+      "address_text": "1009 Reuben Rd, Prattville, AL 36067"
+    },
+    {
+      "name": "Elmore County Humane Society",
+      "website_url": "http://www.elmorehumane.org/",
+      "phone": "334-567-3377",
+      "email": "hselmore@bellsouth.net",
+      "address_text": "255 Central Plank Rd, Wetumpka, AL 36092"
+    },
+    {
+      "name": "Helping Shepherds of Every Color",
+      "website_url": "http://www.helpingshepherds.com/",
+      "phone": "334-782-2975",
+      "email": "helpingshepherdsofec@gmail.com",
+      "address_text": "PO Box 241513, Montgomery, AL 36124"
+    },
+    {
+      "name": "For Pets Sake Rescue",
+      "website_url": "http://www.forpetssakerescue.org/",
+      "phone": null,
+      "email": "forpetssakerescue@gmail.com",
+      "address_text": "PO Box 240523, Montgomery, AL 36124"
+    },
+    {
+      "name": "Stepping Stones Rescue",
+      "website_url": "https://www.steppingstonesrescue.org/",
+      "phone": "334-314-5390",
+      "email": "steppingstonesrescue@gmail.com",
+      "address_text": "PO Box 211053, Montgomery, AL 36121"
+    },
+    {
+      "name": "Alabama Animal Welfare Coalition",
+      "website_url": "http://www.alabamaanimalwelfare.org/",
+      "phone": null,
+      "email": "info@alabamaanimalwelfare.org",
+      "address_text": "PO Box 242084, Montgomery, AL 36124"
+    },
+    {
+      "name": "Montgomery Antler & Hoof Rescue",
+      "website_url": "https://www.antlerandhoof.org/",
+      "phone": null,
+      "email": "antlerandhoof@gmail.com",
+      "address_text": "Montgomery, AL 36117"
+    },
+    {
+      "name": "Davis Paws Rescue",
+      "website_url": "http://www.davispawsrescue.org/",
+      "phone": "334-451-2895",
+      "email": "davispawsrescue@gmail.com",
+      "address_text": "PO Box 242331, Montgomery, AL 36124"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Montgomery, AL",
+    "Lost and Found Pets of the River Region",
+    "Montgomery, AL - Lost & Found Pets",
+    "Missing Pets of the River Region",
+    "Prattville, Millbrook, Wetumpka, & Montgomery Lost/Found Pets",
+    "Lost and Found Pets - Montgomery/Elmore/Autauga County",
+    "Lost and Found Pets Elmore Autauga Montgomery Area"
+  ],
+  "social_groups": []
+}

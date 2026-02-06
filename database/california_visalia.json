@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Visalia",
+    "city_slug": "visalia",
+    "canonical_path": "/united-states/california/visalia",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Visalia Animal Care Center",
+      "website_url": "https://www.visalia.city/depts/animal_services/default.asp",
+      "phone": "(559) 713-4700",
+      "email": "animalcarecenter@visalia.city",
+      "address_text": "2901 N. Dinuba Blvd, Visalia, CA 93291"
+    },
+    {
+      "name": "Tulare County Animal Services",
+      "website_url": "https://tularecountyanimalservices.org/",
+      "phone": "(559) 636-4050",
+      "email": "animalservices@tularecounty.ca.gov",
+      "address_text": "14131 Avenue 256, Visalia, CA 93292"
+    },
+    {
+      "name": "Valley Oak SPCA",
+      "website_url": "https://vospca.org/",
+      "phone": "(559) 651-1111",
+      "email": "info@vospca.org",
+      "address_text": "9405 W Goshen Ave, Visalia, CA 93291"
+    },
+    {
+      "name": "Visalia Feral Cat Coalition",
+      "website_url": "https://visaliaferalcatcoalition.org/",
+      "phone": "(559) 302-3136",
+      "email": "visaliaferalcats@gmail.com",
+      "address_text": "P.O. Box 7164, Visalia, CA 93290"
+    },
+    {
+      "name": "Central Valley Rescue Railroad",
+      "website_url": "https://cvrrescue.org/",
+      "phone": "(559) 213-1493",
+      "email": "centralvalleyrescuerailroad@gmail.com",
+      "address_text": "PO Box 6842, Visalia, CA 93290"
+    },
+    {
+      "name": "Lucky 7 Dog Rescue",
+      "website_url": "https://lucky7dogrescue.com/",
+      "phone": "(559) 302-3112",
+      "email": "lucky7dogrescue@gmail.com",
+      "address_text": "P.O. Box 7815, Visalia, CA 93290"
+    },
+    {
+      "name": "Animal Rescue of Central California",
+      "website_url": "https://arccares.com/",
+      "phone": "(559) 276-7611",
+      "email": "info@arccares.com",
+      "address_text": "P.O. Box 27278, Fresno, CA 93729"
+    },
+    {
+      "name": "Animal Welfare Life Line",
+      "website_url": "https://www.animalwelfarelifeline.org/",
+      "phone": "(559) 334-8025",
+      "email": "info@awll.org",
+      "address_text": "P.O. Box 441, Visalia, CA 93279"
+    },
+    {
+      "name": "The Cat House on the Kings",
+      "website_url": "https://www.cathouseonthekings.com/",
+      "phone": "(559) 638-0030",
+      "email": "info@cathouseonthekings.com",
+      "address_text": "7120 S. Kings River Road, Parlier, CA 93648"
+    },
+    {
+      "name": "Saving One at a Time",
+      "website_url": "https://www.savingoneatatime.org/",
+      "phone": null,
+      "email": "savingoneatatime@gmail.com",
+      "address_text": "PO Box 6851, Visalia, CA 93290"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Visalia",
+    "Visalia/Tulare Lost and Found Pets",
+    "Visalia CA - Lost and Found Pets",
+    "Lost & Found Pets - Visalia, CA",
+    "Missing Pets of Visalia",
+    "Lost and Found Pets - Tulare County",
+    "Central Valley Lost and Found Pets"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NC",
+    "province_slug": "north-carolina",
+    "city_name": "Fayetteville",
+    "city_slug": "fayetteville",
+    "canonical_path": "/united-states/north-carolina/fayetteville",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Cumberland County Animal Services",
+      "website_url": "https://www.cumberlandcountync.gov/departments/animal-services-group/animal-services",
+      "phone": "910-321-6852",
+      "email": "cc_animalcontrol@cumberlandcountync.gov",
+      "address_text": "4704 Corporation Dr, Fayetteville, NC 28306"
+    },
+    {
+      "name": "Fayetteville Animal Protection Society",
+      "website_url": "https://www.fapspet.org/",
+      "phone": "910-864-9040",
+      "email": "info@fapspet.org",
+      "address_text": "3927 Bragg Blvd, Fayetteville, NC 28303"
+    },
+    {
+      "name": "Unchain Cumberland County",
+      "website_url": "https://unchaincc.com/",
+      "phone": "910-425-0967",
+      "email": "unchaincc@gmail.com",
+      "address_text": "2512 Sand Hill Rd, Fayetteville, NC 28306"
+    },
+    {
+      "name": "The Haven-Friends for Life",
+      "website_url": "https://www.thehaven-friendsforlife.org/",
+      "phone": "910-875-1497",
+      "email": "thehavenffl@gmail.com",
+      "address_text": "400 Fulford McMillan Rd, Raeford, NC 28376"
+    },
+    {
+      "name": "Moore County Humane Society",
+      "website_url": "https://moorehumane.org/",
+      "phone": "910-947-2631",
+      "email": "info@moorehumane.org",
+      "address_text": "5355 NC-22, Carthage, NC 28327"
+    },
+    {
+      "name": "Humane Society of Harnett County",
+      "website_url": "https://www.harnetthumane.org/",
+      "phone": "910-814-1140",
+      "email": "info@harnetthumane.org",
+      "address_text": "1100 McKay Pl, Lillington, NC 27546"
+    },
+    {
+      "name": "A Shelter Friend",
+      "website_url": "https://www.ashelterfriend.org/",
+      "phone": "910-876-0539",
+      "email": "ashelterfriend@gmail.com",
+      "address_text": "PO Box 2933, Elizabethtown, NC 28337"
+    },
+    {
+      "name": "The Cat's Meow Rescue",
+      "website_url": "https://www.thecatsmeowrescue.org/",
+      "phone": "910-723-5353",
+      "email": "thecatsmeowrescue@gmail.com",
+      "address_text": "PO Box 87401, Fayetteville, NC 28304"
+    },
+    {
+      "name": "Lucky 2 B Here Rescue",
+      "website_url": "http://www.lucky2bhererescue.com/",
+      "phone": null,
+      "email": "lucky2bhererescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Animal Rescue of the Sandhills",
+      "website_url": "https://www.animalrescueofthesandhills.org/",
+      "phone": "910-578-1854",
+      "email": "arsandhills@gmail.com",
+      "address_text": "PO Box 1435, Aberdeen, NC 28315"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Fayetteville, NC",
+    "Cumberland County NC - Lost and Found Pets",
+    "Lost and Found Pets of Fort Bragg/Pope AAF/Fayetteville, NC",
+    "Missing & Found Pets of Cumberland County, NC",
+    "Fayetteville Area Dog & Cat Lost and Found",
+    "Lost and Found Pets of Hope Mills/Fayetteville NC",
+    "Lost and Found Pets of Raeford/Fayetteville NC",
+    "Fayetteville NC Lost & Found Pets"
+  ],
+  "social_groups": []
+}

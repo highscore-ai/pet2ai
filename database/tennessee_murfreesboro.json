@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TN",
+    "province_slug": "tennessee",
+    "city_name": "Murfreesboro",
+    "city_slug": "murfreesboro",
+    "canonical_path": "/united-states/tennessee/murfreesboro",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Rutherford County Pet Adoption & Welfare Services (PAWS)",
+      "website_url": "https://paws.rutherfordcountytn.gov/",
+      "phone": "(615) 898-7740",
+      "email": "paws@rutherfordcountytn.gov",
+      "address_text": "285 John R. Rice Blvd, Murfreesboro, TN 37129"
+    },
+    {
+      "name": "Rutherford County Cat Rescue",
+      "website_url": "https://www.rccatrescue.org/",
+      "phone": "(615) 796-6811",
+      "email": "rccatrescue@gmail.com",
+      "address_text": "PO Box 11842, Murfreesboro, TN 37129"
+    },
+    {
+      "name": "Middle Tennessee Boxer Rescue",
+      "website_url": "https://mtbr.org/",
+      "phone": "(615) 896-1411",
+      "email": "info@mtbr.org",
+      "address_text": "5616 S. Gum Rd, Murfreesboro, TN 37127"
+    },
+    {
+      "name": "Paws Pastoral Rescue",
+      "website_url": "https://pawspastoralrescue.org/",
+      "phone": "(615) 785-5026",
+      "email": "pawspastoralrescue@gmail.com",
+      "address_text": "Murfreesboro, TN 37130"
+    },
+    {
+      "name": "Middle Tennessee German Shepherd Rescue",
+      "website_url": "https://www.mtgsr.com/",
+      "phone": null,
+      "email": "info@mtgsr.com",
+      "address_text": "PO Box 11161, Murfreesboro, TN 37129"
+    },
+    {
+      "name": "Nashville Humane Association",
+      "website_url": "https://nashvillehumane.org/",
+      "phone": "(615) 352-1010",
+      "email": "info@nashvillehumane.org",
+      "address_text": "213 Oceola Ave, Nashville, TN 37209"
+    },
+    {
+      "name": "Agape Animal Rescue & Training Center",
+      "website_url": "https://agaperescue.org/",
+      "phone": "(615) 406-7799",
+      "email": "info@agaperescue.org",
+      "address_text": "PO Box 292766, Nashville, TN 37229"
+    },
+    {
+      "name": "New Leash on Life",
+      "website_url": "https://newleashonline.org/",
+      "phone": "(615) 444-1144",
+      "email": "info@newleashonline.org",
+      "address_text": "507 Jim Draper Blvd, Lebanon, TN 37087"
+    },
+    {
+      "name": "True Rescue",
+      "website_url": "https://www.truerescue.org/",
+      "phone": "(615) 554-0808",
+      "email": "info@truerescue.org",
+      "address_text": "12110 Lebanon Rd, Mt. Juliet, TN 37122"
+    },
+    {
+      "name": "Old Friends Senior Dog Sanctuary",
+      "website_url": "https://ofsds.org/",
+      "phone": "(615) 314-5565",
+      "email": "info@ofsds.org",
+      "address_text": "765 Nonaville Rd, Mt. Juliet, TN 37122"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Murfreesboro/Rutherford County TN",
+    "Lost and Found Pets of Rutherford County, TN",
+    "Murfreesboro, TN - Lost & Found Pets",
+    "Rutherford County TN Lost and Found Pets",
+    "Lost & Found Pets Middle TN",
+    "Middle Tennessee Lost and Found Pets",
+    "Rutherford County Animal Recovery - Lost & Found Pets"
+  ],
+  "social_groups": []
+}

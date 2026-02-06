@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Sunnyvale",
+    "city_slug": "sunnyvale",
+    "canonical_path": "/united-states/california/sunnyvale",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Silicon Valley Animal Control Authority (SVACA)",
+      "website_url": "https://www.svaca.com/",
+      "phone": "(408) 764-0344",
+      "email": "staff@svaca.com",
+      "address_text": "3370 Thomas Road, Santa Clara, CA 95054"
+    },
+    {
+      "name": "Humane Society Silicon Valley (HSSV)",
+      "website_url": "https://www.hssv.org/",
+      "phone": "(408) 262-2133",
+      "email": "info@hssv.org",
+      "address_text": "901 Ames Ave, Milpitas, CA 95035"
+    },
+    {
+      "name": "San Jose Animal Care Center",
+      "website_url": "https://www.sanjoseca.gov/your-government/departments-offices/animal-care-services",
+      "phone": "(408) 794-7297",
+      "email": null,
+      "address_text": "2750 Monterey Rd, San Jose, CA 95111"
+    },
+    {
+      "name": "Santa Clara County Animal Care & Control",
+      "website_url": "https://animalservices.sccgov.org/",
+      "phone": "(408) 686-3900",
+      "email": "scc.animalshelter@cep.sccgov.org",
+      "address_text": "12425 Monterey Rd, San Martin, CA 95046"
+    },
+    {
+      "name": "Palo Alto Animal Services",
+      "website_url": "https://www.cityofpaloalto.org/Departments/Police-Department/Animal-Services",
+      "phone": "(650) 329-2413",
+      "email": null,
+      "address_text": "3281 E Bayshore Rd, Palo Alto, CA 94303"
+    },
+    {
+      "name": "Nike Animal Rescue Foundation (NARF)",
+      "website_url": "http://www.narfrescue.org/",
+      "phone": "(408) 946-2291",
+      "email": "info@narfrescue.org",
+      "address_text": "P.O. Box 2492, Sunnyvale, CA 94087"
+    },
+    {
+      "name": "Copper's Dream Rescue",
+      "website_url": "https://www.coppersdream.org/",
+      "phone": null,
+      "email": "info@coppersdream.org",
+      "address_text": null
+    },
+    {
+      "name": "Bay Area German Shepherd Rescue",
+      "website_url": "https://www.bayareagsr.org/",
+      "phone": "(855) 473-5827",
+      "email": "info@bayareagsr.org",
+      "address_text": null
+    },
+    {
+      "name": "Town Cats",
+      "website_url": "https://www.towncats.org/",
+      "phone": "(408) 779-5761",
+      "email": "info@towncats.org",
+      "address_text": "P.O. Box 1828, Morgan Hill, CA 95038"
+    },
+    {
+      "name": "13th St Cat Rescue",
+      "website_url": "https://13thstcats.org/",
+      "phone": "(408) 566-3637",
+      "email": "13thstcats@gmail.com",
+      "address_text": "P.O. Box 111581, Campbell, CA 95011"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Sunnyvale CA",
+    "Lost & Found Pets of Santa Clara County",
+    "Silicon Valley Lost and Found Pets",
+    "Lost and Found Pets - San Jose, CA & Surroundings",
+    "Santa Clara County Lost and Found Pets",
+    "South Bay Lost and Found Pets",
+    "Lost and Found Dogs of Santa Clara County"
+  ],
+  "social_groups": []
+}

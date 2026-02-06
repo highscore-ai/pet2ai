@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Long Beach",
+    "city_slug": "long-beach",
+    "canonical_path": "/united-states/california/long-beach",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Long Beach Animal Care Services",
+      "website_url": "https://www.longbeach.gov/acs/",
+      "phone": "(562) 570-7387",
+      "email": "animalcare@longbeach.gov",
+      "address_text": "7700 E Spring St, Long Beach, CA 90815"
+    },
+    {
+      "name": "spcaLA - P.D. Pitchford Companion Animal Village",
+      "website_url": "https://spcala.com/",
+      "phone": "(562) 570-7722",
+      "email": "info@spcala.com",
+      "address_text": "7700 E Spring St, Long Beach, CA 90815"
+    },
+    {
+      "name": "Friends of Long Beach Animals",
+      "website_url": "https://www.folba.org/",
+      "phone": "(562) 988-7647",
+      "email": "info@folba.org",
+      "address_text": "PO Box 92736, Long Beach, CA 90809"
+    },
+    {
+      "name": "Long Beach Animal Outreach",
+      "website_url": "https://www.lbanimaloutreach.org/",
+      "phone": "(562) 341-3564",
+      "email": "lbanimaloutreach@gmail.com",
+      "address_text": "PO Box 15004, Long Beach, CA 90815"
+    },
+    {
+      "name": "Sparky and the Gang",
+      "website_url": "https://www.sparkyandthegang.com/",
+      "phone": "(310) 663-2651",
+      "email": "sparkyandthegang@gmail.com",
+      "address_text": "2108 Temple Ave, Signal Hill, CA 90755"
+    },
+    {
+      "name": "Live Love Animal Rescue",
+      "website_url": "https://www.liveloveanimalrescue.org/",
+      "phone": "(562) 354-1535",
+      "email": "info@liveloveanimalrescue.org",
+      "address_text": "PO Box 90053, Long Beach, CA 90809"
+    },
+    {
+      "name": "The Little Lion Foundation",
+      "website_url": "https://www.thelittlelionfoundation.org/",
+      "phone": "(562) 412-2550",
+      "email": "info@thelittlelionfoundation.org",
+      "address_text": "PO Box 15152, Long Beach, CA 90815"
+    },
+    {
+      "name": "Helen Sanders CatPAWS",
+      "website_url": "https://www.helensanderscatpaws.com/",
+      "phone": "(562) 280-4450",
+      "email": "info@helensanderscatpaws.com",
+      "address_text": "1198 Pacific Coast Hwy, Ste G153, Seal Beach, CA 90740"
+    },
+    {
+      "name": "Blockhead Brigade",
+      "website_url": "https://www.blockheadbrigade.org/",
+      "phone": null,
+      "email": "info@blockheadbrigade.org",
+      "address_text": "PO Box 14353, Long Beach, CA 90803"
+    },
+    {
+      "name": "K9 Kismet Rescue",
+      "website_url": "https://k9kismet.org/",
+      "phone": "(562) 353-0610",
+      "email": "info@k9kismet.org",
+      "address_text": "PO Box 15462, Long Beach, CA 90815"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Long Beach, CA",
+    "Long Beach, CA - Lost & Found Pets",
+    "Lost and Found Pets - Long Beach/Lakewood/Signal Hill/Cerritos",
+    "Lost/Found Cats of Long Beach, CA",
+    "Long Beach CA Animal Search and Rescue (Lost and Found Pets)",
+    "Belmont Shore Lost and Found Pets",
+    "Bixby Knolls Lost and Found Pets"
+  ],
+  "social_groups": []
+}

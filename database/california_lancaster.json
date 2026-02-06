@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Lancaster",
+    "city_slug": "lancaster",
+    "canonical_path": "/united-states/california/lancaster",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Los Angeles County Department of Animal Care and Control - Lancaster Animal Care Center",
+      "website_url": "https://animalcare.lacounty.gov/",
+      "phone": "661-940-4191",
+      "email": "info@animalcare.lacounty.gov",
+      "address_text": "5210 West Avenue I, Lancaster, CA 93536"
+    },
+    {
+      "name": "Friends of Lancaster Animal Shelter",
+      "website_url": "https://friendsoflancasteranimalshelter.org/",
+      "phone": null,
+      "email": "info@friendsoflancasteranimalshelter.org",
+      "address_text": "P.O. Box 900548, Palmdale, CA 93590"
+    },
+    {
+      "name": "Antelope Valley Hope Foundation",
+      "website_url": "https://avhopefoundation.org/",
+      "phone": "661-524-6014",
+      "email": "info@avhopefoundation.org",
+      "address_text": "P.O. Box 2841, Lancaster, CA 93539"
+    },
+    {
+      "name": "Cat's Meow Rescue",
+      "website_url": "https://catsmeowrescue.org/",
+      "phone": "661-412-2287",
+      "email": "catsmeowrescue@yahoo.com",
+      "address_text": "P.O. Box 2715, Lancaster, CA 93539"
+    },
+    {
+      "name": "Animal Rescue Team (ART)",
+      "website_url": "https://animalrescueteam.org/",
+      "phone": "661-236-4100",
+      "email": "info@animalrescueteam.org",
+      "address_text": null
+    },
+    {
+      "name": "Shadow's Fund",
+      "website_url": "https://shadowsfund.org/",
+      "phone": null,
+      "email": "info@shadowsfund.org",
+      "address_text": null
+    },
+    {
+      "name": "K-9 Placement and Assistance League (K-9 PAL)",
+      "website_url": "http://k9pal.org/",
+      "phone": "661-313-1463",
+      "email": "k9palrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Antelope Valley Community Cats",
+      "website_url": "https://www.avcommunitycats.org/",
+      "phone": "661-434-3111",
+      "email": "info@avcommunitycats.org",
+      "address_text": "P.O. Box 4141, Lancaster, CA 93539"
+    },
+    {
+      "name": "Pawsitively Precision Animal Rescue",
+      "website_url": "https://pawsitivelyprecision.com/",
+      "phone": "661-317-1011",
+      "email": "pawsitivelyprecision@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Antelope Valley Animal Shelter Networking (AVASN)",
+      "website_url": "https://www.avasn.org/",
+      "phone": null,
+      "email": "avasvolunteer@gmail.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Antelope Valley",
+    "Lost & Found Pets Lancaster CA",
+    "Lancaster / Palmdale Lost & Found Pets",
+    "Antelope Valley Missing Pets",
+    "Lost and Found Pets Lancaster, CA & Surrounding Areas",
+    "Missing Pets of Antelope Valley",
+    "Antelope Valley Pets Lost & Found",
+    "Lost & Found Animals of Antelope Valley CA"
+  ],
+  "social_groups": []
+}

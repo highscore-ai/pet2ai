@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Salinas",
+    "city_slug": "salinas",
+    "canonical_path": "/united-states/california/salinas",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Salinas Animal Services",
+      "website_url": "https://www.cityofsalinas.org/Resident/Community-Safety/Animal-Services",
+      "phone": "(831) 758-7285",
+      "email": "asinfo@ci.salinas.ca.us",
+      "address_text": "144 Hitchcock Rd, Salinas, CA 93908"
+    },
+    {
+      "name": "Monterey County Animal Services",
+      "website_url": "https://www.co.monterey.ca.us/government/departments-a-h/health/animal-services",
+      "phone": "(831) 769-8850",
+      "email": "animalservices@co.monterey.ca.us",
+      "address_text": "160 Hitchcock Rd, Salinas, CA 93908"
+    },
+    {
+      "name": "SPCA Monterey County",
+      "website_url": "https://www.spcamc.org",
+      "phone": "(831) 373-2631",
+      "email": "info@spcamc.org",
+      "address_text": "1002 Highway 68, Monterey, CA 93940"
+    },
+    {
+      "name": "Animal Friends Rescue Project (AFRP)",
+      "website_url": "https://www.animalfriendsrescue.org",
+      "phone": "(831) 333-0722",
+      "email": "info@animalfriendsrescue.org",
+      "address_text": "560 Lighthouse Ave, Pacific Grove, CA 93950"
+    },
+    {
+      "name": "Peace of Mind Dog Rescue",
+      "website_url": "https://www.peaceofminddogrescue.org",
+      "phone": "(831) 718-9122",
+      "email": "info@peaceofminddogrescue.org",
+      "address_text": "615 Forest Ave, Pacific Grove, CA 93950"
+    },
+    {
+      "name": "Friends of Salinas Animal Services (FOSAS)",
+      "website_url": "https://www.fosas.org",
+      "phone": "(831) 222-0159",
+      "email": "info@fosas.org",
+      "address_text": "144 Hitchcock Rd, Salinas, CA 93908"
+    },
+    {
+      "name": "South County Animal Rescue (SCAR)",
+      "website_url": "https://www.southcountyanimalrescue.org",
+      "phone": "(831) 525-4521",
+      "email": "southcountyanimalrescue@gmail.com",
+      "address_text": "P.O. Box 24, Soledad, CA 93960"
+    },
+    {
+      "name": "Salinas Valley Cat Rescue",
+      "website_url": "https://www.salinasvalleycatrescue.org",
+      "phone": "(831) 905-1800",
+      "email": "salinasvalleycatrescue@gmail.com",
+      "address_text": "P.O. Box 2531, Salinas, CA 93902"
+    },
+    {
+      "name": "Monterey Bay Cat Resources",
+      "website_url": "https://www.montereybaycatresources.org",
+      "phone": "(831) 682-1481",
+      "email": "mbcatresources@gmail.com",
+      "address_text": "P.O. Box 668, Monterey, CA 93942"
+    },
+    {
+      "name": "Coastal Paws Rescue",
+      "website_url": "https://www.coastalpawsrescue.org",
+      "phone": "(831) 238-6617",
+      "email": "coastalpawsrescue@gmail.com",
+      "address_text": "P.O. Box 752, Monterey, CA 93942"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Salinas/Monterey County",
+    "Lost and Found Pets of Salinas",
+    "Monterey County Lost and Found Pets",
+    "Lost and Found Pets of the Salinas Valley",
+    "Salinas Valley Lost and Found Pets",
+    "Lost & Found Pets of Monterey County, CA",
+    "Salinas Lost and Found Pets"
+  ],
+  "social_groups": []
+}

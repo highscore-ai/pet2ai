@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "GA",
+    "province_slug": "georgia",
+    "city_name": "Macon",
+    "city_slug": "macon",
+    "canonical_path": "/united-states/georgia/macon",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Macon-Bibb County Animal Welfare",
+      "website_url": "https://www.maconbibb.us/animal-welfare/",
+      "phone": "(478) 621-6791",
+      "email": "animalwelfare@maconbibb.us",
+      "address_text": "4214 Fulton Mill Rd, Macon, GA 31216"
+    },
+    {
+      "name": "Humane Society of Central Georgia",
+      "website_url": "https://hscg.org/",
+      "phone": "(478) 741-7387",
+      "email": "info@hscg.org",
+      "address_text": "4600 Walnut Creek Rd, Macon, GA 31217"
+    },
+    {
+      "name": "All About Animals",
+      "website_url": "https://allaboutanimalsmacon.org/",
+      "phone": "(478) 621-5116",
+      "email": "allaboutanimalsmacon@gmail.com",
+      "address_text": "101 Riverside Dr, Macon, GA 31201"
+    },
+    {
+      "name": "Central Georgia CARES",
+      "website_url": "https://centralgeorgiacares.org/",
+      "phone": "(478) 256-0004",
+      "email": "centralgeorgiacares@gmail.com",
+      "address_text": "101 Riverside Dr, Macon, GA 31201"
+    },
+    {
+      "name": "Kitty City Cat Rescue",
+      "website_url": "https://kittycitymacon.org/",
+      "phone": "(478) 305-7799",
+      "email": "kittycitymacon@gmail.com",
+      "address_text": "4530 Knight Rd, Macon, GA 31220"
+    },
+    {
+      "name": "Southern Pride Duck Dog Rescue",
+      "website_url": "https://www.southernprideduckdogrescue.org/",
+      "phone": "(478) 227-2682",
+      "email": "southernprideduckdogrescue@gmail.com",
+      "address_text": "P.O. Box 26301, Macon, GA 31221"
+    },
+    {
+      "name": "Goose-N-Friends Dog Rescue",
+      "website_url": "https://www.goosenfriends.com/",
+      "phone": "(478) 320-1378",
+      "email": "goosenfriends@yahoo.com",
+      "address_text": "111 Hidden Oaks Ln, Kathleen, GA 31047"
+    },
+    {
+      "name": "Rock On Rescue",
+      "website_url": "http://www.rockonrescue.org/",
+      "phone": "(478) 474-0518",
+      "email": "rockonrescue@gmail.com",
+      "address_text": "4729 High Point Cir, Macon, GA 31210"
+    },
+    {
+      "name": "Furever Friends Rescue of Central Georgia",
+      "website_url": "https://www.fureverfriendsrescuega.com/",
+      "phone": "(478) 718-2434",
+      "email": "fureverfriendsrescuega@gmail.com",
+      "address_text": "P.O. Box 26612, Macon, GA 31221"
+    },
+    {
+      "name": "Critical Care for Animal Angels",
+      "website_url": "https://www.criticalcareforanimalangels.org/",
+      "phone": "(478) 227-2305",
+      "email": "criticalcareforanimalangels@gmail.com",
+      "address_text": "388 Hwy 41 S, Byron, GA 31008"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Macon Bibb and Middle Georgia",
+    "Lost & Found Pets of Middle GA - CARES",
+    "Lost and Found Pets of Bibb County Georgia",
+    "Macon GA Lost and Found Pets",
+    "Lost and Found Pets Warner Robins / Macon / Middle Georgia",
+    "Middle Georgia Lost and Found Pets",
+    "Macon, GA - Lost Dogs, Cats & Pets",
+    "Lost & Found Pets of Middle Georgia"
+  ],
+  "social_groups": []
+}

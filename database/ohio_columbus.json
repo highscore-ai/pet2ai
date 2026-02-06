@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "OH",
+    "province_slug": "ohio",
+    "city_name": "Columbus",
+    "city_slug": "columbus",
+    "canonical_path": "/united-states/ohio/columbus",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Franklin County Dog Shelter & Adoption Center",
+      "website_url": "https://dogs.franklincountyohio.gov",
+      "phone": "614-525-3647",
+      "email": "fcdsinfo@franklincountyohio.gov",
+      "address_text": "4340 Tamarack Blvd, Columbus, OH 43229"
+    },
+    {
+      "name": "Columbus Humane",
+      "website_url": "https://www.columbushumane.org",
+      "phone": "614-777-7387",
+      "email": "questions@columbushumane.org",
+      "address_text": "3015 Mobile Dr, Columbus, OH 43219"
+    },
+    {
+      "name": "CHA Animal Shelter",
+      "website_url": "https://chaanimalshelter.org",
+      "phone": "614-891-5280",
+      "email": "adopt@chaanimalshelter.org",
+      "address_text": "3765 Corporate Dr, Columbus, OH 43231"
+    },
+    {
+      "name": "Cat Welfare Association",
+      "website_url": "https://catwelfareassoc.org",
+      "phone": "614-268-6096",
+      "email": "cwa@catwelfareassoc.org",
+      "address_text": "741 Wetmore Rd, Columbus, OH 43214"
+    },
+    {
+      "name": "Colony Cats & Dogs",
+      "website_url": "https://colonycats.org",
+      "phone": "614-562-4400",
+      "email": "info@colonycats.org",
+      "address_text": "2740 Festival Ln, Dublin, OH 43017"
+    },
+    {
+      "name": "Pets Without Parents",
+      "website_url": "http://www.petswithoutparents.net",
+      "phone": "614-267-7297",
+      "email": "info@petswithoutparents.net",
+      "address_text": "629 Oakland Park Ave, Columbus, OH 43214"
+    },
+    {
+      "name": "PetPromise",
+      "website_url": "https://petpromise.org",
+      "phone": "614-738-2149",
+      "email": "info@petpromise.org",
+      "address_text": "PO Box 14302, Columbus, OH 43214"
+    },
+    {
+      "name": "Peace for Paws Ohio",
+      "website_url": "https://www.peaceforpawsohio.org",
+      "phone": "614-432-8341",
+      "email": "info@peaceforpawsohio.org",
+      "address_text": "PO Box 1343, Dublin, OH 43017"
+    },
+    {
+      "name": "Rescued Ohio",
+      "website_url": "https://www.rescuedohio.org",
+      "phone": null,
+      "email": "info@rescuedohio.org",
+      "address_text": "PO Box 334, New Albany, OH 43054"
+    },
+    {
+      "name": "Stop the Suffering",
+      "website_url": "https://www.stopthesuffering.org",
+      "phone": null,
+      "email": "info@stopthesuffering.org",
+      "address_text": "PO Box 21703, Columbus, OH 43221"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Columbus, Ohio",
+    "Lost & Found Pets - Columbus, OH and surrounding areas",
+    "Missing Pets of Franklin County, Ohio",
+    "Central Ohio Lost and Found Pets",
+    "Hilliard Ohio Lost and Found Pets",
+    "Westerville OH - Lost and Found Pets",
+    "Reynoldsburg Ohio Lost and Found Pets",
+    "Grove City, Ohio Lost and Found Pets"
+  ],
+  "social_groups": []
+}

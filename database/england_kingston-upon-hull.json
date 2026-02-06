@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "ENG",
+    "province_slug": "england",
+    "city_name": "Kingston upon Hull",
+    "city_slug": "kingston-upon-hull",
+    "canonical_path": "/united-kingdom/england/kingston-upon-hull",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "Hull City Council (Dog Warden)",
+      "website_url": "https://www.hull.gov.uk/animals-and-pests/dogs/lost-and-found-dogs",
+      "phone": "01482 300 300",
+      "email": null,
+      "address_text": "The Guildhall, Alfred Gelder Street, Hull HU1 2AA"
+    },
+    {
+      "name": "RSPCA Hull & East Riding Branch",
+      "website_url": "https://www.rspcahull.org.uk",
+      "phone": "01482 341331",
+      "email": "hello@rspcahull.org.uk",
+      "address_text": "Clough Road, Hull HU6 7PE"
+    },
+    {
+      "name": "Hull Animal Welfare Trust",
+      "website_url": "https://www.hullanimalwelfare.co.uk",
+      "phone": "01430 423986",
+      "email": null,
+      "address_text": "Sunnydene, Pinfold, South Cave, Brough HU15 2HE"
+    },
+    {
+      "name": "Jerry Green Dog Rescue (East Yorkshire)",
+      "website_url": "https://www.jerrygreendogs.org.uk",
+      "phone": "01430 449112",
+      "email": "eyorks@jerrygreendogs.org.uk",
+      "address_text": "Bennetland Lane, Gilberdyke, East Yorkshire HU15 2TN"
+    },
+    {
+      "name": "Oakwood Dog Rescue",
+      "website_url": "https://www.oakwooddogrescue.co.uk",
+      "phone": "01482 823555",
+      "email": "admin@oakwooddogrescue.co.uk",
+      "address_text": "Unit 17A, Lake Enterprise Park, Bergen Way, Hull HU7 0YQ"
+    },
+    {
+      "name": "Carr House Rescue Centre",
+      "website_url": "https://www.carrhouserescuecentre.co.uk",
+      "phone": "01482 701738",
+      "email": "info@carrhouserescuecentre.co.uk",
+      "address_text": "Carr Farm, East Carr Road, Hull HU8 9LP"
+    },
+    {
+      "name": "Cats Protection Hull & District Branch",
+      "website_url": "https://www.cats.org.uk/hull",
+      "phone": "03000 12 12 12",
+      "email": "enquiries@hull.cats.org.uk",
+      "address_text": null
+    },
+    {
+      "name": "Hull Dog Rescue",
+      "website_url": "http://www.hulldogrescue.org",
+      "phone": "07519 635151",
+      "email": null,
+      "address_text": "Cobble Croft, 37 New Village Road, Little Weighton HU20 3XP"
+    },
+    {
+      "name": "Not Just Pets Rescue",
+      "website_url": "https://notjustpetsrescue.co.uk",
+      "phone": "07730 045168",
+      "email": null,
+      "address_text": "172 Chanterlands Ave, Hull HU5 3TS"
+    },
+    {
+      "name": "Hull & East Riding Animal Rescue",
+      "website_url": "http://hullanimalrescue.co.uk",
+      "phone": "01964 544114",
+      "email": "info@hullanimalrescue.co.uk",
+      "address_text": "Broadley House Farm, Far End Lane, Brandesburton, Driffield YO25 8LT"
+    }
+  ],
+  "facebook_groups": [
+    "Hull Lost and Found Pets",
+    "Lost and Found Pets Hull and East Riding",
+    "Hull & East Riding Lost, Found & Sightings of Pets",
+    "Pets - Lost, Found & Sightings Hull & East Riding",
+    "Hull Dogs Lost and Found",
+    "Cats - Lost, Found & Rehoming Hull & East Riding",
+    "Hull Pets Lost and Found",
+    "Lost and Found Pets East Riding"
+  ],
+  "social_groups": []
+}

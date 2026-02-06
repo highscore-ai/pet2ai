@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NY",
+    "province_slug": "new-york",
+    "city_name": "Rochester",
+    "city_slug": "rochester",
+    "canonical_path": "/united-states/new-york/rochester",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Rochester Animal Services",
+      "website_url": "https://www.cityofrochester.gov/animalservices/",
+      "phone": "585-428-7274",
+      "email": "animalservices@cityofrochester.gov",
+      "address_text": "184 Verona St, Rochester, NY 14608"
+    },
+    {
+      "name": "Lollypop Farm, the Humane Society of Greater Rochester",
+      "website_url": "https://www.lollypop.org/",
+      "phone": "585-223-1330",
+      "email": "info@lollypop.org",
+      "address_text": "99 Victor Rd, Fairport, NY 14450"
+    },
+    {
+      "name": "Verona Street Animal Society",
+      "website_url": "https://www.vsas.org/",
+      "phone": "585-428-7274",
+      "email": "info@vsas.org",
+      "address_text": "184 Verona St, Rochester, NY 14608"
+    },
+    {
+      "name": "GRASP (Greece Residents Assisting Sheltering Pets)",
+      "website_url": "https://www.graspinc.org/",
+      "phone": "585-234-1953",
+      "email": "graspinc@gmail.com",
+      "address_text": "PO Box 26741, Rochester, NY 14626"
+    },
+    {
+      "name": "Rescued Treasures Pet Adoptions",
+      "website_url": "https://www.rescuedtreasuresny.com/",
+      "phone": "585-305-6415",
+      "email": "rescuedtreasuresny@gmail.com",
+      "address_text": "3177 Latta Rd #233, Rochester, NY 14612"
+    },
+    {
+      "name": "K9 Orphans",
+      "website_url": "https://www.k9orphans.org/",
+      "phone": "585-414-9964",
+      "email": "k9orphans@gmail.com",
+      "address_text": "PO Box 13, West Henrietta, NY 14586"
+    },
+    {
+      "name": "Pittie Stop Rescue",
+      "website_url": "https://pittiestoprescue.org/",
+      "phone": null,
+      "email": "contact@pittiestoprescue.org",
+      "address_text": "PO Box 15, Churchville, NY 14428"
+    },
+    {
+      "name": "Operation Freedom Ride",
+      "website_url": "https://www.operationfreedomride.com/",
+      "phone": "585-748-0284",
+      "email": "ofrrescue@gmail.com",
+      "address_text": "PO Box 11, West Henrietta, NY 14586"
+    },
+    {
+      "name": "Habitat for Cats",
+      "website_url": "https://www.habitatforcats.org/",
+      "phone": "585-234-2894",
+      "email": "habitatforcatsny@gmail.com",
+      "address_text": "PO Box 25637, Rochester, NY 14625"
+    },
+    {
+      "name": "Mr. Grey's Strays",
+      "website_url": "https://www.mrgreysstrays.com/",
+      "phone": "585-410-0909",
+      "email": "mrgreysstrays@gmail.com",
+      "address_text": "1145 Shoecraft Rd, Webster, NY 14580"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Rochester, NY",
+    "Lost & Found Pets of Monroe County, NY",
+    "Missing Pets - Rochester, NY and surrounding areas",
+    "Lost and Found Cats of Rochester, NY",
+    "Lost & Found Dogs of Rochester, NY",
+    "ROC Pets Lost & Found",
+    "Rochester Area Lost and Found Pets",
+    "Monroe County NY - Lost & Found Pets"
+  ],
+  "social_groups": []
+}

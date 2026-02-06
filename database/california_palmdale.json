@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Palmdale",
+    "city_slug": "palmdale",
+    "canonical_path": "/united-states/california/palmdale",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Los Angeles County Department of Animal Care and Control - Palmdale Care Center",
+      "website_url": "https://animalcare.lacounty.gov",
+      "phone": "(661) 940-4191",
+      "email": "dacc@animalcare.lacounty.gov",
+      "address_text": "38550 Sierra Highway, Palmdale, CA 93550"
+    },
+    {
+      "name": "Friends of the Antelope Valley Animal Shelters (FAVAS)",
+      "website_url": "https://favalanimalshelters.org",
+      "phone": "(661) 524-6178",
+      "email": "favasrescue@gmail.com",
+      "address_text": "P.O. Box 900547, Palmdale, CA 93590"
+    },
+    {
+      "name": "Halfway to Home Dog Rescue",
+      "website_url": "https://www.halfwaytohome.org",
+      "phone": "(661) 824-4358",
+      "email": "halfwaytohome@wildblue.net",
+      "address_text": "15442 Antelope Place, Rosamond, CA 93560"
+    },
+    {
+      "name": "AKI’S Place",
+      "website_url": "https://akisplace.org",
+      "phone": "(661) 480-6084",
+      "email": "akisplace.rescue@gmail.com",
+      "address_text": "Palmdale, CA 93551"
+    },
+    {
+      "name": "Antelope Valley Hope Foundation",
+      "website_url": "https://avhopefoundation.org",
+      "phone": "(661) 208-1441",
+      "email": "avhopefoundation@gmail.com",
+      "address_text": "P.O. Box 901594, Palmdale, CA 93590"
+    },
+    {
+      "name": "Animal House Antelope Valley",
+      "website_url": "https://animalhouseav.org",
+      "phone": "(661) 418-2428",
+      "email": "animalhouseav@gmail.com",
+      "address_text": "Palmdale, CA 93551"
+    },
+    {
+      "name": "K9 Spirit Rescue",
+      "website_url": "https://k9spiritrescue.org",
+      "phone": "(661) 478-1002",
+      "email": "k9spiritrescue@gmail.com",
+      "address_text": "Palmdale, CA 93550"
+    },
+    {
+      "name": "Antelope Valley Cat Rescue",
+      "website_url": "https://avcatrescue.com",
+      "phone": "(661) 406-0371",
+      "email": "avcatrescue@yahoo.com",
+      "address_text": "Palmdale, CA 93552"
+    },
+    {
+      "name": "Best Friends Animal Society - Los Angeles",
+      "website_url": "https://bestfriends.org/los-angeles",
+      "phone": "(818) 643-3989",
+      "email": "adoptla@bestfriends.org",
+      "address_text": "15321 Brand Blvd, Mission Hills, CA 91345"
+    },
+    {
+      "name": "spcaLA (Society for the Prevention of Cruelty to Animals Los Angeles)",
+      "website_url": "https://spcala.com",
+      "phone": "(888) 772-2521",
+      "email": "info@spcala.com",
+      "address_text": "5026 West Jefferson Blvd, Los Angeles, CA 90016"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Palmdale, Lancaster and the Antelope Valley",
+    "Antelope Valley (AV) Lost and Found Pets",
+    "Palmdale/Lancaster Lost and Found Pets",
+    "Lost & Found Pets of Antelope Valley CA",
+    "AV Lost and Found Pets",
+    "Lost and Found Pets in Palmdale and Lancaster, CA",
+    "Lancaster and Palmdale - Lost and Found Pets",
+    "Lost and Found Pets of Palmdale CA"
+  ],
+  "social_groups": []
+}

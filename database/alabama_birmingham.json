@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "AL",
+    "province_slug": "alabama",
+    "city_name": "Birmingham",
+    "city_slug": "birmingham",
+    "canonical_path": "/united-states/alabama/birmingham",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Greater Birmingham Humane Society",
+      "website_url": "https://gbhs.org",
+      "phone": "205-942-1211",
+      "email": "info@gbhs.org",
+      "address_text": "300 Snow Drive, Birmingham, AL 35209"
+    },
+    {
+      "name": "Alabama Animal Adoption Society",
+      "website_url": "https://animaladoption.org",
+      "phone": "205-871-6351",
+      "email": "aaas8716351@gmail.com",
+      "address_text": "2801 Crescent Ave, Birmingham, AL 35209"
+    },
+    {
+      "name": "Two By Two Animal Rescue",
+      "website_url": "https://twobytwoanimalrescue.org",
+      "phone": "205-427-0238",
+      "email": "info@twobytwoanimalrescue.org",
+      "address_text": "PO Box 634, Helena, AL 35080"
+    },
+    {
+      "name": "Bama Bully Rescue",
+      "website_url": "https://bamabully.org",
+      "phone": null,
+      "email": "info@bamabully.org",
+      "address_text": "PO Box 2423, Birmingham, AL 35201"
+    },
+    {
+      "name": "Adopt A Golden Birmingham",
+      "website_url": "https://adoptagoldenbirmingham.com",
+      "phone": "205-290-7788",
+      "email": "info@adoptagoldenbirmingham.com",
+      "address_text": "PO Box 382498, Birmingham, AL 35238"
+    },
+    {
+      "name": "Kitty Kat Haven & Rescue",
+      "website_url": "https://kittykathavenrescue.org",
+      "phone": "205-302-8883",
+      "email": "kittykathavenrescue@gmail.com",
+      "address_text": "3432 Old Columbiana Rd, Birmingham, AL 35226"
+    },
+    {
+      "name": "Magic City Kitty",
+      "website_url": "https://magiccitykitty.com",
+      "phone": null,
+      "email": "magiccitykittyrescue@gmail.com",
+      "address_text": "Birmingham, AL"
+    },
+    {
+      "name": "Cavalier Rescue of Alabama",
+      "website_url": "https://cavalierrescueal.com",
+      "phone": null,
+      "email": "cavalierrescuealabama@gmail.com",
+      "address_text": "PO Box 530462, Birmingham, AL 35253"
+    },
+    {
+      "name": "The Animal League of Birmingham",
+      "website_url": "https://theanimalleagueofbirmingham.com",
+      "phone": "205-542-7111",
+      "email": "theanimalleagueofbirmingham@gmail.com",
+      "address_text": "PO Box 660851, Birmingham, AL 35266"
+    },
+    {
+      "name": "Wags 'n Whiskers Rescue",
+      "website_url": "https://wagsnwhiskers.org",
+      "phone": "205-902-1955",
+      "email": "wagsnwhiskers@hotmail.com",
+      "address_text": "2212 Morris Ave, Birmingham, AL 35203"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Birmingham, Alabama",
+    "Lost and Found Pets of Jefferson County, AL",
+    "Shelby County AL - Lost and Found Pets",
+    "Birmingham AL - Lost and Found Pets",
+    "Missing & Found Pets of Central Alabama",
+    "Alabama Lost and Found Pets",
+    "Magic City Lost & Found Pets",
+    "Lost & Found Pets - Birmingham & Surrounding Areas"
+  ],
+  "social_groups": []
+}

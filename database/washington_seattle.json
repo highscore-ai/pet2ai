@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "WA",
+    "province_slug": "washington",
+    "city_name": "Seattle",
+    "city_slug": "seattle",
+    "canonical_path": "/united-states/washington/seattle",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Seattle Animal Shelter",
+      "website_url": "https://www.seattle.gov/animal-shelter",
+      "phone": "206-386-7387",
+      "email": "seattleanimalshelter@seattle.gov",
+      "address_text": "2061 15th Ave W, Seattle, WA 98119"
+    },
+    {
+      "name": "Seattle Humane",
+      "website_url": "https://www.seattlehumane.org",
+      "phone": "425-641-0080",
+      "email": "pets@seattlehumane.org",
+      "address_text": "13212 SE Eastgate Way, Bellevue, WA 98005"
+    },
+    {
+      "name": "Regional Animal Services of King County",
+      "website_url": "https://kingcounty.gov/en/dept/executive-services/animals-pets/regional-animal-services",
+      "phone": "206-296-7387",
+      "email": "pets@kingcounty.gov",
+      "address_text": "21615 64th Ave S, Kent, WA 98032"
+    },
+    {
+      "name": "PAWS (Progressive Animal Welfare Society)",
+      "website_url": "https://www.paws.org",
+      "phone": "425-787-2500",
+      "email": "info@paws.org",
+      "address_text": "15305 44th Ave W, Lynnwood, WA 98087"
+    },
+    {
+      "name": "Emerald City Pet Rescue",
+      "website_url": "https://www.emeraldcitypetrescue.org",
+      "phone": "206-557-4651",
+      "email": "info@emeraldcitypetrescue.org",
+      "address_text": "2962 1st Ave S, Seattle, WA 98134"
+    },
+    {
+      "name": "Dog Gone Seattle",
+      "website_url": "https://www.doggoneseattle.org",
+      "phone": "206-538-4034",
+      "email": "info@doggoneseattle.org",
+      "address_text": "12345 Lake City Way NE #2308, Seattle, WA 98125"
+    },
+    {
+      "name": "Homeward Pet Adoption Center",
+      "website_url": "https://www.homewardpet.org",
+      "phone": "425-488-4444",
+      "email": "info@homewardpet.org",
+      "address_text": "13132 NE 177th Pl, Woodinville, WA 98072"
+    },
+    {
+      "name": "Ginger's Pet Rescue",
+      "website_url": "https://www.gingerspetrescue.org",
+      "phone": "206-507-1600",
+      "email": "admin@gingerspetrescue.org",
+      "address_text": "12345 Lake City Way NE #211, Seattle, WA 98125"
+    },
+    {
+      "name": "Seattle Area Feline Rescue",
+      "website_url": "https://www.seattleareafelinerescue.org",
+      "phone": "206-659-6220",
+      "email": "info@seattleareafelinerescue.org",
+      "address_text": "20226 Ballinger Way NE, Shoreline, WA 98155"
+    },
+    {
+      "name": "MEOW Cat Rescue",
+      "website_url": "https://www.meowcatrescue.org",
+      "phone": "425-822-6369",
+      "email": "info@meowcatrescue.org",
+      "address_text": "10600 NE 68th St, Suite F, Kirkland, WA 98033"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of King County",
+    "Lost & Found Pets Seattle - WA",
+    "Lost and Found Pets of Seattle, WA",
+    "Lost & Found Pets of North Seattle",
+    "West Seattle Lost and Found Pets",
+    "Lost and Found Cats of Seattle",
+    "Capitol Hill Seattle - Lost and Found Pets",
+    "Lost and Found Pets - Ballard, WA"
+  ],
+  "social_groups": []
+}

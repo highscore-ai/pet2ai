@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "AB",
+    "province_slug": "alberta",
+    "city_name": "Calgary",
+    "city_slug": "calgary",
+    "canonical_path": "/canada/alberta/calgary",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "City of Calgary Animal Services",
+      "website_url": "https://www.calgary.ca/pets/animal-services.html",
+      "phone": "403-268-2489",
+      "email": "animal.services@calgary.ca",
+      "address_text": "2201 Portland St SE, Calgary, AB T2G 4M6"
+    },
+    {
+      "name": "Calgary Humane Society",
+      "website_url": "https://www.calgaryhumane.ca/",
+      "phone": "403-205-4455",
+      "email": "general.inquiries@calgaryhumane.ca",
+      "address_text": "4455 110 Ave SE, Calgary, AB T2C 2T7"
+    },
+    {
+      "name": "Calgary Pet Recovery Operations",
+      "website_url": "https://www.yyclostpets.com/",
+      "phone": null,
+      "email": "info@yyclostpets.com",
+      "address_text": "Calgary, AB"
+    },
+    {
+      "name": "AARCS - Alberta Animal Rescue Crew Society",
+      "website_url": "https://aarcs.ca/",
+      "phone": "403-764-2727",
+      "email": "info@aarcs.ca",
+      "address_text": "5060 74 Ave SE, Calgary, AB T2C 3C7"
+    },
+    {
+      "name": "MEOW Foundation",
+      "website_url": "https://meowfoundation.com/",
+      "phone": "403-230-6033",
+      "email": "info@meowfoundation.com",
+      "address_text": "3509 19 St NE, Calgary, AB T2E 7B4"
+    },
+    {
+      "name": "Pawsitive Match Rescue Foundation",
+      "website_url": "https://pawsitivematch.org/",
+      "phone": "403-452-2701",
+      "email": "info@pawsitivematch.org",
+      "address_text": "6224 2 St SE, Calgary, AB T2H 1J4"
+    },
+    {
+      "name": "Animal Rescue Foundation (ARF) Alberta",
+      "website_url": "https://arf.ab.ca/",
+      "phone": "403-243-1910",
+      "email": "info@arf.ab.ca",
+      "address_text": "PO Box 34160, RPO Westbrook, Calgary, AB T3C 3W2"
+    },
+    {
+      "name": "Animal Rescue Transfer System",
+      "website_url": "https://animalrescuetransfersystem.com/",
+      "phone": "403-875-1215",
+      "email": "info@animalrescuetransfersystem.com",
+      "address_text": "Box 47071 RPO Creekside, Calgary, AB T3P 0B9"
+    },
+    {
+      "name": "Calgary Animal Rescue Society",
+      "website_url": "https://www.calgaryanimalrescue.com/",
+      "phone": "403-816-0163",
+      "email": "info@calgaryanimalrescue.com",
+      "address_text": "PO Box 23071, RPO Connaught, Calgary, AB T2R 1L5"
+    },
+    {
+      "name": "Rescue Friends",
+      "website_url": "https://rescuefriends.ca/",
+      "phone": "403-830-4112",
+      "email": "info@rescuefriends.ca",
+      "address_text": "Calgary, AB"
+    }
+  ],
+  "facebook_groups": [
+    "YYC Pet Recovery",
+    "Calgary Pet Recovery Operations - CPRO",
+    "Lost and Found Pets Calgary",
+    "Lost and Found Pets Calgary and Surrounding Areas",
+    "Calgary & Area - Lost & Found Pets",
+    "Missing Pets YYC",
+    "Calgary Lost and Found Cats",
+    "Calgary Lost and Found Dogs"
+  ],
+  "social_groups": []
+}

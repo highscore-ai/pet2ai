@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "ENG",
+    "province_slug": "england",
+    "city_name": "Bristol",
+    "city_slug": "bristol",
+    "canonical_path": "/united-kingdom/england/bristol",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "Bristol City Council Dog Warden",
+      "website_url": "https://www.bristol.gov.uk",
+      "phone": "0117 922 2500",
+      "email": "animal.health@bristol.gov.uk",
+      "address_text": "City Hall, College Green, Bristol BS1 5TR"
+    },
+    {
+      "name": "South Gloucestershire Council Dog Warden",
+      "website_url": "https://www.southglos.gov.uk",
+      "phone": "01454 868000",
+      "email": null,
+      "address_text": "Badminton Road, Yate BS37 5AF"
+    },
+    {
+      "name": "Bristol Animal Rescue Centre (BARC)",
+      "website_url": "https://www.bristolarc.org.uk",
+      "phone": "0117 977 6043",
+      "email": "reception@bristolarc.org.uk",
+      "address_text": "48-50 Albert Road, St Philips, Bristol BS2 0XA"
+    },
+    {
+      "name": "Holly Hedge Animal Sanctuary",
+      "website_url": "https://www.hollyhedge.org.uk",
+      "phone": "01275 474719",
+      "email": "info@hollyhedge.org.uk",
+      "address_text": "Wild Country Lane, Barrow Gurney, Bristol BS48 3SE"
+    },
+    {
+      "name": "Dogs Friends",
+      "website_url": "https://www.dogsfriends.me.uk",
+      "phone": "0845 601 4644",
+      "email": "info@dogsfriends.me.uk",
+      "address_text": null
+    },
+    {
+      "name": "Bristol Dog Action Welfare Group (DAWG)",
+      "website_url": "https://www.dawg.org.uk",
+      "phone": "0117 969 5332",
+      "email": "info@dawg.org.uk",
+      "address_text": "16 Sherbourne Avenue, Bradley Stoke, Bristol BS32 8BB"
+    },
+    {
+      "name": "Cats Protection Bristol & District",
+      "website_url": "https://www.cats.org.uk/bristol",
+      "phone": "0117 966 5428",
+      "email": "enquiries@bristol.cats.org.uk",
+      "address_text": "16-18 High Street, Staple Hill, Bristol BS16 5HP"
+    },
+    {
+      "name": "Bristol & Wales Cat Rescue",
+      "website_url": "https://bristolandwalescatrescue.com",
+      "phone": "0844 257 3525",
+      "email": "bwcatrescue@hotmail.com",
+      "address_text": "24 Beaufort Road, Staple Hill, Bristol BS16 5JX"
+    },
+    {
+      "name": "The Moggery",
+      "website_url": "https://www.themoggery.org.uk",
+      "phone": "0117 924 3128",
+      "email": null,
+      "address_text": "65 Longmead Avenue, Bishopston, Bristol BS7 8QB"
+    },
+    {
+      "name": "Bath Cats and Dogs Home",
+      "website_url": "https://www.bathcatsanddogshome.org.uk",
+      "phone": "01225 787321",
+      "email": "reception@bcdh.org.uk",
+      "address_text": "The Avenue, Claverton Down, Bath BA2 7AZ"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Bristol",
+    "Lost and found pets in Bristol and surrounding areas",
+    "Bristol Lost and Found Pets",
+    "Lost and Found Cats Bristol",
+    "Missing Pets in Bristol and surrounding areas",
+    "Pets Lost and Found Bristol UK",
+    "South Bristol Lost and Found Pets",
+    "North Bristol Lost and Found Pets"
+  ],
+  "social_groups": []
+}

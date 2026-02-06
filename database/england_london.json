@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "ENG",
+    "province_slug": "england",
+    "city_name": "London",
+    "city_slug": "london",
+    "canonical_path": "/united-kingdom/england/london",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "Battersea Dogs & Cats Home",
+      "website_url": "https://www.battersea.org.uk",
+      "phone": "+44 20 7622 3626",
+      "email": "info@battersea.org.uk",
+      "address_text": "4 Battersea Park Road, London SW8 4AA"
+    },
+    {
+      "name": "The Mayhew Animal Home",
+      "website_url": "https://themayhew.org",
+      "phone": "+44 20 8962 8000",
+      "email": "info@mayhewanimalhome.org",
+      "address_text": "Trenmar Gardens, Kensal Green, London NW10 6BJ"
+    },
+    {
+      "name": "RSPCA Central London & South East Branch",
+      "website_url": "https://www.rspca.org.uk/local/central-london-branch",
+      "phone": "+44 300 123 4999",
+      "email": "animals@rspcacentrallondon.org.uk",
+      "address_text": "PO Box 52827, London SW11 9BW"
+    },
+    {
+      "name": "Celia Hammond Animal Trust",
+      "website_url": "https://www.celiahammond.org",
+      "phone": "+44 20 8691 2100",
+      "email": "lewisham@celiahammond.org",
+      "address_text": "233-235 Lewisham Way, London SE4 1UY"
+    },
+    {
+      "name": "All Dogs Matter",
+      "website_url": "https://alldogsmatter.co.uk",
+      "phone": "+44 20 8341 3196",
+      "email": "info@alldogsmatter.co.uk",
+      "address_text": "30 Middle Lane, London N8 8PL"
+    },
+    {
+      "name": "Cats Protection North London Adoption Centre",
+      "website_url": "https://www.cats.org.uk/northlondon",
+      "phone": "+44 20 7272 6048",
+      "email": "northlondon@cats.org.uk",
+      "address_text": "135 Junction Road, Archway, London N19 5PX"
+    },
+    {
+      "name": "Dogs Trust London",
+      "website_url": "https://www.dogstrust.org.uk",
+      "phone": "+44 20 7837 0006",
+      "email": "info@dogstrust.org.uk",
+      "address_text": "17 Wakley Street, London EC1V 7RQ"
+    },
+    {
+      "name": "Animal Samaritans",
+      "website_url": "https://www.animalsamaritans.org.uk",
+      "phone": "+44 20 8303 7033",
+      "email": "info@animalsamaritans.org.uk",
+      "address_text": "PO Box 154, Welling DA16 2WS"
+    },
+    {
+      "name": "Hounslow Animal Welfare Society",
+      "website_url": "https://www.haws-animals.org.uk",
+      "phone": "+44 20 8560 5443",
+      "email": "info@haws-animals.org.uk",
+      "address_text": "PO Box 201, Twickenham TW2 5XW"
+    },
+    {
+      "name": "National Animal Welfare Trust (NAWT) London Area",
+      "website_url": "https://www.nawt.org.uk",
+      "phone": "+44 20 8950 0177",
+      "email": "reception@nawt.org.uk",
+      "address_text": "Tyler's Way, Watford-By-Pass, Watford WD25 8WT"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets in London",
+    "Lost and Found Dogs London",
+    "Lost and Found Cats in London",
+    "South London Lost and Found Pets",
+    "North London Lost and Found Pets",
+    "East London Lost & Found Pets",
+    "West London Lost & Found Pets",
+    "London Lost & Found Pets (Sightings and Information)"
+  ],
+  "social_groups": []
+}

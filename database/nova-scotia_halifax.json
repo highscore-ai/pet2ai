@@ -1,0 +1,96 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "NS",
+    "province_slug": "nova-scotia",
+    "city_name": "Halifax",
+    "city_slug": "halifax",
+    "canonical_path": "/canada/nova-scotia/halifax",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Homeward Bound City Pound",
+      "website_url": "https://www.homewardboundcitypound.ca",
+      "phone": "902-407-7283",
+      "email": "info@homewardboundcitypound.ca",
+      "address_text": "201 Brownlow Ave, Unit 9, Dartmouth, NS B3B 1W2"
+    },
+    {
+      "name": "Nova Scotia SPCA - Dartmouth Shelter",
+      "website_url": "https://www.novascotiaspca.ca",
+      "phone": "902-468-0520",
+      "email": "dartmouth@spcans.ca",
+      "address_text": "5 Scarfe Court, Dartmouth, NS B3B 1W4"
+    },
+    {
+      "name": "Bide-A-While Animal Shelter",
+      "website_url": "https://bideawhile.org",
+      "phone": "902-469-9578",
+      "email": "communications@bideawhile.org",
+      "address_text": "670 Dartmouth Rd, Dartmouth, NS B2R 1G3"
+    },
+    {
+      "name": "Coastal K9 Rescue Society",
+      "website_url": "https://www.coastalk9.ca",
+      "phone": null,
+      "email": "info@coastalk9.ca",
+      "address_text": null
+    },
+    {
+      "name": "Misfit Manor Dog Rescue Society",
+      "website_url": "https://www.misfitmanordogrescue.com",
+      "phone": null,
+      "email": "misfitmanordogrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Litters 'n Critters Rescue Society",
+      "website_url": "https://www.littersncritters.com",
+      "phone": "902-861-3444",
+      "email": "littersncritters@eastlink.ca",
+      "address_text": "130 Rolling Hills Dr, Hubley, NS B3Z 1A5"
+    },
+    {
+      "name": "Healing Animal SCARS",
+      "website_url": "https://www.healinganimalscars.com",
+      "phone": "902-401-4903",
+      "email": "healinganimalscars@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Spay Day Nova Scotia",
+      "website_url": "https://www.spaydaynovascotia.org",
+      "phone": null,
+      "email": "spaydaynovascotia@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Tuxedo Party of Canada Cat Rescue",
+      "website_url": "https://tuxedoparty.ca",
+      "phone": null,
+      "email": "tuxedopartyofcanada@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Animal Rescue Coalitions (ARC)",
+      "website_url": "https://www.animalrescuecoalitions.com",
+      "phone": null,
+      "email": "arc@animalrescuecoalitions.com",
+      "address_text": "106-155 Main St, Suite 202, Dartmouth, NS B2X 1S1"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets in HRM and Beyond",
+    "Lost and Found Pets Nova Scotia",
+    "Lost/Found Cats - Halifax/Dartmouth/HRM",
+    "Lost and Found Dogs Nova Scotia",
+    "Missing Pets In Nova Scotia",
+    "Halifax/HRM & Area - Lost & Found Pets",
+    "Lost and Found Pets - East Hants/HRM",
+    "Lost and Found Pets Dartmouth / Halifax",
+    "Nova Scotia Lost and Found Pets"
+  ],
+  "social_groups": []
+}

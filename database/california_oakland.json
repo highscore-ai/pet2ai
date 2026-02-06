@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Oakland",
+    "city_slug": "oakland",
+    "canonical_path": "/united-states/california/oakland",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Oakland Animal Services",
+      "website_url": "https://www.oaklandanimalservices.org",
+      "phone": "510-535-5602",
+      "email": "oas@oaklandca.gov",
+      "address_text": "1101 29th Ave, Oakland, CA 94601"
+    },
+    {
+      "name": "East Bay SPCA",
+      "website_url": "https://eastbayspca.org",
+      "phone": "510-569-0702",
+      "email": "info@eastbayspca.org",
+      "address_text": "8323 Baldwin St, Oakland, CA 94621"
+    },
+    {
+      "name": "Berkeley Animal Care Services",
+      "website_url": "https://berkeleyca.gov/community-recreation/animals-pets/animal-care-services",
+      "phone": "510-981-6600",
+      "email": "animalservices@cityofberkeley.info",
+      "address_text": "1 Bolivar Dr, Berkeley, CA 94710"
+    },
+    {
+      "name": "Friends of the Alameda Animal Shelter",
+      "website_url": "https://www.alamedaanimalshelter.org",
+      "phone": "510-337-8565",
+      "email": "info@alamedaanimalshelter.org",
+      "address_text": "1590 Fortmann Way, Alameda, CA 94501"
+    },
+    {
+      "name": "Rocket Dog Rescue",
+      "website_url": "https://www.rocketdogrescue.org",
+      "phone": "415-756-8188",
+      "email": "info@rocketdogrescue.org",
+      "address_text": "3561 Foothill Blvd, Oakland, CA 94601"
+    },
+    {
+      "name": "Milo Foundation",
+      "website_url": "https://www.milofoundation.org",
+      "phone": "510-900-2275",
+      "email": "info@milofoundation.org",
+      "address_text": "220 S Garrard Blvd, Richmond, CA 94801"
+    },
+    {
+      "name": "Bad Rap",
+      "website_url": "https://badrap.org",
+      "phone": null,
+      "email": "contact@badrap.org",
+      "address_text": "PO Box 27005, Oakland, CA 94602"
+    },
+    {
+      "name": "Home at Last Animal Rescue",
+      "website_url": "https://www.homeatlastanimalrescue.org",
+      "phone": "510-644-3200",
+      "email": "homeatlastanimalrescue@yahoo.com",
+      "address_text": "PO Box 2259, Berkeley, CA 94702"
+    },
+    {
+      "name": "Cat Town",
+      "website_url": "https://www.cattownoakland.org",
+      "phone": "510-922-1564",
+      "email": "info@cattownoakland.org",
+      "address_text": "2869 Broadway, Oakland, CA 94611"
+    },
+    {
+      "name": "Maine Coon Adoptions",
+      "website_url": "https://www.mainecoonadoptions.com",
+      "phone": "510-710-9250",
+      "email": "info@mainecoonadoptions.com",
+      "address_text": "PO Box 11332, Oakland, CA 94611"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Oakland, CA",
+    "Oakland Pet Help & Lost/Found",
+    "Lost & Found Pets - East Bay (SF Bay Area)",
+    "Lost and Found Pets - Berkeley/Oakland/Albany/Richmond",
+    "Lost & Found Pets of Alameda County",
+    "Lost and Found Pets - Oakland Hills/Montclair",
+    "Oakland Lost and Found Dogs",
+    "Lost & Found Pets of San Leandro & Oakland"
+  ],
+  "social_groups": []
+}

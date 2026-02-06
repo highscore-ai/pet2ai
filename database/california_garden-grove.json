@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Garden Grove",
+    "city_slug": "garden-grove",
+    "canonical_path": "/united-states/california/garden-grove",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Garden Grove Animal Care Services",
+      "website_url": "https://ggcity.org/animal-care",
+      "phone": "(714) 741-5565",
+      "email": "animalcare@ggcity.org",
+      "address_text": "13802 Newhope Street, Garden Grove, CA 92840"
+    },
+    {
+      "name": "Orange County Humane Society",
+      "website_url": "https://www.ochumanesociety.com",
+      "phone": "(714) 536-8480",
+      "email": "info@ochumanesociety.com",
+      "address_text": "21632 Newland Street, Huntington Beach, CA 92646"
+    },
+    {
+      "name": "OC Animal Care",
+      "website_url": "https://www.ocpetinfo.com",
+      "phone": "(714) 935-6848",
+      "email": "ocinfo@occr.ocgov.com",
+      "address_text": "1630 Victory Rd, Tustin, CA 92782"
+    },
+    {
+      "name": "Animal Assistance League of Orange County",
+      "website_url": "https://www.aaloc.org",
+      "phone": "(714) 893-4393",
+      "email": "aaloc@aaloc.org",
+      "address_text": "15102 Jackson St, Midway City, CA 92655"
+    },
+    {
+      "name": "WAGS Pet Adoption & Wellness Center",
+      "website_url": "https://wagspetadoption.org",
+      "phone": "(714) 887-6156",
+      "email": "info@wagspetadoption.org",
+      "address_text": "6621 Westminster Blvd., Westminster, CA 92683"
+    },
+    {
+      "name": "Helen Sanders CatPaws",
+      "website_url": "https://www.helensanderscatpaws.com",
+      "phone": "(562) 280-4450",
+      "email": "info@helensanderscatpaws.com",
+      "address_text": "1198 Pacific Coast Hwy, Suite D-227, Seal Beach, CA 90740"
+    },
+    {
+      "name": "MeoowzResQ",
+      "website_url": "https://meoowzresq.org",
+      "phone": "(714) 997-0868",
+      "email": "info@meoowzresq.org",
+      "address_text": "2321 E 4th St, Ste C PMB 459, Santa Ana, CA 92705"
+    },
+    {
+      "name": "The Little Red Dog",
+      "website_url": "https://thelittlereddog.org",
+      "phone": "(949) 427-0177",
+      "email": "info@thelittlereddog.org",
+      "address_text": "24701 Raymond Way, Suite 105, Lake Forest, CA 92630"
+    },
+    {
+      "name": "Barks of Love Animal Rescue",
+      "website_url": "https://barksoflove.org",
+      "phone": "(714) 594-9040",
+      "email": "barksoflove@gmail.com",
+      "address_text": "11278 Los Alamitos Blvd #141, Los Alamitos, CA 90720"
+    },
+    {
+      "name": "Coastal German Shepherd Rescue",
+      "website_url": "https://www.coastalgsr.org",
+      "phone": "(714) 528-4730",
+      "email": "info@coastalgsr.org",
+      "address_text": "P.O. Box 2012, Yorba Linda, CA 92885"
+    }
+  ],
+  "facebook_groups": [
+    "Garden Grove, CA - Lost & Found Pets",
+    "Lost and Found Pets of Orange County, CA",
+    "OC Lost and Found Pets",
+    "Orange County, CA - Lost Dogs, Cats & Pets",
+    "Garden Grove Community - Lost & Found Pets",
+    "Lost and Found Pets in Garden Grove, CA",
+    "Lost & Found Pets Garden Grove/Westminster/Santa Ana",
+    "PawBoost Lost & Found Pets Orange County CA"
+  ],
+  "social_groups": []
+}

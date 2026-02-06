@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "FL",
+    "province_slug": "florida",
+    "city_name": "Miami",
+    "city_slug": "miami",
+    "canonical_path": "/united-states/florida/miami",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Miami-Dade County Animal Services Department",
+      "website_url": "https://www.miamidade.gov/animals/",
+      "phone": "305-468-5900",
+      "email": "asdinfo@miamidade.gov",
+      "address_text": "3599 NW 79th Ave, Doral, FL 33122"
+    },
+    {
+      "name": "Humane Society of Greater Miami",
+      "website_url": "https://www.humanesocietymiami.org/",
+      "phone": "305-696-0800",
+      "email": "info@humanesocietymiami.org",
+      "address_text": "16101 West Dixie Highway, North Miami Beach, FL 33160"
+    },
+    {
+      "name": "Paws 4 You Rescue",
+      "website_url": "https://paws4you.org/",
+      "phone": "786-242-7377",
+      "email": "info@paws4you.org",
+      "address_text": "8717 SW 134th St, Miami, FL 33176"
+    },
+    {
+      "name": "Jamie's Rescue",
+      "website_url": "https://jamiesrescue.com/",
+      "phone": "305-469-8051",
+      "email": "jamiesrescue@gmail.com",
+      "address_text": "14115 Biscayne Blvd, North Miami, FL 33181"
+    },
+    {
+      "name": "Born Free Pet Shelter",
+      "website_url": "https://www.bornfreeshelter.org/",
+      "phone": "305-361-5507",
+      "email": "info@bornfreeshelter.org",
+      "address_text": "PO Box 771801, Miami, FL 33177"
+    },
+    {
+      "name": "This Is The Dog!",
+      "website_url": "https://www.thisisthedog.org/",
+      "phone": "305-247-4100",
+      "email": "info@thisisthedog.org",
+      "address_text": "PO Box 900355, Homestead, FL 33090"
+    },
+    {
+      "name": "The Cat Network",
+      "website_url": "https://thecatnetwork.org/",
+      "phone": "305-255-3482",
+      "email": "info@thecatnetwork.org",
+      "address_text": "PO Box 347228, Miami, FL 33234"
+    },
+    {
+      "name": "Operation Paw",
+      "website_url": "https://www.operationpaw.com/",
+      "phone": "305-793-1323",
+      "email": "info@operationpaw.com",
+      "address_text": "800 W 51st Pl, Hialeah, FL 33012"
+    },
+    {
+      "name": "Miami Animal Rescue",
+      "website_url": "https://miamianimalrescue.org/",
+      "phone": "305-773-6718",
+      "email": "miamianimalrescue@gmail.com",
+      "address_text": "PO Box 561254, Miami, FL 33256"
+    },
+    {
+      "name": "Friends of Miami Animals Foundation",
+      "website_url": "https://fomapets.org/",
+      "phone": null,
+      "email": "info@fomapets.org",
+      "address_text": "1111 Brickell Avenue, Suite 2200, Miami, FL 33131"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Miami",
+    "Miami Lost and Found Pets",
+    "Lost & Found Pets Miami Dade County",
+    "Lost/Found Pets Miami, Florida",
+    "Lost and Found Pets in Miami",
+    "Lost and Found Dogs of Miami",
+    "Miami Lost & Found Cats",
+    "Miami, FL - Lost & Found Pets"
+  ],
+  "social_groups": []
+}

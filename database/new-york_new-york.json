@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NY",
+    "province_slug": "new-york",
+    "city_name": "New York",
+    "city_slug": "new-york",
+    "canonical_path": "/united-states/new-york/new-york",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Animal Care Centers of NYC",
+      "website_url": "https://www.nycacc.org/",
+      "phone": "212-788-4000",
+      "email": "info@nycacc.org",
+      "address_text": "11 Park Place, Suite 805, New York, NY 10007"
+    },
+    {
+      "name": "ASPCA",
+      "website_url": "https://www.aspca.org/",
+      "phone": "212-876-7700",
+      "email": "publicinfo@aspca.org",
+      "address_text": "424 E 92nd St, New York, NY 10128"
+    },
+    {
+      "name": "Humane Society of New York",
+      "website_url": "http://www.humanesocietyny.org/",
+      "phone": "212-752-4842",
+      "email": "info@humanesocietyny.org",
+      "address_text": "306 East 59th Street, New York, NY 10022"
+    },
+    {
+      "name": "Bideawee",
+      "website_url": "https://www.bideawee.org/",
+      "phone": "866-262-8133",
+      "email": "info@bideawee.org",
+      "address_text": "410 East 38th Street, New York, NY 10016"
+    },
+    {
+      "name": "Animal Haven",
+      "website_url": "https://animalhaven.org/",
+      "phone": "212-274-8851",
+      "email": "info@animalhaven.org",
+      "address_text": "200 Centre Street, New York, NY 10013"
+    },
+    {
+      "name": "Best Friends Animal Society - New York",
+      "website_url": "https://bestfriends.org/new-york-city",
+      "phone": "347-762-3678",
+      "email": "contactnyc@bestfriends.org",
+      "address_text": "307 West Broadway, New York, NY 10013"
+    },
+    {
+      "name": "Mayor's Alliance for NYC's Animals",
+      "website_url": "https://www.animalalliancenyc.org/",
+      "phone": "212-252-2350",
+      "email": "info@animalalliancenyc.org",
+      "address_text": "244 5th Avenue, Suite R290, New York, NY 10001"
+    },
+    {
+      "name": "Muddy Paws Rescue",
+      "website_url": "https://www.muddypawsrescue.org/",
+      "phone": "646-598-7297",
+      "email": "info@muddypawsrescue.org",
+      "address_text": "821 9th Ave, New York, NY 10019"
+    },
+    {
+      "name": "Social Tees Animal Rescue",
+      "website_url": "https://www.socialteesnyc.org/",
+      "phone": null,
+      "email": "contact@socialteesnyc.org",
+      "address_text": "325 East 5th Street, New York, NY 10003"
+    },
+    {
+      "name": "Badass Animal Rescue",
+      "website_url": "https://badassanimalrescue.com/",
+      "phone": null,
+      "email": "info@badassbk.com",
+      "address_text": "419 3rd Ave, Brooklyn, NY 11215"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets NYC",
+    "Lost and Found Pets of Brooklyn, NY",
+    "Lost and Found Pets of Queens, NY",
+    "Lost and Found Pets of Staten Island, NY",
+    "Lost and Found Pets of The Bronx, NY",
+    "Manhattan Lost & Found Pets",
+    "NYC Lost and Found Cats",
+    "Lost and Found Pets of Long Island and NYC"
+  ],
+  "social_groups": []
+}

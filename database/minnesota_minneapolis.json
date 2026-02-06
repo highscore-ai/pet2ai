@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "MN",
+    "province_slug": "minnesota",
+    "city_name": "Minneapolis",
+    "city_slug": "minneapolis",
+    "canonical_path": "/united-states/minnesota/minneapolis",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Minneapolis Animal Care & Control",
+      "website_url": "https://www.minneapolismn.gov/government/departments/health/animal-care-control/",
+      "phone": "612-673-6222",
+      "email": "macc@minneapolismn.gov",
+      "address_text": "212 17th Ave N, Minneapolis, MN 55411"
+    },
+    {
+      "name": "Animal Humane Society",
+      "website_url": "https://www.animalhumanesociety.org/",
+      "phone": "952-435-7738",
+      "email": "info@animalhumanesociety.org",
+      "address_text": "845 Meadow Ln N, Golden Valley, MN 55422"
+    },
+    {
+      "name": "The Bond Between",
+      "website_url": "https://www.thebondbetween.org/",
+      "phone": "952-322-7643",
+      "email": "info@thebondbetween.org",
+      "address_text": "5959 Baker Rd, Suite 390, Minnetonka, MN 55345"
+    },
+    {
+      "name": "Twin Cities Pet Rescue",
+      "website_url": "https://www.twincitiespetrescue.org/",
+      "phone": "612-808-5484",
+      "email": "info@twincitiespetrescue.org",
+      "address_text": "PO Box 28243, St. Paul, MN 55128"
+    },
+    {
+      "name": "Feline Rescue, Inc.",
+      "website_url": "https://felinerescue.org/",
+      "phone": "651-642-5900",
+      "email": "info@felinerescue.org",
+      "address_text": "593 Fairview Ave N, St Paul, MN 55104"
+    },
+    {
+      "name": "Midwest Animal Rescue & Services",
+      "website_url": "https://www.midwestanimalrescue.org/",
+      "phone": "763-503-4990",
+      "email": "info@midwestanimalrescue.org",
+      "address_text": "PO Box 29463, Brooklyn Park, MN 55429"
+    },
+    {
+      "name": "Underdog Rescue, MN",
+      "website_url": "https://www.underdogrescuemn.com/",
+      "phone": "952-929-0777",
+      "email": "info@underdogrescuemn.com",
+      "address_text": "PO Box 16453, St. Louis Park, MN 55416"
+    },
+    {
+      "name": "A Rotta Love Plus",
+      "website_url": "https://www.arottalove.org/",
+      "phone": "612-354-3486",
+      "email": "info@arottalove.org",
+      "address_text": "PO Box 2125, Minneapolis, MN 55402"
+    },
+    {
+      "name": "Ruff Start Rescue",
+      "website_url": "https://ruffstartrescue.org/",
+      "phone": "763-355-3981",
+      "email": "info@ruffstartrescue.org",
+      "address_text": "12526 319th Ave, Princeton, MN 55371"
+    },
+    {
+      "name": "The Bitty Kitty Brigade",
+      "website_url": "https://bittykittybrigade.org/",
+      "phone": null,
+      "email": "info@bittykittybrigade.org",
+      "address_text": "PO Box 281, Maple Grove, MN 55369"
+    }
+  ],
+  "facebook_groups": [
+    "Lost Dogs Minnesota",
+    "Lost and Found Cats of Minnesota",
+    "Lost and Found Pets of Minnesota",
+    "Lost and Found Pets of the Twin Cities",
+    "South Minneapolis Lost and Found Pets",
+    "North Minneapolis Lost and Found Pets",
+    "Northeast Minneapolis Lost & Found Pets",
+    "Minneapolis Lost & Found Pets"
+  ],
+  "social_groups": []
+}

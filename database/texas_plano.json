@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Plano",
+    "city_slug": "plano",
+    "canonical_path": "/united-states/texas/plano",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Plano Animal Services",
+      "website_url": "https://www.plano.gov/226/Animal-Services",
+      "phone": "972-769-4360",
+      "email": "animalshelter@plano.gov",
+      "address_text": "4028 W Plano Pkwy, Plano, TX 75093"
+    },
+    {
+      "name": "Collin County Animal Services",
+      "website_url": "https://www.collincountytx.gov/animal_services",
+      "phone": "972-547-7292",
+      "email": "animalshelter@collincountytx.gov",
+      "address_text": "4750 Community Ave, McKinney, TX 75071"
+    },
+    {
+      "name": "SPCA of Texas",
+      "website_url": "https://spca.org",
+      "phone": "214-742-7722",
+      "email": "help@spca.org",
+      "address_text": "2400 Lone Star Dr, Dallas, TX 75212"
+    },
+    {
+      "name": "Operation Kindness",
+      "website_url": "https://www.operationkindness.org",
+      "phone": "972-418-7297",
+      "email": "ok@operationkindness.org",
+      "address_text": "3201 Earhart Dr, Carrollton, TX 75006"
+    },
+    {
+      "name": "Second Chance SPCA",
+      "website_url": "https://secondchancepetadoptions.org",
+      "phone": "972-424-0077",
+      "email": "info@secondchancepetadoptions.org",
+      "address_text": "1700 J Avenue, Plano, TX 75074"
+    },
+    {
+      "name": "Richardson Animal Shelter",
+      "website_url": "https://www.cor.net/departments/animal-services",
+      "phone": "972-744-4480",
+      "email": null,
+      "address_text": "1330 Columbia Dr, Richardson, TX 75081"
+    },
+    {
+      "name": "Rescue Row",
+      "website_url": "https://www.rescuerowinc.org",
+      "phone": null,
+      "email": "info@rescuerowinc.org",
+      "address_text": "PO Box 250414, Plano, TX 75025"
+    },
+    {
+      "name": "The Love Pit",
+      "website_url": "https://www.thelovepitrescue.org",
+      "phone": null,
+      "email": "info@thelovepitrescue.org",
+      "address_text": "10455 North Central Expressway, Suite 109-195, Dallas, TX 75231"
+    },
+    {
+      "name": "Legacy Humane Society",
+      "website_url": "https://legacyhumanesociety.org",
+      "phone": null,
+      "email": "contact@legacyhumanesociety.org",
+      "address_text": "PO Box 251642, Plano, TX 75025"
+    },
+    {
+      "name": "Frisco Humane Society",
+      "website_url": "https://friscohumanesociety.com",
+      "phone": "972-498-8980",
+      "email": "fhsinfo@friscohumanesociety.com",
+      "address_text": "PO Box 2655, Frisco, TX 75034"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Plano, TX",
+    "Plano TX Lost and Found Pets",
+    "Lost and Found Pets of Collin County",
+    "North Texas Lost and Found Pets",
+    "Lost & Found Pets of Richardson, TX",
+    "Lost and Found Pets of Frisco, TX",
+    "Lost and Found Pets of Allen, TX",
+    "DFW Lost and Found Pets"
+  ],
+  "social_groups": []
+}

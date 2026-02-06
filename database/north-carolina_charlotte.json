@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NC",
+    "province_slug": "north-carolina",
+    "city_name": "Charlotte",
+    "city_slug": "charlotte",
+    "canonical_path": "/united-states/north-carolina/charlotte",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Charlotte-Mecklenburg Animal Care & Control",
+      "website_url": "https://charlottenc.gov/Animalservices/",
+      "phone": "(704) 336-7600",
+      "email": "animals@cmpd.org",
+      "address_text": "8315 Byrum Dr, Charlotte, NC 28217"
+    },
+    {
+      "name": "Humane Society of Charlotte",
+      "website_url": "https://humanesocietyofcharlotte.org/",
+      "phone": "(704) 377-0534",
+      "email": "info@humanecharlotte.org",
+      "address_text": "1348 Parker Dr, Charlotte, NC 28208"
+    },
+    {
+      "name": "Greater Charlotte SPCA",
+      "website_url": "https://www.charmeckspca.org/",
+      "phone": "(704) 882-5721",
+      "email": "info@charlottespca.org",
+      "address_text": "PO Box 77491, Charlotte, NC 28271"
+    },
+    {
+      "name": "Catering to Cats & Dogs",
+      "website_url": "https://c2cnd.org/",
+      "phone": "(704) 879-1729",
+      "email": "info@c2cnd.org",
+      "address_text": "PO Box 43567, Charlotte, NC 28215"
+    },
+    {
+      "name": "North Meck Animal Rescue",
+      "website_url": "https://northmeckanimalrescue.org/",
+      "phone": null,
+      "email": "northmeckclt@gmail.com",
+      "address_text": "PO Box 1713, Concord, NC 28025"
+    },
+    {
+      "name": "Carolina P.A.W.S. (Pet Adoption & Welfare Society)",
+      "website_url": "https://www.carolinapaws.com/",
+      "phone": "(704) 916-9138",
+      "email": "adopt@carolinapaws.com",
+      "address_text": "PO Box 365, Waxhaw, NC 28173"
+    },
+    {
+      "name": "Animal Adoption League",
+      "website_url": "https://www.mynextpet.com/",
+      "phone": "(704) 535-3004",
+      "email": "mynextpet@yahoo.com",
+      "address_text": "PO Box 2453, Rock Hill, SC 29732"
+    },
+    {
+      "name": "South Charlotte Dog Rescue",
+      "website_url": "https://southcharlottedogrescue.com/",
+      "phone": "(877) 745-7237",
+      "email": "southcharlottedogrescue@gmail.com",
+      "address_text": "PO Box 77524, Charlotte, NC 28271"
+    },
+    {
+      "name": "Lucky Labs Rescue",
+      "website_url": "https://www.luckylabsrescue.com/",
+      "phone": "(704) 214-2765",
+      "email": "luckylabsrescue@gmail.com",
+      "address_text": "PO Box 49663, Charlotte, NC 28277"
+    },
+    {
+      "name": "Friends of Feral Felines",
+      "website_url": "https://friendsofferalfelines.org/",
+      "phone": null,
+      "email": "connect@friendsofferalfelines.org",
+      "address_text": "PO Box 473385, Charlotte, NC 28247"
+    }
+  ],
+  "facebook_groups": [
+    "Lost & Found Pets of Charlotte, NC",
+    "Lost and Found Pets of Mecklenburg County, NC",
+    "South Charlotte Lost and Found Pets",
+    "Lost/Found Dogs-Charlotte and surrounding areas",
+    "Lost and Found Pets - Gaston/Mecklenburg Counties",
+    "Lost and Found Pets - Matthews/Mint Hill/East Charlotte",
+    "Lost and Found Pets of Huntersville, Cornelius, Davidson and North Meck",
+    "Lost & Found Cats of Charlotte, NC"
+  ],
+  "social_groups": []
+}

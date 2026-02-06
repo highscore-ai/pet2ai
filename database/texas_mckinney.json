@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "McKinney",
+    "city_slug": "mckinney",
+    "canonical_path": "/united-states/texas/mckinney",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Collin County Animal Services",
+      "website_url": "https://www.collincountytx.gov/animal_services",
+      "phone": "972-547-7292",
+      "email": "animalshelter@collincountytx.gov",
+      "address_text": "4750 Community Ave, McKinney, TX 75071"
+    },
+    {
+      "name": "SPCA of Texas - Russell H. Perry Animal Care Center",
+      "website_url": "https://spca.org",
+      "phone": "214-742-7722",
+      "email": "spca@spca.org",
+      "address_text": "8411 Stacy Rd, McKinney, TX 75070"
+    },
+    {
+      "name": "Friends of McKinney Animal Shelters (FOMAS)",
+      "website_url": "https://fomas.org",
+      "phone": null,
+      "email": "info@fomas.org",
+      "address_text": "PO Box 2891, McKinney, TX 75070"
+    },
+    {
+      "name": "Operation Kindness",
+      "website_url": "https://www.operationkindness.org",
+      "phone": "972-418-7297",
+      "email": "ok@operationkindness.org",
+      "address_text": "3201 Earhart Drive, Carrollton, TX 75006"
+    },
+    {
+      "name": "Texas CARES",
+      "website_url": "https://www.texascares.org",
+      "phone": "972-633-2287",
+      "email": "info@texascares.org",
+      "address_text": "PO Box 860822, Plano, TX 75086"
+    },
+    {
+      "name": "Cat Matchers",
+      "website_url": "https://catmatchers.org",
+      "phone": "972-458-4877",
+      "email": "info@catmatchers.org",
+      "address_text": "PO Box 262571, Plano, TX 75026"
+    },
+    {
+      "name": "Legacy Boxer Rescue",
+      "website_url": "https://savetheboxers.com",
+      "phone": null,
+      "email": "info@savetheboxers.com",
+      "address_text": "PO Box 832167, Richardson, TX 75083"
+    },
+    {
+      "name": "DFW Rescue Me",
+      "website_url": "https://www.dfwrescueme.org",
+      "phone": null,
+      "email": "info@dfwrescueme.org",
+      "address_text": "PO Box 12333, Dallas, TX 75225"
+    },
+    {
+      "name": "Humane Society of North Texas",
+      "website_url": "https://hsnt.org",
+      "phone": "817-332-4768",
+      "email": "communications@hsnt.org",
+      "address_text": "1840 E Lancaster Ave, Fort Worth, TX 76103"
+    },
+    {
+      "name": "Second Chance SPCA",
+      "website_url": "https://scspca.org",
+      "phone": "972-424-0077",
+      "email": "info@scspca.org",
+      "address_text": "1700 J Ave, Plano, TX 75074"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets McKinney Texas",
+    "Lost & Found Pets of McKinney, TX",
+    "McKinney, TX - Lost Dogs, Cats & Pets",
+    "Lost and Found Pets of Collin County, Texas",
+    "Lost and Found Pets of Allen/McKinney/Frisco TX",
+    "McKinney Community Pets - Lost and Found",
+    "Lost and Found Pets of North Texas",
+    "DFW Lost and Found Pets"
+  ],
+  "social_groups": []
+}

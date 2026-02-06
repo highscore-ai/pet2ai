@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Riverside",
+    "city_slug": "riverside",
+    "canonical_path": "/united-states/california/riverside",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Riverside County Department of Animal Services",
+      "website_url": "https://rcdas.org",
+      "phone": "951-358-7387",
+      "email": "shelterinfo@rivco.org",
+      "address_text": "6851 Van Buren Blvd, Riverside, CA 92503"
+    },
+    {
+      "name": "Mary S. Roberts Pet Adoption Center",
+      "website_url": "https://petsadoption.org",
+      "phone": "951-688-4340",
+      "email": "info@petsadoption.org",
+      "address_text": "6165 Industrial Ave, Riverside, CA 92504"
+    },
+    {
+      "name": "Room 8 Memorial Cat Foundation",
+      "website_url": "https://room8cats.org",
+      "phone": "951-681-9609",
+      "email": "room8memorialcat@gmail.com",
+      "address_text": "11116 Magnolia Ave, Riverside, CA 92505"
+    },
+    {
+      "name": "Forgotten Animals of Riverside",
+      "website_url": "https://forgottenanimalsofriverside.com",
+      "phone": "951-346-6011",
+      "email": "info@forgottenanimalsofriverside.com",
+      "address_text": "2900 Adams St, Ste A-25, Riverside, CA 92504"
+    },
+    {
+      "name": "Foster Army Animal Rescue",
+      "website_url": "https://fosterarmy.org",
+      "phone": "951-222-2104",
+      "email": "info@fosterarmy.org",
+      "address_text": "7300 Magnolia Ave, Riverside, CA 92504"
+    },
+    {
+      "name": "Ramona Humane Society",
+      "website_url": "https://ramonahumanesociety.org",
+      "phone": "951-654-8002",
+      "email": "ramonahumanesociety@gmail.com",
+      "address_text": "690 Humane Way, San Jacinto, CA 92582"
+    },
+    {
+      "name": "Animal Friends of the Valleys",
+      "website_url": "https://animalfriendsofthevalleys.com",
+      "phone": "951-674-0618",
+      "email": "info@animalfriendsofthevalleys.com",
+      "address_text": "33751 Mission Trail, Wildomar, CA 92595"
+    },
+    {
+      "name": "The Living Free Animal Sanctuary",
+      "website_url": "https://living-free.org",
+      "phone": "951-659-4687",
+      "email": "info@living-free.org",
+      "address_text": "54250 Keen Camp Rd, Mountain Center, CA 92561"
+    },
+    {
+      "name": "Retrievers and Friends of Southern California",
+      "website_url": "http://retrieversandfriends.com",
+      "phone": "951-696-2428",
+      "email": "info@retrieversandfriends.com",
+      "address_text": "28450 Shady Tree Ln, Temecula, CA 92590"
+    },
+    {
+      "name": "Rescue and Rehome",
+      "website_url": "https://rescueandrehome.org",
+      "phone": "951-244-3215",
+      "email": null,
+      "address_text": "PO Box 715, Quail Valley, CA 92587"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Riverside, CA",
+    "Riverside, CA - Lost & Found Pets",
+    "Lost & Found Pets Riverside County",
+    "Lost and Found Pets - Inland Empire",
+    "HELP! LOST AND FOUND PETS IN RIVERSIDE COUNTY",
+    "Moreno Valley & Riverside Lost & Found Pets",
+    "Inland Empire Lost and Found Pets",
+    "Missing & Found Pets of Inland Empire"
+  ],
+  "social_groups": []
+}

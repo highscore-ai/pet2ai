@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "AZ",
+    "province_slug": "arizona",
+    "city_name": "Gilbert",
+    "city_slug": "gilbert",
+    "canonical_path": "/united-states/arizona/gilbert",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Maricopa County Animal Care and Control",
+      "website_url": "https://www.maricopa.gov/pets",
+      "phone": "602-506-7387",
+      "email": "animalcare@maricopa.gov",
+      "address_text": "2630 W 8th St, Mesa, AZ 85201"
+    },
+    {
+      "name": "Arizona Humane Society",
+      "website_url": "https://www.azhumane.org",
+      "phone": "602-997-7585",
+      "email": null,
+      "address_text": "1521 W Dobbins Rd, Phoenix, AZ 85041"
+    },
+    {
+      "name": "Friends for Life Animal Rescue",
+      "website_url": "https://azfriends.org",
+      "phone": "480-497-8296",
+      "email": "info@azfriends.org",
+      "address_text": "952 W Melody Ave, Gilbert, AZ 85233"
+    },
+    {
+      "name": "Arizona Animal Welfare League & SPCA",
+      "website_url": "https://aawl.org",
+      "phone": "602-273-6852",
+      "email": null,
+      "address_text": "25 N 40th St, Phoenix, AZ 85034"
+    },
+    {
+      "name": "Lost Our Home Pet Rescue",
+      "website_url": "https://www.lostourhome.org",
+      "phone": "602-445-7387",
+      "email": "info@lostourhome.org",
+      "address_text": "2323 S Hardy Dr, Tempe, AZ 85282"
+    },
+    {
+      "name": "Follow Your Heart Animal Rescue",
+      "website_url": "https://followyourheartanimalrescue.org",
+      "phone": "480-813-1000",
+      "email": "followyourheartfoundation@gmail.com",
+      "address_text": "1464 S Mesa Dr, Mesa, AZ 85210"
+    },
+    {
+      "name": "Heidi’s Village",
+      "website_url": "https://heidisvillage.org",
+      "phone": "602-241-4640",
+      "email": "info@heidisvillage.org",
+      "address_text": "3001 E Washington St, Phoenix, AZ 85034"
+    },
+    {
+      "name": "Lucky Dog Rescue",
+      "website_url": "https://www.luckydogrescue.org",
+      "phone": "480-704-4628",
+      "email": "info@luckydogrescue.org",
+      "address_text": "PO Box 1256, Scottsdale, AZ 85252"
+    },
+    {
+      "name": "Arizona Cattle Dog Rescue",
+      "website_url": "https://arizonacattledogrescue.org",
+      "phone": null,
+      "email": "info@arizonacattledogrescue.org",
+      "address_text": "PO Box 5410, Sun City West, AZ 85376"
+    },
+    {
+      "name": "Desert Cat Rescue & Sanctuary of Arizona",
+      "website_url": "https://desertcatrescue.org",
+      "phone": null,
+      "email": "desertcatrescue@outlook.com",
+      "address_text": "PO Box 1133, Gilbert, AZ 85299"
+    }
+  ],
+  "facebook_groups": [
+    "Gilbert AZ Lost and Found Pets",
+    "Lost and Found Pets of Gilbert, AZ",
+    "Lost & Found Pets of Chandler/Gilbert/Mesa/Tempe",
+    "Lost and Found Pets - East Valley AZ",
+    "Lost Dogs Arizona",
+    "Lost and Found Pets of Maricopa County",
+    "Straydar - Lost and Found Pets of Arizona",
+    "AZ Lost & Found Pets"
+  ],
+  "social_groups": []
+}

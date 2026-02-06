@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Denton",
+    "city_slug": "denton",
+    "canonical_path": "/united-states/texas/denton",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "City of Denton Animal Services",
+      "website_url": "https://www.cityofdenton.com/348/Animal-Services",
+      "phone": "(940) 349-7594",
+      "email": "animalservices@cityofdenton.com",
+      "address_text": "3717 N Elm St, Denton, TX 76207"
+    },
+    {
+      "name": "Denton County Sheriff's Office Animal Control",
+      "website_url": "https://www.dentoncounty.gov/305/Sheriffs-Office",
+      "phone": "(940) 349-1600",
+      "email": null,
+      "address_text": "127 N Woodrow Ln, Denton, TX 76205"
+    },
+    {
+      "name": "Denton Animal Support Foundation (DASF)",
+      "website_url": "https://www.dentonasf.com",
+      "phone": "(940) 266-1442",
+      "email": "info@dentonasf.com",
+      "address_text": "704 N Bell Ave, Denton, TX 76201"
+    },
+    {
+      "name": "Humane Society of North Texas",
+      "website_url": "https://www.hsnt.org",
+      "phone": "(817) 332-4768",
+      "email": "info@hsnt.org",
+      "address_text": "1840 E Lancaster Ave, Fort Worth, TX 76103"
+    },
+    {
+      "name": "SPCA of Texas",
+      "website_url": "https://spca.org",
+      "phone": "(214) 742-7722",
+      "email": "spca@spca.org",
+      "address_text": "2400 Lone Star Dr, Dallas, TX 75212"
+    },
+    {
+      "name": "Operation Kindness",
+      "website_url": "https://www.operationkindness.org",
+      "phone": "(972) 418-7297",
+      "email": "ok@operationkindness.org",
+      "address_text": "3201 Earhart Dr, Carrollton, TX 75006"
+    },
+    {
+      "name": "Apollo Support & Rescue",
+      "website_url": "https://apollosupportandrescue.org",
+      "phone": "(817) 658-9738",
+      "email": "asradoptioninquiry@gmail.com",
+      "address_text": "1170 Dove Hill Rd, Justin, TX 76247"
+    },
+    {
+      "name": "Texas CARES",
+      "website_url": "https://www.texascares.org",
+      "phone": "(972) 633-2273",
+      "email": "texascares@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Allie's Haven Animal Rescue",
+      "website_url": "https://allieshaven.org",
+      "phone": null,
+      "email": "allieshaven@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Ardent Animal Rescue",
+      "website_url": "https://www.ardentanimalrescue.org",
+      "phone": null,
+      "email": "ardentanimalrescue@gmail.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Denton County, TX",
+    "Lost and Found Pets - Denton, TX",
+    "Denton, TX - Lost & Found Pets",
+    "Denton TX Lost and Found Animals",
+    "Corinth, Lake Dallas, Hickory Creek, Shady Shores, Denton TX Lost and Found Pets",
+    "Denton County Lost and Found Pets",
+    "Lost & Found Pets of North Texas",
+    "DFW Lost and Found Pets"
+  ],
+  "social_groups": []
+}

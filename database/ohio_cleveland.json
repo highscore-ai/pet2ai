@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "OH",
+    "province_slug": "ohio",
+    "city_name": "Cleveland",
+    "city_slug": "cleveland",
+    "canonical_path": "/united-states/ohio/cleveland",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Cleveland Animal Care and Control (City Dogs Cleveland)",
+      "website_url": "https://www.clevelandohio.gov/city-dogs-cleveland",
+      "phone": "216-664-3069",
+      "email": "citydogs@clevelandohio.gov",
+      "address_text": "9203 Detroit Ave, Cleveland, OH 44102"
+    },
+    {
+      "name": "Cuyahoga County Animal Shelter",
+      "website_url": "https://www.cuyahogadogs.com",
+      "phone": "216-525-7877",
+      "email": null,
+      "address_text": "9500 Sweet Valley Dr, Valley View, OH 44125"
+    },
+    {
+      "name": "Cleveland Animal Protective League",
+      "website_url": "https://clevelandapl.org",
+      "phone": "216-771-4616",
+      "email": "contact@clevelandapl.org",
+      "address_text": "1729 Willey Ave, Cleveland, OH 44113"
+    },
+    {
+      "name": "Northeast Ohio SPCA",
+      "website_url": "https://northeastohiospca.org",
+      "phone": "216-351-7387",
+      "email": "neospca@northeastohiospca.org",
+      "address_text": "9555 Brookpark Rd, Parma, OH 44129"
+    },
+    {
+      "name": "Berea Animal Rescue Fund (ARF)",
+      "website_url": "https://www.bereaanimalrescue.com",
+      "phone": "440-234-2034",
+      "email": "info@bereaanimalrescue.com",
+      "address_text": "10015 E River Rd, Columbia Station, OH 44028"
+    },
+    {
+      "name": "Secondhand Mutts",
+      "website_url": "https://secondhandmutts.org",
+      "phone": "216-661-9033",
+      "email": "respectthemutts@secondhandmutts.org",
+      "address_text": "2603 Scranton Rd, Cleveland, OH 44113"
+    },
+    {
+      "name": "Valley Save-a-Pet",
+      "website_url": "https://valleysaveapet.org",
+      "phone": "440-232-2287",
+      "email": "vsap@valleysaveapet.org",
+      "address_text": "715 Broadway Ave, Bedford, OH 44146"
+    },
+    {
+      "name": "Tails from the City",
+      "website_url": "https://tailsfromthecitycleveland.org",
+      "phone": null,
+      "email": "tailsfromthecitycleveland@gmail.com",
+      "address_text": "2124 West 82nd St, Cleveland, OH 44102"
+    },
+    {
+      "name": "The Sanctuary for Senior Dogs",
+      "website_url": "http://www.sanctuaryforseniordogs.org",
+      "phone": "216-485-9233",
+      "email": "info@sanctuaryforseniordogs.org",
+      "address_text": "4860 Van Epps Rd, Cleveland, OH 44131"
+    },
+    {
+      "name": "Mutts in a Rut Rescue",
+      "website_url": "https://www.muttsinarutrescue.com",
+      "phone": "216-244-7774",
+      "email": "info@muttsinarutrescue.com",
+      "address_text": "P.O. Box 252, Northfield, OH 44067"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Cleveland, Ohio",
+    "Lost and Found Pets of Cuyahoga County",
+    "Cleveland OH - Lost Dogs, Cats & Pets",
+    "West Side Cleveland Lost and Found Pets",
+    "East Side Cleveland Lost and Found Pets",
+    "Lost and Found Pets - Northeast Ohio",
+    "The Real Lost and Found Pets of Cleveland"
+  ],
+  "social_groups": []
+}

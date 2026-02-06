@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "FL",
+    "province_slug": "florida",
+    "city_name": "Miramar",
+    "city_slug": "miramar",
+    "canonical_path": "/united-states/florida/miramar",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Broward County Animal Care",
+      "website_url": "https://www.broward.org/Animal",
+      "phone": "954-359-1313",
+      "email": "animalcare@broward.org",
+      "address_text": "2400 SW 42nd St, Fort Lauderdale, FL 33312"
+    },
+    {
+      "name": "Miramar Police Department - Animal Control",
+      "website_url": "https://www.miramarpd.org/197/Animal-Control",
+      "phone": "954-602-4000",
+      "email": null,
+      "address_text": "11765 City Hall Promenade, Miramar, FL 33025"
+    },
+    {
+      "name": "Humane Society of Broward County",
+      "website_url": "https://humanebroward.com",
+      "phone": "954-989-3977",
+      "email": "info@hsbroward.com",
+      "address_text": "2070 Griffin Rd, Fort Lauderdale, FL 33312"
+    },
+    {
+      "name": "Pooches in Pines",
+      "website_url": "https://www.poochesinpines.com",
+      "phone": "954-431-2200",
+      "email": "poochesinpines@gmail.com",
+      "address_text": "9500 Pines Blvd, Pembroke Pines, FL 33024"
+    },
+    {
+      "name": "Abandoned Pet Rescue",
+      "website_url": "https://abandonedpetrescue.org",
+      "phone": "954-728-9010",
+      "email": "info@apr.2dogs.org",
+      "address_text": "1137 NE 9th Ave, Fort Lauderdale, FL 33304"
+    },
+    {
+      "name": "Good Karma Pet Rescue",
+      "website_url": "https://www.goodkarmapetrescue.org",
+      "phone": "754-200-1738",
+      "email": "info@goodkarmapetrescue.org",
+      "address_text": "3601 W Commercial Blvd, Fort Lauderdale, FL 33309"
+    },
+    {
+      "name": "Saving Grace and Her Furry Friends",
+      "website_url": "https://www.savinggracefl.org",
+      "phone": "954-662-3866",
+      "email": "info@savinggracefl.org",
+      "address_text": "PO Box 292153, Davie, FL 33329"
+    },
+    {
+      "name": "Grateful Paws Dog & Cat Rescue",
+      "website_url": "https://www.gratefulpaws.org",
+      "phone": "954-462-8840",
+      "email": "info@gratefulpaws.org",
+      "address_text": "PO Box 243, Fort Lauderdale, FL 33302"
+    },
+    {
+      "name": "Cat's Exclusive, Inc.",
+      "website_url": "https://www.catsexclusive.org",
+      "phone": "954-975-8349",
+      "email": "info@catsexclusive.org",
+      "address_text": "6350 W Atlantic Blvd, Margate, FL 33063"
+    },
+    {
+      "name": "Animal Aid Inc.",
+      "website_url": "https://www.animal-aid.com",
+      "phone": "754-223-5378",
+      "email": "info@animal-aid.com",
+      "address_text": "571 NE 44th St, Oakland Park, FL 33334"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Miramar Florida",
+    "Lost & Found Pets of Miramar & Pembroke Pines, FL",
+    "LOST AND FOUND PETS OF BROWARD COUNTY",
+    "Lost and Found Dogs of Broward County",
+    "Lost and Found Cats of Broward County",
+    "Broward County, FL - Lost & Found Pets",
+    "South Florida Lost and Found Pets",
+    "Missing Pets of Broward County"
+  ],
+  "social_groups": []
+}

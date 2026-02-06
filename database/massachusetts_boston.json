@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "MA",
+    "province_slug": "massachusetts",
+    "city_name": "Boston",
+    "city_slug": "boston",
+    "canonical_path": "/united-states/massachusetts/boston",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Boston Animal Care and Control",
+      "website_url": "https://www.boston.gov/departments/animal-care-and-control",
+      "phone": "617-635-5348",
+      "email": "animals@boston.gov",
+      "address_text": "26 Mahler Rd, Roslindale, MA 02131"
+    },
+    {
+      "name": "Animal Rescue League of Boston",
+      "website_url": "https://www.arlboston.org",
+      "phone": "617-426-9170",
+      "email": "info@arlboston.org",
+      "address_text": "10 Chandler St, Boston, MA 02116"
+    },
+    {
+      "name": "MSPCA-Angell",
+      "website_url": "https://www.mspca.org",
+      "phone": "617-522-7400",
+      "email": null,
+      "address_text": "350 S Huntington Ave, Boston, MA 02130"
+    },
+    {
+      "name": "Missing Dogs Massachusetts",
+      "website_url": "https://www.missingdogsmass.com",
+      "phone": null,
+      "email": "info@missingdogsmass.com",
+      "address_text": "P.O. Box 44, North Reading, MA 01864"
+    },
+    {
+      "name": "Gifford Cat Shelter",
+      "website_url": "https://www.giffordcatshelter.org",
+      "phone": "617-787-8872",
+      "email": "info@giffordcatshelter.org",
+      "address_text": "30 Undine Rd, Brighton, MA 02135"
+    },
+    {
+      "name": "Broken Tail Rescue",
+      "website_url": "https://www.brokentailrescue.org",
+      "phone": null,
+      "email": "info@brokentailrescue.org",
+      "address_text": "P.O. Box 230883, Boston, MA 02123"
+    },
+    {
+      "name": "Charles River Alley Cats",
+      "website_url": "https://www.charlesriveralleycats.org",
+      "phone": null,
+      "email": "info@charlesriveralleycats.org",
+      "address_text": "P.O. Box 390632, Cambridge, MA 02139"
+    },
+    {
+      "name": "Northeast Animal Shelter",
+      "website_url": "https://www.northeastanimalshelter.org",
+      "phone": "978-745-9888",
+      "email": null,
+      "address_text": "347 Highland Ave, Salem, MA 01970"
+    },
+    {
+      "name": "Quincy Animal Shelter",
+      "website_url": "https://www.quincyanimalshelter.org",
+      "phone": "617-376-1349",
+      "email": "info@quincyanimalshelter.org",
+      "address_text": "440R East Squantum St, Quincy, MA 02171"
+    },
+    {
+      "name": "Buddy Dog Humane Society",
+      "website_url": "https://www.buddydoghs.com",
+      "phone": "978-443-6990",
+      "email": "info@buddydoghs.com",
+      "address_text": "151 Boston Post Rd, Sudbury, MA 01776"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Boston, MA",
+    "Missing Dogs Massachusetts",
+    "Lost and Found Pets of Massachusetts",
+    "Boston - Lost Dogs, Cats & Pets",
+    "Lost & Found Pets of Greater Boston",
+    "Lost and Found Cats of Massachusetts",
+    "Lost and Found Dogs of Massachusetts",
+    "Massachusetts Lost Pets"
+  ],
+  "social_groups": []
+}

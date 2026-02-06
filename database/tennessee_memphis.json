@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TN",
+    "province_slug": "tennessee",
+    "city_name": "Memphis",
+    "city_slug": "memphis",
+    "canonical_path": "/united-states/tennessee/memphis",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Memphis Animal Services",
+      "website_url": "https://www.memphisanimalservices.com",
+      "phone": "901-636-1416",
+      "email": "mas@memphistn.gov",
+      "address_text": "2350 Appling City Cove, Memphis, TN 38133"
+    },
+    {
+      "name": "Humane Society of Memphis & Shelby County",
+      "website_url": "https://memphishumane.org",
+      "phone": "901-937-3900",
+      "email": "info@memphishumane.org",
+      "address_text": "935 Farm Rd, Memphis, TN 38134"
+    },
+    {
+      "name": "Collierville Animal Services",
+      "website_url": "https://www.colliervilletn.gov/government/departments/animal-services",
+      "phone": "901-457-2670",
+      "email": "casinfo@colliervilletn.gov",
+      "address_text": "559 E Winchester Blvd, Collierville, TN 38017"
+    },
+    {
+      "name": "Bartlett Animal Shelter",
+      "website_url": "https://www.bartletttn.gov/220/Animal-Shelter",
+      "phone": "901-385-6484",
+      "email": "animal.shelter@bartletttn.gov",
+      "address_text": "5220 Shelter Run Lane, Bartlett, TN 38135"
+    },
+    {
+      "name": "Germantown Animal Shelter",
+      "website_url": "https://www.germantown-tn.gov/government/city-departments/animal-shelter",
+      "phone": "901-757-7358",
+      "email": "animalcontrol@germantown-tn.gov",
+      "address_text": "7700 Southern Ave, Germantown, TN 38138"
+    },
+    {
+      "name": "Sunny Meadows Safe Haven for Pets",
+      "website_url": "https://www.sunnymeadows.org",
+      "phone": "901-363-7233",
+      "email": "sunnymeadows@hotmail.com",
+      "address_text": "4066 New Getwell Rd, Memphis, TN 38118"
+    },
+    {
+      "name": "House of Mews",
+      "website_url": "https://www.houseofmews.org",
+      "phone": "901-272-3777",
+      "email": "contact@houseofmews.org",
+      "address_text": "1974 Madison Ave, Memphis, TN 38104"
+    },
+    {
+      "name": "Streetdog Foundation",
+      "website_url": "https://www.streetdogfoundation.com",
+      "phone": null,
+      "email": "streetdogfoundation@gmail.com",
+      "address_text": "PO Box 11501, Memphis, TN 38111"
+    },
+    {
+      "name": "Mending Hearts Rescue",
+      "website_url": "https://www.mendingheartsrescue.org",
+      "phone": null,
+      "email": "info@mendingheartsrescue.org",
+      "address_text": null
+    },
+    {
+      "name": "Real Good Dog Rescue",
+      "website_url": "https://www.realgooddogrescue.com",
+      "phone": null,
+      "email": "realgooddogrescue@gmail.com",
+      "address_text": "PO Box 38243, Memphis, TN 38183"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Memphis, TN",
+    "Memphis & Shelby County Lost and Found Pets",
+    "Lost/Found Pets of Shelby County, TN",
+    "Missing Pets of Memphis TN and surrounding areas",
+    "Mid-South Lost and Found Pets",
+    "Lost and Found Pets Germantown/Collierville/Memphis TN",
+    "Bartlett TN Lost and Found Pets",
+    "Lost and Found Pets of Cordova, TN"
+  ],
+  "social_groups": []
+}

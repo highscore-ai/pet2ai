@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "WA",
+    "province_slug": "wales",
+    "city_name": "Cardiff",
+    "city_slug": "cardiff",
+    "canonical_path": "/united-kingdom/wales/cardiff",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "Cardiff Dogs Home",
+      "website_url": "https://www.cardiffdogshome.info/",
+      "phone": "+44 29 2071 1243",
+      "email": "cardiffdogshome@cardiff.gov.uk",
+      "address_text": "Westpoint Industrial Estate, Penarth Road, Cardiff, CF11 8JQ"
+    },
+    {
+      "name": "RSPCA Cardiff & District Branch",
+      "website_url": "https://www.rspca-cardiff.org.uk/",
+      "phone": "+44 29 2045 3350",
+      "email": "info@rspca-cardiff.org.uk",
+      "address_text": "110-112 Albany Road, Cardiff, CF24 3RU"
+    },
+    {
+      "name": "Cats Protection - Cardiff & District Branch",
+      "website_url": "https://www.cats.org.uk/cardiff",
+      "phone": "+44 29 2063 9034",
+      "email": "enquiries@cardiff.cats.org.uk",
+      "address_text": "PO Box 404, Cardiff, CF11 1AY"
+    },
+    {
+      "name": "Hope Rescue",
+      "website_url": "https://www.hoperescue.org.uk/",
+      "phone": "+44 1443 224168",
+      "email": "enquiries@hoperescue.org.uk",
+      "address_text": "Cynellan Lodge, Llanharan, Pontyclun, CF72 9NH"
+    },
+    {
+      "name": "Dogs Trust Bridgend",
+      "website_url": "https://www.dogstrust.org.uk/rehoming/our-centres/bridgend",
+      "phone": "+44 1656 725 222",
+      "email": "bridgend@dogstrust.org.uk",
+      "address_text": "Court Colman, Pen-y-fai, Bridgend, CF31 4NG"
+    },
+    {
+      "name": "Friends of Cardiff Dogs Home",
+      "website_url": "https://www.friendsofcardiffdogshome.org.uk/",
+      "phone": "+44 29 2071 1243",
+      "email": "info@friendsofcardiffdogshome.org.uk",
+      "address_text": "Westpoint Industrial Estate, Penarth Road, Cardiff, CF11 8JQ"
+    },
+    {
+      "name": "Blue Cross Newport Rehoming and Advice Unit",
+      "website_url": "https://www.bluecross.org.uk/wales-newport-rehoming-and-advice-unit",
+      "phone": "+44 300 777 1590",
+      "email": "newport@bluecross.org.uk",
+      "address_text": "Willows Road, Newport, NP19 0SR"
+    },
+    {
+      "name": "Greyhound Rescue Wales",
+      "website_url": "https://greyhoundrescuewales.co.uk/",
+      "phone": "+44 300 012 3999",
+      "email": "info@greyhoundrescuewales.co.uk",
+      "address_text": "Hillcrest, Bryncethin Road, Garnant, Ammanford, SA18 1YS"
+    },
+    {
+      "name": "Cardiff Cat Rescue",
+      "website_url": "https://www.cardiffcatrescue.com/",
+      "phone": "+44 7912 602325",
+      "email": "cardiffcatrescue@gmail.com",
+      "address_text": "10 Crystal Glen, Cardiff, CF14 5QJ"
+    },
+    {
+      "name": "All Creatures Great and Small Animal Sanctuary",
+      "website_url": "https://www.allcreaturesgreatandsmall.org.uk/",
+      "phone": "+44 1633 866144",
+      "email": "info@allcreaturesgreatandsmall.org.uk",
+      "address_text": "Church Farm, Llanfrechfa, Cwmbran, NP44 8AD"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets in Cardiff and Surrounding Areas",
+    "Cardiff & South Wales Lost & Found Pets",
+    "Lost and Found Cats Cardiff",
+    "Missing Dogs Cardiff & South Wales",
+    "Cardiff Missing & Found Pets",
+    "Cardiff Lost & Found Pets",
+    "Lost & Found Pets - Cardiff",
+    "Found and Lost Pets Cardiff"
+  ],
+  "social_groups": []
+}

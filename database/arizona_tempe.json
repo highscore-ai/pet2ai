@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "AZ",
+    "province_slug": "arizona",
+    "city_name": "Tempe",
+    "city_slug": "tempe",
+    "canonical_path": "/united-states/arizona/tempe",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Maricopa County Animal Care and Control",
+      "website_url": "https://www.maricopa.gov/226/Animal-Care-Control",
+      "phone": "602-506-7387",
+      "email": "animalshelter@maricopa.gov",
+      "address_text": "2500 S 27th Ave, Phoenix, AZ 85009"
+    },
+    {
+      "name": "Arizona Humane Society",
+      "website_url": "https://www.azhumane.org",
+      "phone": "602-997-7585",
+      "email": "info@azhumane.org",
+      "address_text": "5501 S. 15th St, Phoenix, AZ 85040"
+    },
+    {
+      "name": "Lost Our Home Pet Rescue",
+      "website_url": "https://www.lostourhome.org",
+      "phone": "602-445-7387",
+      "email": "info@lostourhome.org",
+      "address_text": "2323 S Hardy Dr, Tempe, AZ 85282"
+    },
+    {
+      "name": "Arizona Animal Welfare League & SPCA",
+      "website_url": "https://aawl.org",
+      "phone": "602-273-6852",
+      "email": "info@aawl.org",
+      "address_text": "25 N 40th St, Phoenix, AZ 85034"
+    },
+    {
+      "name": "Underdog Animal Rescue and Rehab",
+      "website_url": "https://underdogaz.com",
+      "phone": "480-553-9311",
+      "email": "info@underdogaz.com",
+      "address_text": "4815 S. Rural Road, Suite 101, Tempe, AZ 85282"
+    },
+    {
+      "name": "Lost Dogs Arizona",
+      "website_url": "https://lostdogsarizona.org",
+      "phone": null,
+      "email": "info@lostdogsarizona.org",
+      "address_text": null
+    },
+    {
+      "name": "HALO Animal Rescue",
+      "website_url": "https://www.halorescue.org",
+      "phone": "602-971-9222",
+      "email": "info@halorescue.org",
+      "address_text": "3227 E Bell Rd, Suite 151, Phoenix, AZ 85032"
+    },
+    {
+      "name": "Follow Your Heart Animal Rescue",
+      "website_url": "https://followyourheartanimalrescue.org",
+      "phone": "480-800-0933",
+      "email": "followyourheartanimalrescue@gmail.com",
+      "address_text": "443 N 48th St, Ste 101, Mesa, AZ 85205"
+    },
+    {
+      "name": "Friends for Life Animal Rescue",
+      "website_url": "https://azfriends.org",
+      "phone": "480-497-8296",
+      "email": "info@azfriends.org",
+      "address_text": "952 W Melody Ave, Gilbert, AZ 85233"
+    },
+    {
+      "name": "Arizona Small Dog Rescue",
+      "website_url": "https://azsmalldog.org",
+      "phone": "602-944-2440",
+      "email": "info@azsmalldog.org",
+      "address_text": "1102 W Hatcher Rd, Phoenix, AZ 85021"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Tempe, AZ",
+    "Lost Dogs Arizona",
+    "Lost and Found Pets of the East Valley (Mesa, Tempe, Chandler, Gilbert)",
+    "Maricopa County Lost & Found Pets",
+    "Lost/Found/Sightings - Pets in Maricopa County",
+    "Tempe Lost and Found Pets",
+    "East Valley Lost and Found Pets"
+  ],
+  "social_groups": []
+}

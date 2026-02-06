@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "San Antonio",
+    "city_slug": "san-antonio",
+    "canonical_path": "/united-states/texas/san-antonio",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "San Antonio Animal Care Services",
+      "website_url": "https://www.sa.gov/Directory/Departments/ACS",
+      "phone": "210-207-4738",
+      "email": "acscustomerservice@sanantonio.gov",
+      "address_text": "4710 TX-151, San Antonio, TX 78227"
+    },
+    {
+      "name": "San Antonio Humane Society",
+      "website_url": "https://sahumane.org/",
+      "phone": "210-226-7461",
+      "email": "info@sahumane.org",
+      "address_text": "4804 Fredericksburg Rd, San Antonio, TX 78229"
+    },
+    {
+      "name": "Animal Defense League of Texas",
+      "website_url": "https://adltexas.org/",
+      "phone": "210-655-1481",
+      "email": "info@adltexas.org",
+      "address_text": "11300 Nacogdoches Rd, San Antonio, TX 78217"
+    },
+    {
+      "name": "San Antonio Pets Alive!",
+      "website_url": "https://www.sanantoniopetsalive.org/",
+      "phone": "210-370-7612",
+      "email": "info@sanantoniopetsalive.org",
+      "address_text": "4710 TX-151, San Antonio, TX 78227"
+    },
+    {
+      "name": "SNIPSA",
+      "website_url": "https://snipsa.org/",
+      "phone": "210-237-9400",
+      "email": "snipsainfo@gmail.com",
+      "address_text": "P.O. Box 6039, San Antonio, TX 78209"
+    },
+    {
+      "name": "God's Dogs Rescue",
+      "website_url": "https://godsdogsrescue.org/",
+      "phone": "210-602-5353",
+      "email": "info@godsdogsrescue.org",
+      "address_text": "11822 TX-16, Von Ormy, TX 78073"
+    },
+    {
+      "name": "San Antonio Feral Cat Coalition",
+      "website_url": "https://sanantonioferalcats.org/",
+      "phone": "210-877-9067",
+      "email": "info@sanantonioferalcats.org",
+      "address_text": null
+    },
+    {
+      "name": "Helotes Humane Society",
+      "website_url": "https://hhsanimals.org/",
+      "phone": "210-422-6242",
+      "email": "info@hhsanimals.org",
+      "address_text": "10671 Shaenfield Rd, San Antonio, TX 78254"
+    },
+    {
+      "name": "Kirby Animal Services",
+      "website_url": "https://www.kirbytx.org/city-departments/animal-control/",
+      "phone": "210-666-0954",
+      "email": "animalcontrol@kirbytx.org",
+      "address_text": "114 Exeter St, Kirby, TX 78219"
+    },
+    {
+      "name": "Universal City Animal Care & Control",
+      "website_url": "https://www.universalcitytexas.gov/226/Animal-Care-Control",
+      "phone": "210-658-0700",
+      "email": "animalcontrol@uctx.gov",
+      "address_text": "2150 Universal City Blvd, Universal City, TX 78148"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of San Antonio, TX",
+    "San Antonio Lost and Found Pets",
+    "San Antonio Area Lost and Found Pets",
+    "Missing Pets of San Antonio",
+    "Found & Lost Pets San Antonio Texas",
+    "Lost and Found Pets in San Antonio and surrounding areas",
+    "Missing & Found Pets of San Antonio",
+    "Lost & Found Pets of San Antonio"
+  ],
+  "social_groups": []
+}

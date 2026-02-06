@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "KS",
+    "province_slug": "kansas",
+    "city_name": "Wichita",
+    "city_slug": "wichita",
+    "canonical_path": "/united-states/kansas/wichita",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Wichita Animal Services",
+      "website_url": "https://www.wichita.gov/712/Animal-Services",
+      "phone": "(316) 350-3360",
+      "email": "animalcontrol@wichita.gov",
+      "address_text": "3303 N Hillside St, Wichita, KS 67219"
+    },
+    {
+      "name": "Kansas Humane Society",
+      "website_url": "https://kshumane.org/",
+      "phone": "(316) 524-9196",
+      "email": "info@kshumane.org",
+      "address_text": "3313 N Hillside St, Wichita, KS 67219"
+    },
+    {
+      "name": "Wichita Animal Action League (WAAL)",
+      "website_url": "https://waalrescue.org/",
+      "phone": "(316) 444-0932",
+      "email": "info@waalrescue.org",
+      "address_text": "233 S Mosley St, Wichita, KS 67202"
+    },
+    {
+      "name": "Beauties and Beasts, Inc.",
+      "website_url": "https://beautiesandbeasts.org/",
+      "phone": "(316) 749-8356",
+      "email": "beautiesandbeastsrescue@gmail.com",
+      "address_text": "11425 E Churchill St, Wichita, KS 67206"
+    },
+    {
+      "name": "Lifeline Animal Placement & Protection (LAPP)",
+      "website_url": "http://lifelineanimalplacement.org/",
+      "phone": "(316) 807-8473",
+      "email": "info@lifelineanimalplacement.org",
+      "address_text": "310 W 45th St N, Wichita, KS 67204"
+    },
+    {
+      "name": "Friends of Felines KS",
+      "website_url": "https://www.fofks.org/",
+      "phone": "(316) 304-4861",
+      "email": "info@fofks.org",
+      "address_text": "233 S Mosley St, Wichita, KS 67202"
+    },
+    {
+      "name": "Pals Animal Rescue",
+      "website_url": "https://palsrescue.com/",
+      "phone": "(316) 990-3647",
+      "email": "info@palsrescue.com",
+      "address_text": "PO Box 47342, Wichita, KS 67201"
+    },
+    {
+      "name": "Kansas K9 ResQ",
+      "website_url": "http://www.kansask9resq.org/",
+      "phone": "(316) 461-2679",
+      "email": "ksk9resq@yahoo.com",
+      "address_text": "PO Box 48611, Wichita, KS 67201"
+    },
+    {
+      "name": "Valley Center Animal League",
+      "website_url": "https://vcanimalleague.org/",
+      "phone": "(316) 755-1540",
+      "email": "vcanimalleague@gmail.com",
+      "address_text": "PO Box 522, Valley Center, KS 67147"
+    },
+    {
+      "name": "Furever Family",
+      "website_url": "https://fureverfamily.org/",
+      "phone": "(316) 304-5047",
+      "email": "fureverfamilyrescueks@gmail.com",
+      "address_text": "622 E Kay St, Derby, KS 67037"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Wichita, KS",
+    "Wichita KS Lost and Found Pets",
+    "Lost and Found Pets of Sedgwick County, Kansas",
+    "Wichita KS Pets - Lost, Found & Sightings",
+    "Lost and Found Pets Wichita Metro Area",
+    "Wichita Pet Sightings & Lost and Found",
+    "Derby and Wichita Lost and Found Pets",
+    "Lost & Found Pets of Wichita & Surrounding Areas"
+  ],
+  "social_groups": []
+}

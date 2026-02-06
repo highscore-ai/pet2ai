@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "ON",
+    "province_slug": "ontario",
+    "city_name": "Mississauga",
+    "city_slug": "mississauga",
+    "canonical_path": "/canada/ontario/mississauga",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Mississauga Animal Services",
+      "website_url": "https://www.mississauga.ca/services-and-programs/animals-and-pets/",
+      "phone": "905-896-5858",
+      "email": "animal.services@mississauga.ca",
+      "address_text": "735 Central Pkwy W, Mississauga, ON L5C 2V7"
+    },
+    {
+      "name": "Mississauga Humane Society",
+      "website_url": "https://mississaugahumanesociety.com",
+      "phone": "905-271-0883",
+      "email": "info@mississaugahumanesociety.com",
+      "address_text": "PO Box 53043, Mississauga, ON L5E 3G1"
+    },
+    {
+      "name": "Etobicoke Humane Society",
+      "website_url": "https://etobicokehumanesociety.com",
+      "phone": "416-249-6100",
+      "email": "info@etobicokehumanesociety.com",
+      "address_text": "67 Six Point Rd, Etobicoke, ON M8Z 2X3"
+    },
+    {
+      "name": "Oakville & Milton Humane Society",
+      "website_url": "https://omhs.ca",
+      "phone": "905-845-1551",
+      "email": "shelter@omhs.ca",
+      "address_text": "445 Cornwall Rd, Oakville, ON L6J 7S8"
+    },
+    {
+      "name": "Animal Aid Foundation",
+      "website_url": "https://animalaidfoundation.ca",
+      "phone": "null",
+      "email": "animalaidfoundation@gmail.com",
+      "address_text": "3010-3300 Unit 11, Mississauga, ON L5M 4V0"
+    },
+    {
+      "name": "Peel Animal Rescue Society",
+      "website_url": "https://peelanimalrescue.com",
+      "phone": "647-760-7335",
+      "email": "info@peelanimalrescue.com",
+      "address_text": "null"
+    },
+    {
+      "name": "Ninth Life Cat Rescue",
+      "website_url": "https://ninthlifecatrescue.org",
+      "phone": "null",
+      "email": "info@ninthlifecatrescue.org",
+      "address_text": "null"
+    },
+    {
+      "name": "Team Dog Rescue",
+      "website_url": "https://teamdogrescue.ca",
+      "phone": "null",
+      "email": "info@teamdogrescue.ca",
+      "address_text": "null"
+    },
+    {
+      "name": "Tiny Paws Dog Rescue Canada",
+      "website_url": "https://www.tinypawsrescue-canada.org",
+      "phone": "null",
+      "email": "info@tinypawsrescue-canada.org",
+      "address_text": "null"
+    },
+    {
+      "name": "Save Me Dog Rescue",
+      "website_url": "https://savemedogrescue.ca",
+      "phone": "null",
+      "email": "info@savemedogrescue.ca",
+      "address_text": "null"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets in Mississauga",
+    "Mississauga Lost & Found Pets",
+    "Lost and Found Pets Mississauga and Area",
+    "Peel Region Lost and Found Pets",
+    "Lost Cats Mississauga",
+    "Mississauga Lost and Found Pets and Sightings",
+    "Lost and Found Pets - GTA (Greater Toronto Area)",
+    "Lost and Found Pets of Oakville, Milton, Burlington, Mississauga"
+  ],
+  "social_groups": []
+}

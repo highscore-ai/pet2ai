@@ -1,0 +1,96 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "WI",
+    "province_slug": "wisconsin",
+    "city_name": "Madison",
+    "city_slug": "madison",
+    "canonical_path": "/united-states/wisconsin/madison",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Dane County Humane Society",
+      "website_url": "https://www.giveshelter.org",
+      "phone": "(608) 838-0413",
+      "email": "reception@giveshelter.org",
+      "address_text": "5132 Voges Rd, Madison, WI 53718"
+    },
+    {
+      "name": "Public Health Madison & Dane County - Animal Services",
+      "website_url": "https://www.publichealthmdc.com",
+      "phone": "(608) 267-1989",
+      "email": "animal@publichealthmdc.com",
+      "address_text": "2300 S Park St, Madison, WI 53713"
+    },
+    {
+      "name": "Underdog Pet Rescue of Wisconsin",
+      "website_url": "https://www.underdogpetrescue.org",
+      "phone": "(608) 224-0018",
+      "email": "info@underdogpetrescue.org",
+      "address_text": "231 S Fair Oaks Ave, Madison, WI 53704"
+    },
+    {
+      "name": "Shelter from the Storm Animal Rescue",
+      "website_url": "https://www.sftswi.org",
+      "phone": "(608) 284-9062",
+      "email": "info@sftswi.org",
+      "address_text": "1402 S Stoughton Rd, Madison, WI 53716"
+    },
+    {
+      "name": "Madison Cat Project",
+      "website_url": "https://www.madisoncatproject.org",
+      "phone": "(608) 512-0498",
+      "email": "info@madisoncatproject.org",
+      "address_text": "627 Post Rd, Madison, WI 53713"
+    },
+    {
+      "name": "Fetch WI Rescue",
+      "website_url": "https://www.fetchwi.org",
+      "phone": null,
+      "email": "info@fetchwi.org",
+      "address_text": "PO Box 930572, Verona, WI 53593"
+    },
+    {
+      "name": "Angel's Wish Pet Adoption and Education Center",
+      "website_url": "https://angelswish.org",
+      "phone": "(608) 848-4174",
+      "email": "info@angelswish.org",
+      "address_text": "161 Horizon Dr, Verona, WI 53593"
+    },
+    {
+      "name": "Lost Dogs of Wisconsin",
+      "website_url": "https://lostdogsofwisconsin.org",
+      "phone": null,
+      "email": "info@lostdogsofwisconsin.org",
+      "address_text": "PO Box 441, Oregon, WI 53575"
+    },
+    {
+      "name": "Lost Cats of Wisconsin",
+      "website_url": "https://lostcatsofwisconsin.org",
+      "phone": null,
+      "email": "info@lostcatsofwisconsin.org",
+      "address_text": "PO Box 441, Oregon, WI 53575"
+    },
+    {
+      "name": "Brown Paaws Rescue",
+      "website_url": "https://www.brownpaaws.org",
+      "phone": "(608) 571-3323",
+      "email": "brownpaaws@gmail.com",
+      "address_text": "PO Box 525, Sun Prairie, WI 53590"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Madison, WI",
+    "Lost and Found Pets of Dane County, WI",
+    "Madison Area Lost and Found Pets",
+    "Sun Prairie/Madison Lost and Found Pets",
+    "Lost and Found Cats of Dane County",
+    "Madison WI - Missing & Found Dogs",
+    "Verona WI - Lost & Found Pets",
+    "Wisconsin Lost Dogs",
+    "Lost Cats of Wisconsin"
+  ],
+  "social_groups": []
+}

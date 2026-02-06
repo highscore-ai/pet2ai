@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "ENG",
+    "province_slug": "england",
+    "city_name": "Coventry",
+    "city_slug": "coventry",
+    "canonical_path": "/united-kingdom/england/coventry",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "Coventry City Council Dog Warden",
+      "website_url": "https://www.coventry.gov.uk/lost-found-dogs",
+      "phone": "024 7683 2266",
+      "email": "dogwarden@coventry.gov.uk",
+      "address_text": "Council House, Earl Street, Coventry CV1 5RR"
+    },
+    {
+      "name": "RSPCA Coventry and District Branch",
+      "website_url": "https://www.rspca-coventry.org.uk/",
+      "phone": "024 7633 6616",
+      "email": "enquiries@rspca-coventry.org.uk",
+      "address_text": "Coundon Wedge Drive, Coventry CV5 9DQ"
+    },
+    {
+      "name": "Coventry Cat Group",
+      "website_url": "https://www.coventrycatgroup.org.uk/",
+      "phone": "024 7626 8420",
+      "email": "info@coventrycatgroup.org.uk",
+      "address_text": null
+    },
+    {
+      "name": "Cats Protection - Coventry Branch",
+      "website_url": "https://www.cats.org.uk/coventry",
+      "phone": "024 7625 1491",
+      "email": "enquiries@coventry.cats.org.uk",
+      "address_text": null
+    },
+    {
+      "name": "Dogs Trust Kenilworth",
+      "website_url": "https://www.dogstrust.org.uk/rehoming/our-centres/kenilworth",
+      "phone": "0303 003 0000",
+      "email": null,
+      "address_text": "Honiley, Kenilworth CV8 1NP"
+    },
+    {
+      "name": "Broken Souls Rescue",
+      "website_url": "https://www.brokensoulsrescue.com/",
+      "phone": null,
+      "email": "brokensoulsrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Pawprints Dog Rescue",
+      "website_url": "https://www.pawprintsdogrescue.org/",
+      "phone": "07415 030165",
+      "email": null,
+      "address_text": "Unit 1, Central Park, Rugby CV23 0WE"
+    },
+    {
+      "name": "Warwickshire & West Midlands Dog Rescue",
+      "website_url": "https://www.wwmdogrescue.com/",
+      "phone": "07538 436394",
+      "email": "wwmdogrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "The Animal House Rescue",
+      "website_url": "https://www.theanimalhouserescue.org/",
+      "phone": "0121 475 8729",
+      "email": "info@theanimalhouserescue.org",
+      "address_text": null
+    },
+    {
+      "name": "Dun-Roamin Dog Rehoming and Rescue",
+      "website_url": "http://www.dun-roamin.org.uk/",
+      "phone": "024 7638 2468",
+      "email": "dunroaminrescue@gmail.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets in Coventry",
+    "Lost & Found Pets Coventry & Warwickshire",
+    "Coventry and Warwickshire Lost and Found Pets",
+    "Pets Lost And Found Coventry",
+    "Lost & Found Cats Coventry",
+    "Lost and Found Dogs Coventry & Warwickshire",
+    "Coventry Missing & Found Pets",
+    "Lost, Found and Sightings Coventry/Warwickshire"
+  ],
+  "social_groups": []
+}

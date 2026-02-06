@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "ENG",
+    "province_slug": "england",
+    "city_name": "Manchester",
+    "city_slug": "manchester",
+    "canonical_path": "/united-kingdom/england/manchester",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "Manchester City Council Dog Warden",
+      "website_url": "https://www.manchester.gov.uk/info/200006/animal_welfare/309/report_a_stray_dog",
+      "phone": "0161 234 5004",
+      "email": "dog.wardens@manchester.gov.uk",
+      "address_text": "Manchester City Council, Town Hall Extension, Manchester, M60 2LA"
+    },
+    {
+      "name": "RSPCA Manchester & Salford Branch",
+      "website_url": "https://www.rspca-manchester.org.uk/",
+      "phone": "0161 882 0680",
+      "email": "admin@rspca-manchester.org.uk",
+      "address_text": "111-113 Eccles New Road, Salford, Manchester, M5 4FE"
+    },
+    {
+      "name": "Manchester Dogs' Home",
+      "website_url": "https://www.dogshome.net/",
+      "phone": "0300 102 1212",
+      "email": "info@dogshome.net",
+      "address_text": "Crofter’s House, Moss Brook Road, Harpurhey, Manchester, M9 5PG"
+    },
+    {
+      "name": "Dogs Trust Manchester",
+      "website_url": "https://www.dogstrust.org.uk/rehoming/our-centres/manchester",
+      "phone": "0303 003 0000",
+      "email": null,
+      "address_text": "Parkway, Denton, Manchester, M34 3SG"
+    },
+    {
+      "name": "Society for Abandoned Animals",
+      "website_url": "https://www.saarescue.co.uk/",
+      "phone": "0161 973 5318",
+      "email": "office@saarescue.co.uk",
+      "address_text": "The Peggy Henderson Animal Sanctuary, Mosley Acre Farm, Barfoot Bridge, Stretford, Manchester, M32 9UP"
+    },
+    {
+      "name": "Millstream Animal Shelter",
+      "website_url": "https://www.millstreamanimalshelter.org.uk/",
+      "phone": "0161 683 4194",
+      "email": "millstreamanimal@aol.com",
+      "address_text": "Millstream Lane, Clayton Bridge, Manchester, M40 2QT"
+    },
+    {
+      "name": "Bleakholt Animal Sanctuary",
+      "website_url": "https://www.bleakholt.org/",
+      "phone": "01706 822577",
+      "email": "info@bleakholt.org",
+      "address_text": "Bury Old Road, Edenfield, Ramsbottom, Bury, BL0 0DET"
+    },
+    {
+      "name": "Leigh Cats and Dogs Home",
+      "website_url": "https://www.leighcatsanddogshome.co.uk/",
+      "phone": "01942 671215",
+      "email": null,
+      "address_text": "135 Leigh Rd, Hindley Green, Wigan, WN2 4SZ"
+    },
+    {
+      "name": "Cats Protection Manchester",
+      "website_url": "https://www.cats.org.uk/manchester",
+      "phone": "0300 012 0612",
+      "email": "enquiries@manchester.cats.org.uk",
+      "address_text": null
+    },
+    {
+      "name": "Tameside & Glossop Cats Protection",
+      "website_url": "https://www.cats.org.uk/tameside",
+      "phone": "0345 371 2732",
+      "email": "enquiries@tameside.cats.org.uk",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Greater Manchester",
+    "Missing and Found Pets in Manchester",
+    "Lost & Found Pets Salford and Manchester",
+    "Lost & Found Cats - Manchester & Salford",
+    "South Manchester Lost and Found Pets",
+    "North Manchester Lost and Found Pets",
+    "Manchester Dog Owners - Lost and Found",
+    "Animals Lost and Found In Greater Manchester"
+  ],
+  "social_groups": []
+}

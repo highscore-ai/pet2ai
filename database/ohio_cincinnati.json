@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "OH",
+    "province_slug": "ohio",
+    "city_name": "Cincinnati",
+    "city_slug": "cincinnati",
+    "canonical_path": "/united-states/ohio/cincinnati",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Cincinnati Animal CARE (Hamilton County Animal Services)",
+      "website_url": "https://cincinnatianimalcare.org",
+      "phone": "(513) 541-7387",
+      "email": "info@cincinnatianimalcare.org",
+      "address_text": "3949 Colerain Ave, Cincinnati, OH 45223"
+    },
+    {
+      "name": "SPCA Cincinnati",
+      "website_url": "https://www.spcacincinnati.org",
+      "phone": "(513) 541-6100",
+      "email": "info@spcacincinnati.org",
+      "address_text": "11900 Conrey Rd, Cincinnati, OH 45249"
+    },
+    {
+      "name": "League for Animal Welfare",
+      "website_url": "https://www.lfaw.org",
+      "phone": "(513) 735-2299",
+      "email": "info@lfaw.org",
+      "address_text": "4193 Taylor Rd, Batavia, OH 45103"
+    },
+    {
+      "name": "HART Cincinnati (Homeless Animal Rescue Team)",
+      "website_url": "https://www.hartrescue.org",
+      "phone": "(513) 752-4278",
+      "email": "hartrescue@gmail.com",
+      "address_text": "PMB 222, 11711 Princeton Pike, Ste 121, Cincinnati, OH 45246"
+    },
+    {
+      "name": "Adore-A-Bull Rescue",
+      "website_url": "https://www.adoreabull.org",
+      "phone": "(513) 304-4375",
+      "email": "info@adoreabull.org",
+      "address_text": "PO Box 317614, Cincinnati, OH 45231"
+    },
+    {
+      "name": "Ohio Alleycat Resource (OAR)",
+      "website_url": "https://www.ohioalleycat.org",
+      "phone": "(513) 871-7297",
+      "email": "info@ohioalleycat.org",
+      "address_text": "5619 Orlando Pl, Cincinnati, OH 45227"
+    },
+    {
+      "name": "Queen City Dog Rescue",
+      "website_url": "https://www.queencitydogrescue.com",
+      "phone": null,
+      "email": "qcdrescue@gmail.com",
+      "address_text": "PO Box 11252, Cincinnati, OH 45211"
+    },
+    {
+      "name": "Peppermint Pig Animal Rescue",
+      "website_url": "https://peppermintpiganimalrescue.org",
+      "phone": "(513) 474-0005",
+      "email": "info@peppermintpiganimalrescue.org",
+      "address_text": "8454 Beechmont Ave, Cincinnati, OH 45255"
+    },
+    {
+      "name": "Stray Animal Adoption Program (SAAP)",
+      "website_url": "https://www.adoptastray.com",
+      "phone": "(859) 391-1234",
+      "email": "saap@adoptastray.com",
+      "address_text": "PO Box 72040, Newport, KY 41072"
+    },
+    {
+      "name": "Louie's Legacy Animal Rescue",
+      "website_url": "https://www.louieslegacy.org",
+      "phone": null,
+      "email": "info@louieslegacy.org",
+      "address_text": "PO Box 42422, Cincinnati, OH 45242"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Greater Cincinnati",
+    "Lost and Found Pets of Northern Kentucky / Greater Cincinnati",
+    "Lost & Found Pets - Hamilton, Clermont and Butler Counties",
+    "West Side Cincinnati Lost & Found Pets",
+    "East Side Cincinnati Lost & Found Pets",
+    "Lost and Found Cats of Greater Cincinnati",
+    "Lost and Found Pets - Northern Cincinnati / Butler County"
+  ],
+  "social_groups": []
+}

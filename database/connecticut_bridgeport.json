@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CT",
+    "province_slug": "connecticut",
+    "city_name": "Bridgeport",
+    "city_slug": "bridgeport",
+    "canonical_path": "/united-states/connecticut/bridgeport",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Bridgeport Animal Control",
+      "website_url": "https://www.bridgeportct.gov/animalcontrol",
+      "phone": "(203) 576-7727",
+      "email": "animal.control@bridgeportct.gov",
+      "address_text": "236 Evergreen St, Bridgeport, CT 06606"
+    },
+    {
+      "name": "Connecticut Humane Society",
+      "website_url": "https://cthumane.org",
+      "phone": "(203) 227-4137",
+      "email": "info@cthumane.org",
+      "address_text": "455 Post Rd E, Westport, CT 06880"
+    },
+    {
+      "name": "PAWS (Pet Animal Welfare Society)",
+      "website_url": "https://www.pawsct.org",
+      "phone": "(203) 750-9572",
+      "email": "paws@pawsct.org",
+      "address_text": "504 Main Ave, Norwalk, CT 06851"
+    },
+    {
+      "name": "Stratford Animal Control",
+      "website_url": "https://www.stratfordct.gov/animalcontrol",
+      "phone": "(203) 385-4068",
+      "email": "animalcontrol@townofstratford.com",
+      "address_text": "225 Beacon Point Rd, Stratford, CT 06615"
+    },
+    {
+      "name": "Fairfield Animal Control",
+      "website_url": "https://www.fairfieldct.org/departments/animal-control",
+      "phone": "(203) 254-4857",
+      "email": "animalcontrol@fairfieldct.org",
+      "address_text": "211 Richard White Way, Fairfield, CT 06824"
+    },
+    {
+      "name": "Trumbull Animal Control",
+      "website_url": "https://www.trumbull-ct.gov/224/Animal-Control",
+      "phone": "(203) 452-5088",
+      "email": "animalcontrol@trumbull-ct.gov",
+      "address_text": "324 Church Hill Rd, Trumbull, CT 06611"
+    },
+    {
+      "name": "SPCA of Connecticut",
+      "website_url": "https://www.spcact.org",
+      "phone": "(203) 445-9978",
+      "email": "info@spcact.org",
+      "address_text": "359 Spring Hill Rd, Monroe, CT 06468"
+    },
+    {
+      "name": "West Haven Animal Shelter",
+      "website_url": "https://www.cityofwesthaven.com/152/Animal-Shelter",
+      "phone": "(203) 937-3642",
+      "email": "shelter@westhaven-ct.gov",
+      "address_text": "700 Main St, West Haven, CT 06516"
+    },
+    {
+      "name": "Lost Dogs Connecticut",
+      "website_url": "https://www.lostdogsconnecticut.com",
+      "phone": null,
+      "email": "lostdogsct@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Lucky Dog Refuge",
+      "website_url": "https://www.luckydogrefuge.com",
+      "phone": "(203) 434-2661",
+      "email": "info@luckydogrefuge.com",
+      "address_text": "125 Greenwich Ave, Stamford, CT 06902"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Bridgeport, CT",
+    "Bridgeport, CT - Lost & Found Pets",
+    "CT Lost & Found Pets",
+    "Lost & Found Pets of Fairfield County CT",
+    "Lost & Found Pets of Stratford, CT and Surrounding Areas",
+    "Lost and Found Pets of Connecticut",
+    "Missing & Found Pets In CT",
+    "Lost Dogs Connecticut"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "ENG",
+    "province_slug": "england",
+    "city_name": "Newcastle upon Tyne",
+    "city_slug": "newcastle-upon-tyne",
+    "canonical_path": "/united-kingdom/england/newcastle-upon-tyne",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "Newcastle City Council Animal Welfare",
+      "website_url": "https://www.newcastle.gov.uk/services/environment-and-waste/animal-welfare/lost-and-found-dogs",
+      "phone": "0191 278 7878",
+      "email": "psr@newcastle.gov.uk",
+      "address_text": "Civic Centre, Newcastle upon Tyne, NE1 8QH"
+    },
+    {
+      "name": "Newcastle Dog & Cat Shelter",
+      "website_url": "https://www.dogandcatshelter.com/",
+      "phone": "0191 215 0435",
+      "email": "info@dogandcatshelter.com",
+      "address_text": "Benton North Farm, Benton Lane, Newcastle upon Tyne, NE12 8EH"
+    },
+    {
+      "name": "RSPCA Newcastle and North Tyneside Branch",
+      "website_url": "https://www.rspca.org.uk/local/newcastle-and-north-tyneside-branch",
+      "phone": "0191 215 1550",
+      "email": "admin@rspca-newcastle.org.uk",
+      "address_text": "11-12 Heaton Road, Heaton, Newcastle upon Tyne, NE6 1SD"
+    },
+    {
+      "name": "Cats Protection Newcastle & District",
+      "website_url": "https://www.cats.org.uk/newcastle",
+      "phone": "0191 653 1052",
+      "email": "enquiries@newcastle.cats.org.uk",
+      "address_text": null
+    },
+    {
+      "name": "Westgate Ark",
+      "website_url": "https://www.westgateark.org.uk/",
+      "phone": "0191 273 9555",
+      "email": "admin@westgateark.org.uk",
+      "address_text": "Prospect House, Westgate Road, Newcastle upon Tyne, NE4 9PQ"
+    },
+    {
+      "name": "Brysons Animal Shelter",
+      "website_url": "https://www.brysons.org.uk/",
+      "phone": "0191 487 5858",
+      "email": "info@brysons.org.uk",
+      "address_text": "Galloping Green Road, Eighton Banks, Gateshead, NE9 7XA"
+    },
+    {
+      "name": "Dogs Trust Darlington",
+      "website_url": "https://www.dogstrust.org.uk/rehoming/our-centres/darlington",
+      "phone": "0303 003 0000",
+      "email": "info@dogstrust.org.uk",
+      "address_text": "Hill House Farm, Sadberge, Darlington, DL2 1SL"
+    },
+    {
+      "name": "RSPCA Felledge Animal Centre",
+      "website_url": "https://www.rspca.org.uk/local/felledge-animal-centre",
+      "phone": "0300 123 0708",
+      "email": "felledge@rspca.org.uk",
+      "address_text": "Waldridge Lane, Chester-le-Street, DH2 3BF"
+    },
+    {
+      "name": "Stray Aid",
+      "website_url": "https://www.strayaid.org.uk/",
+      "phone": "0333 444 4588",
+      "email": "info@strayaid.org.uk",
+      "address_text": "Cornforth Lane, Coxhoe, Durham, DH6 4EL"
+    },
+    {
+      "name": "Animal Krackers",
+      "website_url": "https://www.animalkrackers.org.uk/",
+      "phone": "0191 565 7306",
+      "email": "animalkrackerscharity@gmail.com",
+      "address_text": "34-35 Blandford Street, Sunderland, SR1 3JH"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Newcastle and Gateshead",
+    "Lost and Found Pets Tyne and Wear",
+    "Missing and Found Pets North East UK",
+    "Cats Lost and Found Newcastle",
+    "Newcastle Lost and Found Pets",
+    "Lost and Found Animals North East England",
+    "Missing Pets In Tyne & Wear",
+    "Newcastle & North Tyneside Lost and Found Pets"
+  ],
+  "social_groups": []
+}

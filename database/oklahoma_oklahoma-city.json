@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "OK",
+    "province_slug": "oklahoma",
+    "city_name": "Oklahoma City",
+    "city_slug": "oklahoma-city",
+    "canonical_path": "/united-states/oklahoma/oklahoma-city",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Oklahoma City Animal Welfare",
+      "website_url": "https://www.okc.gov/departments/animal-welfare",
+      "phone": "405-297-3100",
+      "email": "awelfare@okc.gov",
+      "address_text": "2811 SE 29th St, Oklahoma City, OK 73129"
+    },
+    {
+      "name": "OK Humane (Central Oklahoma Humane Society)",
+      "website_url": "https://okhumane.org/",
+      "phone": "405-286-1229",
+      "email": "info@okhumane.org",
+      "address_text": "7500 N Western Ave, Oklahoma City, OK 73116"
+    },
+    {
+      "name": "Bella SPCA",
+      "website_url": "https://www.bellaspca.org/",
+      "phone": "405-286-2213",
+      "email": "info@bellaspca.org",
+      "address_text": "9101 S Western Ave #103, Oklahoma City, OK 73139"
+    },
+    {
+      "name": "Pets & People Humane Society",
+      "website_url": "https://www.petsandpeople.com/",
+      "phone": "405-350-7387",
+      "email": "info@petsandpeople.com",
+      "address_text": "9733 NW 4th St, Oklahoma City, OK 73127"
+    },
+    {
+      "name": "Safe Haven Animal Rescue",
+      "website_url": "https://safehavenanimalrescue.org/",
+      "phone": "405-633-0260",
+      "email": "safehavenanimalrescue@hotmail.com",
+      "address_text": "PO Box 60061, Oklahoma City, OK 73146"
+    },
+    {
+      "name": "All Paws Rescue",
+      "website_url": "https://www.allpawsrescueok.org/",
+      "phone": "405-509-5849",
+      "email": "allpawsrescue@yahoo.com",
+      "address_text": "PO Box 721522, Oklahoma City, OK 73172"
+    },
+    {
+      "name": "Forever Yours Dog Rescue",
+      "website_url": "https://foreveryoursokc.org/",
+      "phone": "405-434-2900",
+      "email": "foreveryoursokc@gmail.com",
+      "address_text": "PO Box 890547, Oklahoma City, OK 73189"
+    },
+    {
+      "name": "405 Animal Rescue",
+      "website_url": "https://www.405animalrescue.org/",
+      "phone": null,
+      "email": "info@405animalrescue.org",
+      "address_text": "PO Box 22, Oklahoma City, OK 73101"
+    },
+    {
+      "name": "Country Roads Animal Rescue Society",
+      "website_url": "https://www.countryroadsanimalrescue.com/",
+      "phone": "405-301-4439",
+      "email": "countryroadsanimalrescue@gmail.com",
+      "address_text": "PO Box 891963, Oklahoma City, OK 73189"
+    },
+    {
+      "name": "Second Chance Animal Sanctuary",
+      "website_url": "https://www.secondchanceok.org/",
+      "phone": "405-321-1915",
+      "email": "info@secondchanceok.org",
+      "address_text": "4500 24th Ave NW, Norman, OK 73069"
+    }
+  ],
+  "facebook_groups": [
+    "Oklahoma Lost and Found Pets",
+    "LOST & FOUND PETS - OKLAHOMA CITY / METRO AREA",
+    "Lost and Found Pets of Oklahoma City",
+    "Edmond/North OKC Lost and Found Pets",
+    "Lost and Found Pets Moore/South OKC",
+    "Midwest City OK Lost and Found Pets",
+    "Yukon/Mustang OK Lost and Found Pets",
+    "Norman Oklahoma Lost and Found Pets"
+  ],
+  "social_groups": []
+}

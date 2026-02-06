@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "FL",
+    "province_slug": "florida",
+    "city_name": "Jacksonville",
+    "city_slug": "jacksonville",
+    "canonical_path": "/united-states/florida/jacksonville",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Jacksonville Animal Care and Protective Services",
+      "website_url": "https://www.coj.net/pets",
+      "phone": "(904) 630-2489",
+      "email": "jaxpets@coj.net",
+      "address_text": "2020 Forest Street, Jacksonville, FL 32204"
+    },
+    {
+      "name": "Jacksonville Humane Society",
+      "website_url": "https://www.jaxhumane.org",
+      "phone": "(904) 725-8766",
+      "email": "info@jaxhumane.org",
+      "address_text": "8464 Beach Blvd, Jacksonville, FL 32216"
+    },
+    {
+      "name": "Friends of Jacksonville Animals",
+      "website_url": "https://www.foja.org",
+      "phone": "(904) 630-2489",
+      "email": "info@foja.org",
+      "address_text": "PO Box 33005, Jacksonville, FL 32236"
+    },
+    {
+      "name": "First Coast No More Homeless Pets",
+      "website_url": "https://www.fcnmhp.org",
+      "phone": "(904) 425-0005",
+      "email": "fcnmhp@fcnmhp.org",
+      "address_text": "6817 Norwood Ave, Jacksonville, FL 32208"
+    },
+    {
+      "name": "Florida Urgent Rescue",
+      "website_url": "https://www.floridaurgentrescue.com",
+      "phone": "(904) 376-3731",
+      "email": "info@floridaurgentrescue.com",
+      "address_text": "7430 Beach Blvd, Ste 26 #209, Jacksonville, FL 32216"
+    },
+    {
+      "name": "Ana's Angels Pet Rescue",
+      "website_url": "https://www.anasangels.org",
+      "phone": null,
+      "email": "info@anasangels.org",
+      "address_text": "PO Box 550754, Jacksonville, FL 32255"
+    },
+    {
+      "name": "Pit Sisters",
+      "website_url": "https://www.pitsisters.org",
+      "phone": "(904) 610-8588",
+      "email": "info@pitsisters.org",
+      "address_text": "PO Box 24345, Jacksonville, FL 32241"
+    },
+    {
+      "name": "Pet Rescue North",
+      "website_url": "https://www.petrescuenorth.com",
+      "phone": "(904) 757-5381",
+      "email": "petrescuenorth@gmail.com",
+      "address_text": "2261-2 Eutaw Place, Jacksonville, FL 32218"
+    },
+    {
+      "name": "Jacksonville Pet Rescue and Adoption",
+      "website_url": "https://www.jaxpetrescue.org",
+      "phone": null,
+      "email": "jaxpetrescue@gmail.com",
+      "address_text": "PO Box 551004, Jacksonville, FL 32255"
+    },
+    {
+      "name": "Safe Animal Shelter",
+      "website_url": "https://safeanimalshelter.com",
+      "phone": "(904) 375-9122",
+      "email": "info@safeanimalshelter.com",
+      "address_text": "2913 County Road 220, Middleburg, FL 32068"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Jacksonville, FL",
+    "Lost & Found Pets NE Florida",
+    "Lost and Found Pets of Duval County",
+    "Jacksonville, FL - Lost & Found Pets",
+    "Lost & Found Pets of Clay & Duval County",
+    "Missing Pets of Jacksonville Florida",
+    "Lost and Found Pets - Jacksonville, FL & Surrounding Areas",
+    "Lost & Found Pets of Mandarin (Jacksonville, FL)"
+  ],
+  "social_groups": []
+}

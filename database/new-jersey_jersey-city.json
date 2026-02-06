@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NJ",
+    "province_slug": "new-jersey",
+    "city_name": "Jersey City",
+    "city_slug": "jersey-city",
+    "canonical_path": "/united-states/new-jersey/jersey-city",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Jersey City Division of Animal Care and Control",
+      "website_url": "https://www.jerseycitynj.gov/cityhall/health/animalcontrol",
+      "phone": "(201) 547-4888",
+      "email": "animalcontrol@jcnj.org",
+      "address_text": "1 Jackson Square, Jersey City, NJ 07305"
+    },
+    {
+      "name": "Associated Humane Societies - Newark",
+      "website_url": "https://ahscares.org",
+      "phone": "(973) 824-7080",
+      "email": "info@ahscares.org",
+      "address_text": "124 Evergreen Ave, Newark, NJ 07114"
+    },
+    {
+      "name": "Liberty Humane Society",
+      "website_url": "https://www.libertyhumane.org",
+      "phone": "(201) 547-4147",
+      "email": "lhs@libertyhumane.org",
+      "address_text": "235 Jersey City Blvd, Jersey City, NJ 07305"
+    },
+    {
+      "name": "Final Hope Animal Rescue",
+      "website_url": "https://www.finalhope.org",
+      "phone": "(201) 333-2285",
+      "email": "info@finalhope.org",
+      "address_text": "6 Congress St, Jersey City, NJ 07307"
+    },
+    {
+      "name": "See Spot Rescued",
+      "website_url": "https://seespotrescued.org",
+      "phone": null,
+      "email": "info@seespotrescued.com",
+      "address_text": null
+    },
+    {
+      "name": "Pad Paws Rescue",
+      "website_url": "https://padpawsrescue.org",
+      "phone": "(201) 432-8434",
+      "email": "padpawsnj@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Jersey Cats",
+      "website_url": "https://jerseycats.org",
+      "phone": null,
+      "email": "info@jerseycats.org",
+      "address_text": null
+    },
+    {
+      "name": "Companion Animal Trust",
+      "website_url": "https://www.companionanimaltrust.com",
+      "phone": "(201) 884-9649",
+      "email": "companionanimaltrust@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Metro Cat Rescue",
+      "website_url": "https://metrocatrescue.com",
+      "phone": null,
+      "email": "metrocatrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "New Jersey Humane Society",
+      "website_url": "https://www.newjerseyhumanesociety.org",
+      "phone": "(201) 430-7666",
+      "email": null,
+      "address_text": "6412 Dewey Ave, West New York, NJ 07093"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Jersey City, NJ",
+    "Jersey City, NJ - Lost & Found Pets",
+    "Lost and Found Pets - Hudson County, NJ",
+    "Jersey City Heights Lost and Found Pets",
+    "Jersey City Cat Rescue, Lost & Found",
+    "Downtown Jersey City Dog Owners",
+    "Paw It Forward Hudson County",
+    "Lost and Found Pets of New Jersey"
+  ],
+  "social_groups": []
+}

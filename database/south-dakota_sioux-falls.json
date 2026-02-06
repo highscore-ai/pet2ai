@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "SD",
+    "province_slug": "south-dakota",
+    "city_name": "Sioux Falls",
+    "city_slug": "sioux-falls",
+    "canonical_path": "/united-states/south-dakota/sioux-falls",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Sioux Falls Animal Control",
+      "website_url": "https://www.siouxfalls.gov/resident-services/animal-control",
+      "phone": "605-367-7000",
+      "email": "animalcontrol@siouxfalls.org",
+      "address_text": "3720 E Benson Rd, Sioux Falls, SD 57104"
+    },
+    {
+      "name": "Sioux Falls Area Humane Society",
+      "website_url": "https://www.sfhumanesociety.com",
+      "phone": "605-338-4441",
+      "email": "info@sfhumanesociety.com",
+      "address_text": "3720 E Benson Rd, Sioux Falls, SD 57104"
+    },
+    {
+      "name": "Almost Home Canine Rescue",
+      "website_url": "https://almosthomecaninerescue.com",
+      "phone": "605-201-9236",
+      "email": "info@almosthomecaninerescue.com",
+      "address_text": "PO Box 90707, Sioux Falls, SD 57109"
+    },
+    {
+      "name": "All Cats Rescue",
+      "website_url": "https://allcatsrescue.org",
+      "phone": "605-215-0820",
+      "email": "info@allcatsrescue.org",
+      "address_text": "PO Box 91093, Sioux Falls, SD 57109"
+    },
+    {
+      "name": "B-E-S-T Dog Rescue",
+      "website_url": "https://bestdogrescue.org",
+      "phone": "605-321-1226",
+      "email": "bestdogrescue@outlook.com",
+      "address_text": "PO Box 1131, Sioux Falls, SD 57101"
+    },
+    {
+      "name": "Dakota Dachshund Rescue",
+      "website_url": "https://dakotadachshundrescue.org",
+      "phone": "605-430-1042",
+      "email": "ddr@dakotadachshundrescue.org",
+      "address_text": "PO Box 2774, Sioux Falls, SD 57101"
+    },
+    {
+      "name": "On Love's Wings",
+      "website_url": "https://onloveswings.org",
+      "phone": "605-321-8278",
+      "email": "info@onloveswings.org",
+      "address_text": "112 S Phillips Ave Suite 100, Sioux Falls, SD 57104"
+    },
+    {
+      "name": "Sioux Falls Area Community Cat Project",
+      "website_url": "https://sfcommunitycats.com",
+      "phone": "605-221-4228",
+      "email": "sfcommunitycats@gmail.com",
+      "address_text": "PO Box 2434, Sioux Falls, SD 57101"
+    },
+    {
+      "name": "Sioux Empire TNR",
+      "website_url": "https://siouxempiretnr.org",
+      "phone": "605-940-5917",
+      "email": "siouxempiretnr@gmail.com",
+      "address_text": "PO Box 89815, Sioux Falls, SD 57109"
+    },
+    {
+      "name": "Hearts and Tails Rescue",
+      "website_url": "https://heartsandtails.org",
+      "phone": "605-370-1375",
+      "email": "info@heartsandtails.org",
+      "address_text": "PO Box 201, Colman, SD 57017"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Sioux Falls",
+    "Sioux Falls SD - Lost & Found Pets",
+    "Lost and Found Cats of Sioux Falls",
+    "Sioux Falls & Surrounding Area Lost & Found Pets",
+    "Sioux Falls Area Lost and Found Pets",
+    "Missing Pets Sioux Falls",
+    "Sioux Falls Pet Networking",
+    "Sioux Falls, SD Area - Lost/Found Pets & Sightings"
+  ],
+  "social_groups": []
+}

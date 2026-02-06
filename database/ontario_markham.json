@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "ON",
+    "province_slug": "ontario",
+    "city_name": "Markham",
+    "city_slug": "markham",
+    "canonical_path": "/canada/ontario/markham",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Markham Animal Services",
+      "website_url": "https://www.markham.ca/wps/portal/home/about/city-hall/bylaws/animal-services/04-animal-services",
+      "phone": "905-415-7531",
+      "email": "customerservice@markham.ca",
+      "address_text": "101 Town Centre Blvd, Markham, ON L3R 9W3"
+    },
+    {
+      "name": "Ontario SPCA York Region Animal Centre",
+      "website_url": "https://ontariospca.ca/york",
+      "phone": "905-898-7122",
+      "email": "yorkregion@ontariospca.ca",
+      "address_text": "16586 Woodbine Ave, Whitchurch-Stouffville, ON L4A 2W3"
+    },
+    {
+      "name": "Helping Pets In Need",
+      "website_url": "http://www.helpingpetsinneed.com",
+      "phone": "905-294-2565",
+      "email": "helpingpetsinneed@yahoo.ca",
+      "address_text": "P.O. Box 64516, Markham, ON L3P 7P7"
+    },
+    {
+      "name": "Dog Tales Rescue & Sanctuary",
+      "website_url": "https://www.dogtales.ca",
+      "phone": "905-713-1887",
+      "email": "info@dogtales.ca",
+      "address_text": "1405 19th Ave, King City, ON L7B 1K5"
+    },
+    {
+      "name": "Forgotten Ones Cat Rescue",
+      "website_url": "https://forgottenones.ca",
+      "phone": "905-727-4404",
+      "email": "contact@forgottenones.ca",
+      "address_text": "P.O. Box 32203, Richmond Hill, ON L4C 9S3"
+    },
+    {
+      "name": "Speaking of Dogs Rescue",
+      "website_url": "https://www.speakingofdogs.com",
+      "phone": "705-444-7637",
+      "email": "info@speakingofdogs.com",
+      "address_text": null
+    },
+    {
+      "name": "Homebound Rescue",
+      "website_url": "https://homeboundrescue.ca",
+      "phone": null,
+      "email": "homeboundrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Team Cat Rescue",
+      "website_url": "https://www.teamcatrescue.ca",
+      "phone": null,
+      "email": "info@teamcatrescue.ca",
+      "address_text": null
+    },
+    {
+      "name": "Snookums Animal Rescue",
+      "website_url": "https://snookumsanimalrescue.ca",
+      "phone": null,
+      "email": "info@snookumsanimalrescue.ca",
+      "address_text": null
+    },
+    {
+      "name": "Action Volunteers for Animals",
+      "website_url": "https://www.avacats.org",
+      "phone": null,
+      "email": "info@avacats.org",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Markham",
+    "Lost and Found Pets of York Region (Ontario)",
+    "Markham and Stouffville Lost and Found Pets",
+    "York Region Lost and Found Pets",
+    "Lost and Found Pets GTA (Greater Toronto Area)",
+    "Helping Lost Pets York Region",
+    "Lost and Found Pets Ontario",
+    "Lost and Found Dogs of Ontario"
+  ],
+  "social_groups": []
+}

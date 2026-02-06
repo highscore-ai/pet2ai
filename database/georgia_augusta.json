@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "GA",
+    "province_slug": "georgia",
+    "city_name": "Augusta",
+    "city_slug": "augusta",
+    "canonical_path": "/united-states/georgia/augusta",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Augusta Animal Services",
+      "website_url": "https://www.augustaga.gov/341/Animal-Services",
+      "phone": "(706) 790-6836",
+      "email": "animalservices@augustaga.gov",
+      "address_text": "4164 Mack Lane, Augusta, GA 30906"
+    },
+    {
+      "name": "CSRA Humane Society",
+      "website_url": "http://www.csrahumanesociety.org/",
+      "phone": "(706) 261-0055",
+      "email": "csrahumanesociety@gmail.com",
+      "address_text": "425 Wood St, Augusta, GA 30904"
+    },
+    {
+      "name": "Columbia County Animal Services",
+      "website_url": "https://www.columbiacountyga.gov/112/Animal-Services",
+      "phone": "(706) 541-4077",
+      "email": null,
+      "address_text": "1940 William Few Pkwy, Appling, GA 30802"
+    },
+    {
+      "name": "SPCA Albrecht Center for Animal Welfare",
+      "website_url": "https://www.letlovelive.org/",
+      "phone": "(803) 648-6863",
+      "email": "info@letlovelive.org",
+      "address_text": "199 Willow Run Rd, Aiken, SC 29801"
+    },
+    {
+      "name": "North Augusta Animal Control",
+      "website_url": "https://www.northaugustasc.gov/government/departments/public-safety/animal-control",
+      "phone": "(803) 441-4298",
+      "email": null,
+      "address_text": "444 E Buena Vista Ave, North Augusta, SC 29841"
+    },
+    {
+      "name": "Augusta Humane Society",
+      "website_url": "https://www.augustahumane.org/",
+      "phone": "(706) 860-1510",
+      "email": "augustahumane@gmail.com",
+      "address_text": "P.O. Box 12035, Augusta, GA 30914"
+    },
+    {
+      "name": "Lucky Puppy Rescue",
+      "website_url": "http://www.luckypuppyrescue.org/",
+      "phone": "(706) 303-3112",
+      "email": "theluckypuppyrescue@gmail.com",
+      "address_text": "330 Bobby Jones Expy Ste G6, Augusta, GA 30907"
+    },
+    {
+      "name": "Dog Networking Agents",
+      "website_url": "https://www.dognetworkingagents.org/",
+      "phone": null,
+      "email": "info@dognetworkingagents.org",
+      "address_text": "P.O. Box 212513, Augusta, GA 30917"
+    },
+    {
+      "name": "Hands to Paws",
+      "website_url": "https://www.handstopaws.org/",
+      "phone": "(706) 550-0199",
+      "email": "handstopaws@gmail.com",
+      "address_text": "P.O. Box 204201, Augusta, GA 30917"
+    },
+    {
+      "name": "Team Saint Rescue",
+      "website_url": "https://teamsaintrescue.org/",
+      "phone": "(706) 554-1311",
+      "email": "teamsaintrescue@yahoo.com",
+      "address_text": "P.O. Box 707, Waynesboro, GA 30830"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Augusta/CSRA",
+    "Missing Pets of Augusta GA",
+    "Lost and Found Pets in Augusta and Surrounding Areas",
+    "CSRA Lost and Found Pets",
+    "Columbia County Lost and Found Pets",
+    "North Augusta Lost and Found Pets",
+    "Aiken Augusta Lost and Found Pets",
+    "Lost & Found Pets - Evans & Martinez GA"
+  ],
+  "social_groups": []
+}

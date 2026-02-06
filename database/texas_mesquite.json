@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Mesquite",
+    "city_slug": "mesquite",
+    "canonical_path": "/united-states/texas/mesquite",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Mesquite Animal Services",
+      "website_url": "https://www.cityofmesquite.com/154/Animal-Services",
+      "phone": "972-216-6283",
+      "email": "animalservices@cityofmesquite.com",
+      "address_text": "1650 Gross Rd, Mesquite, TX 75149"
+    },
+    {
+      "name": "SPCA of Texas",
+      "website_url": "https://spca.org",
+      "phone": "214-742-7722",
+      "email": "spca@spca.org",
+      "address_text": "2400 Lone Star Dr, Dallas, TX 75212"
+    },
+    {
+      "name": "Operation Kindness",
+      "website_url": "https://www.operationkindness.org",
+      "phone": "972-418-7297",
+      "email": "ok@operationkindness.org",
+      "address_text": "3201 Earhart Dr, Carrollton, TX 75006"
+    },
+    {
+      "name": "DFW Humane Society",
+      "website_url": "https://dfwhumane.com",
+      "phone": "972-721-7788",
+      "email": "info@dfwhumane.com",
+      "address_text": "4140 Valley View Ln, Irving, TX 75038"
+    },
+    {
+      "name": "Friends of Mesquite Animal Shelter",
+      "website_url": "http://www.friendsofmesquiteanimalshelter.com",
+      "phone": "972-216-6283",
+      "email": "fomas.tx@gmail.com",
+      "address_text": "1650 Gross Road, Mesquite, TX 75149"
+    },
+    {
+      "name": "Dallas Animal Services",
+      "website_url": "https://bedallas90.org",
+      "phone": "214-670-6800",
+      "email": "dasadopt@dallas.gov",
+      "address_text": "1818 North Westmoreland Road, Dallas, TX 75212"
+    },
+    {
+      "name": "Humane Society of Dallas County (Dog & Kitty City)",
+      "website_url": "https://dognkittycity.org",
+      "phone": "214-350-7387",
+      "email": "info@dognkittycity.org",
+      "address_text": "2719 Manor Way, Dallas, TX 75235"
+    },
+    {
+      "name": "East Lake Pet Orphanage",
+      "website_url": "https://www.elpo.org",
+      "phone": "214-342-3100",
+      "email": "info@elpo.org",
+      "address_text": "10101 E Northwest Hwy, Dallas, TX 75238"
+    },
+    {
+      "name": "Take Me Home Pet Rescue",
+      "website_url": "https://takemehomepetrescue.com",
+      "phone": "469-906-8477",
+      "email": "info@takemehomepetrescue.com",
+      "address_text": "561 W Campbell Rd, Suite 303, Richardson, TX 75080"
+    },
+    {
+      "name": "Dallas Cat Lady",
+      "website_url": "https://dallascatlady.org",
+      "phone": null,
+      "email": "dallascatlady@gmail.com",
+      "address_text": "P.O. Box 181053, Dallas, TX 75218"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Mesquite, TX",
+    "Lost and Found Pets in Mesquite and Sunnyvale TX",
+    "Mesquite, TX - Lost Dogs, Cats & Pets",
+    "Lost and Found Pets of Dallas/Fort Worth",
+    "Lost and Found Pets of North Texas",
+    "DFW Lost and Found Pets",
+    "Texas Lost and Found Pets"
+  ],
+  "social_groups": []
+}

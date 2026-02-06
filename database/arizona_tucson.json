@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "AZ",
+    "province_slug": "arizona",
+    "city_name": "Tucson",
+    "city_slug": "tucson",
+    "canonical_path": "/united-states/arizona/tucson",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Pima Animal Care Center",
+      "website_url": "https://www.pima.gov/2443/Animal-Care",
+      "phone": "(520) 724-5900",
+      "email": "pacc@pima.gov",
+      "address_text": "4000 N Silverbell Rd, Tucson, AZ 85745"
+    },
+    {
+      "name": "Humane Society of Southern Arizona",
+      "website_url": "https://hssaz.org",
+      "phone": "(520) 327-6088",
+      "email": "info@hssaz.org",
+      "address_text": "635 W Roger Rd, Tucson, AZ 85705"
+    },
+    {
+      "name": "Hope Animal Shelter",
+      "website_url": "https://hopeanimalshelter.net",
+      "phone": "(520) 792-9290",
+      "email": "info@hopeanimalshelter.net",
+      "address_text": "8950 N Joplin Ln, Tucson, AZ 85742"
+    },
+    {
+      "name": "Saving Animals From Euthanasia (SAFE)",
+      "website_url": "https://www.safe-inc.org",
+      "phone": "(520) 349-8637",
+      "email": "info@safe-inc.org",
+      "address_text": "PO Box 41041, Tucson, AZ 85717"
+    },
+    {
+      "name": "Arizona Greyhound Rescue",
+      "website_url": "https://azgreyhoundrescue.org",
+      "phone": "(520) 886-7411",
+      "email": "info@azgreyhoundrescue.org",
+      "address_text": "PO Box 40685, Tucson, AZ 85717"
+    },
+    {
+      "name": "The Hermitage Cat Shelter",
+      "website_url": "https://www.hermitagecatshelter.org",
+      "phone": "(520) 571-7839",
+      "email": "info@hermitagecatshelter.org",
+      "address_text": "5278 E. 21st St., Tucson, AZ 85711"
+    },
+    {
+      "name": "PAWSitively Cats",
+      "website_url": "https://pawsitivelycats.org",
+      "phone": "(520) 288-8114",
+      "email": "saveacat@pawsitivelycats.org",
+      "address_text": "1145 N Woodland Ave, Tucson, AZ 85712"
+    },
+    {
+      "name": "SOS Cat Rescue AZ",
+      "website_url": "https://www.soscatrescueaz.org",
+      "phone": "(520) 445-3889",
+      "email": "info@soscatrescueaz.org",
+      "address_text": "PO Box 68533, Tucson, AZ 85737"
+    },
+    {
+      "name": "Pawsitive Restorations Animal Rescue",
+      "website_url": "https://pawsitiverestorations.com",
+      "phone": "(520) 214-1175",
+      "email": "info@pawsitiverestorations.com",
+      "address_text": "6211 East Speedway Boulevard, Tucson, AZ 85712"
+    },
+    {
+      "name": "Cherished Tails Senior Sanctuary",
+      "website_url": "http://www.cherishedtails.org",
+      "phone": "(520) 616-0171",
+      "email": "info@cherishedtails.org",
+      "address_text": "PO Box 85403, Tucson, AZ 85754"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Pima County",
+    "Lost and Found Pets Tucson",
+    "TUCSON - LOST & FOUND PETS!",
+    "Lost and Found Pets Tucson/Vail/Sahuarita",
+    "Lost and Found Cats Tucson",
+    "Tucson & Pima County Lost and Found Pets",
+    "Lost & Found Pets of Tucson/Marana/Oro Valley"
+  ],
+  "social_groups": []
+}

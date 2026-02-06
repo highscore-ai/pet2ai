@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "ON",
+    "province_slug": "ontario",
+    "city_name": "Vaughan",
+    "city_slug": "vaughan",
+    "canonical_path": "/canada/ontario/vaughan",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Vaughan Animal Services",
+      "website_url": "https://www.vaughan.ca/animalservices",
+      "phone": "905-832-2281",
+      "email": "animal.services@vaughan.ca",
+      "address_text": "70 Trewlany Avenue, Vaughan, ON L4L 2S1"
+    },
+    {
+      "name": "Humane Society of York Region",
+      "website_url": "https://hsyr.ca",
+      "phone": "905-898-7297",
+      "email": "info@hsyr.ca",
+      "address_text": "16580 Yonge Street, Newmarket, ON L3X 2H9"
+    },
+    {
+      "name": "Dog Tales Rescue and Sanctuary",
+      "website_url": "https://www.dogtales.ca",
+      "phone": "905-713-1887",
+      "email": "info@dogtales.ca",
+      "address_text": "1405 19th Avenue, King City, ON L7B 1K5"
+    },
+    {
+      "name": "Ontario SPCA and Humane Society",
+      "website_url": "https://ontariospca.ca",
+      "phone": "905-898-7122",
+      "email": "info@ontariospca.ca",
+      "address_text": "16586 Woodbine Avenue, Stouffville, ON L4A 2W3"
+    },
+    {
+      "name": "Upper Canada Animal Rescue Network (UCARN)",
+      "website_url": "https://www.ucarn.ca",
+      "phone": "905-953-6254",
+      "email": "upper_canada_animal_rescue@hotmail.com",
+      "address_text": "PO Box 71010, Newmarket, ON L3X 1Y8"
+    },
+    {
+      "name": "Speaking of Dogs Rescue",
+      "website_url": "https://www.speakingofdogs.com",
+      "phone": "705-444-7637",
+      "email": "info@speakingofdogs.com",
+      "address_text": "P.O. Box 999, 10-250 The East Mall, Toronto, ON M9B 0B9"
+    },
+    {
+      "name": "North Toronto Cat Rescue",
+      "website_url": "https://www.northtorontocatrescue.com",
+      "phone": "905-940-2287",
+      "email": "ntcrcats@gmail.com",
+      "address_text": "521 Heritage Hill Drive, Vaughan, ON L4L 2N6"
+    },
+    {
+      "name": "TEAM Dog Rescue",
+      "website_url": "https://teamdogrescue.ca",
+      "phone": null,
+      "email": "info@teamdogrescue.ca",
+      "address_text": "110-2100 Bloor Street West, Suite 613, Toronto, ON M6S 1M7"
+    },
+    {
+      "name": "Action Volunteers for Animals",
+      "website_url": "https://ava-rescue.ca",
+      "phone": null,
+      "email": "info@ava-rescue.ca",
+      "address_text": null
+    },
+    {
+      "name": "Helping Paw Rescue",
+      "website_url": "https://www.helpingpawrescue.com",
+      "phone": null,
+      "email": "helpingpawrescue@gmail.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Vaughan",
+    "Lost and Found Pets York Region",
+    "Lost and Found Pets Toronto & GTA",
+    "Vaughan Lost & Found Pets",
+    "Lost Pets York Region",
+    "Helping Lost Pets - York Region",
+    "Lost and Found Pets Ontario",
+    "Missing and Found Pets Vaughan / Richmond Hill"
+  ],
+  "social_groups": []
+}

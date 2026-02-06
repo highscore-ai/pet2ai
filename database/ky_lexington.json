@@ -1,0 +1,93 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "KY",
+    "province_slug": "ky",
+    "city_name": "Lexington",
+    "city_slug": "lexington",
+    "canonical_path": "/united-states/ky/lexington",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Lexington-Fayette Animal Care & Control",
+      "website_url": "https://lfacc.org/",
+      "phone": "859-233-0044",
+      "email": "info@lfacc.org",
+      "address_text": "1600 Old Frankfort Pike, Lexington, KY 40504"
+    },
+    {
+      "name": "Lexington Humane Society",
+      "website_url": "https://www.lexingtonhumanesociety.org/",
+      "phone": "859-233-0044",
+      "email": "lhsinfo@lexingtonhumanesociety.org",
+      "address_text": "1600 Old Frankfort Pike, Lexington, KY 40504"
+    },
+    {
+      "name": "Woodstock Animal Foundation",
+      "website_url": "https://woodstockanimalfoundation.org/",
+      "phone": "859-277-7722",
+      "email": "info@woodstockanimalfoundation.org",
+      "address_text": "843 Lane Allen Rd, Lexington, KY 40504"
+    },
+    {
+      "name": "Paws 4 the Cause",
+      "website_url": "https://www.paws4thecause.com/",
+      "phone": "859-619-7704",
+      "email": "info@paws4thecause.com",
+      "address_text": "201 Olympic Basin, Nicholasville, KY 40356"
+    },
+    {
+      "name": "Halfway Home Rescue",
+      "website_url": "https://www.halfwayhomerescueky.com/",
+      "phone": null,
+      "email": "halfwayhomerescueky@gmail.com",
+      "address_text": "PO Box 54932, Lexington, KY 40555"
+    },
+    {
+      "name": "Kentucky SAVE",
+      "website_url": "https://www.kentuckysave.org/",
+      "phone": "859-576-4072",
+      "email": "kentuckysave@gmail.com",
+      "address_text": "PO Box 54722, Lexington, KY 40555"
+    },
+    {
+      "name": "Friends of the Animals",
+      "website_url": "http://friendsoftheanimals-ky.org/",
+      "phone": "859-338-3486",
+      "email": "friends.info@yahoo.com",
+      "address_text": "PO Box 910243, Lexington, KY 40591"
+    },
+    {
+      "name": "Bluegrass Basset Rescue",
+      "website_url": "https://www.bluegrassbassetrescue.org/",
+      "phone": "859-317-1428",
+      "email": "bluegrassbassetrescue@gmail.com",
+      "address_text": "PO Box 910124, Lexington, KY 40591"
+    },
+    {
+      "name": "LBARK (Lexington Bluegrass Area Rescue Kitties)",
+      "website_url": "https://lbark.org/",
+      "phone": null,
+      "email": "info@lbark.org",
+      "address_text": "PO Box 54522, Lexington, KY 40555"
+    },
+    {
+      "name": "Woodford Humane Society",
+      "website_url": "https://www.woodfordhumane.org/",
+      "phone": "859-873-5491",
+      "email": "info@woodfordhumane.org",
+      "address_text": "265 Industrial Rd, Versailles, KY 40383"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Lexington, KY",
+    "Lost & Found Pets of Central Kentucky",
+    "Lexington, KY - Lost Dogs, Cats & Pets",
+    "Lost and Found Pets of Fayette County, Kentucky",
+    "Lost & Found Pets of the Bluegrass",
+    "Lost and Found Pets in Lexington KY"
+  ],
+  "social_groups": []
+}

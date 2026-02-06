@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "ENG",
+    "province_slug": "england",
+    "city_name": "Birmingham",
+    "city_slug": "birmingham",
+    "canonical_path": "/united-kingdom/england/birmingham",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "Birmingham City Council Stray Dog Service",
+      "website_url": "https://www.birmingham.gov.uk/info/20005/public_health/165/stray_dogs",
+      "phone": "0121 303 6007",
+      "email": "dogwardens@birmingham.gov.uk",
+      "address_text": "1 Lancaster Circus, Birmingham, B4 7DJ"
+    },
+    {
+      "name": "RSPCA Birmingham Animal Centre",
+      "website_url": "https://www.rspca.org.uk/local/birmingham-animal-centre",
+      "phone": "0300 123 8585",
+      "email": "birminghamanimalcentre@rspca.org.uk",
+      "address_text": "Newbrook Farm, Frankley Green Lane, Birmingham, B32 4AX"
+    },
+    {
+      "name": "Birmingham Dogs Home",
+      "website_url": "https://www.birminghamdogshome.org.uk",
+      "phone": "0121 643 5211",
+      "email": "info@birminghamdogshome.org.uk",
+      "address_text": "Catherine-de-Barnes Lane, Catherine-de-Barnes, Solihull, B92 0DJ"
+    },
+    {
+      "name": "Dogs Trust Kenilworth",
+      "website_url": "https://www.dogstrust.org.uk/rehoming/our-centres/kenilworth",
+      "phone": "0303 003 0000",
+      "email": "info@dogstrust.org.uk",
+      "address_text": "Honiley, Kenilworth, CV8 1NP"
+    },
+    {
+      "name": "Cats Protection - Birmingham Adoption Centre",
+      "website_url": "https://www.cats.org.uk/birmingham",
+      "phone": "01564 822020",
+      "email": "birmingham@cats.org.uk",
+      "address_text": "Packhorse Lane, Hollywood, Birmingham, B47 5DH"
+    },
+    {
+      "name": "Wythall Animal Rescue",
+      "website_url": "https://www.wythallanimalrescue.org",
+      "phone": "01564 823288",
+      "email": "info@wythallanimalrescue.org.uk",
+      "address_text": "Middle Lane, King's Norton, Birmingham, B38 0DU"
+    },
+    {
+      "name": "Hollytrees Animal Rescue Trust",
+      "website_url": "https://www.hollytrees.org.uk",
+      "phone": "01564 823244",
+      "email": "info@hollytrees.org.uk",
+      "address_text": "Packhorse Lane, Hollywood, Birmingham, B47 5DH"
+    },
+    {
+      "name": "The Animal House Rescue",
+      "website_url": "http://www.theanimalhouserescue.org",
+      "phone": "0121 475 2843",
+      "email": "info@theanimalhouserescue.org",
+      "address_text": "PO Box 12890, Birmingham, B31 4JG"
+    },
+    {
+      "name": "Cramar Cat Sanctuary",
+      "website_url": "https://www.cramarcats.org.uk",
+      "phone": "0121 445 4539",
+      "email": "cramarcats@gmail.com",
+      "address_text": "Redditch Road, Hopwood, Birmingham, B48 7TR"
+    },
+    {
+      "name": "Mid West Cat Shelter",
+      "website_url": "https://www.midwestcatshelter.org.uk",
+      "phone": "07817 101165",
+      "email": "info@midwestcatshelter.org.uk",
+      "address_text": "Stourbridge, West Midlands, DY8 1XU"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Birmingham UK",
+    "Birmingham Lost and Found Pets",
+    "Lost and Found Pets - Birmingham and West Midlands",
+    "Birmingham Stray / Lost and Found Dogs",
+    "Lost and Found Cats Birmingham",
+    "Lost and Found Pets South Birmingham",
+    "Sutton Coldfield & North Birmingham Lost and Found Pets",
+    "Lost and Found Pets Erdington"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "ENG",
+    "province_slug": "england",
+    "city_name": "Plymouth",
+    "city_slug": "plymouth",
+    "canonical_path": "/united-kingdom/england/plymouth",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "Plymouth City Council Dog Warden",
+      "website_url": "https://www.plymouth.gov.uk/lost-and-found-dogs",
+      "phone": "01752 668000",
+      "email": "public.protection@plymouth.gov.uk",
+      "address_text": "Ballard House, West Hoe Road, Plymouth PL1 3BJ"
+    },
+    {
+      "name": "Gables Dogs & Cats Home",
+      "website_url": "https://www.gablesfarm.org.uk",
+      "phone": "01752 331602",
+      "email": "info@gablesfarm.org.uk",
+      "address_text": "204 Merafield Road, Plymouth PL7 1UQ"
+    },
+    {
+      "name": "Woodside Animal Welfare Trust",
+      "website_url": "https://www.woodsideanimalwelfare.org.uk",
+      "phone": "01752 347503",
+      "email": "elfordleigh@woodsideanimalwelfare.org.uk",
+      "address_text": "Elfordleigh, Plympton, Plymouth PL7 5ED"
+    },
+    {
+      "name": "RSPCA Plymouth & South West Devon Branch",
+      "website_url": "https://www.rspca.org.uk/local/plymouth-and-south-west-devon-branch",
+      "phone": "01752 227164",
+      "email": "animals@rspcaplymouth.org.uk",
+      "address_text": "10-12 Seymour Road, Plympton, Plymouth PL7 4NX"
+    },
+    {
+      "name": "Cats Protection - Plymouth & District Branch",
+      "website_url": "https://www.cats.org.uk/plymouth",
+      "phone": "0345 371 2626",
+      "email": "enquiries@plymouth.cats.org.uk",
+      "address_text": null
+    },
+    {
+      "name": "Margaret Green Animal Rescue - Wingletang Centre",
+      "website_url": "https://www.margaretgreenanimalrescue.org.uk",
+      "phone": "01822 810215",
+      "email": "wingletang@mgar.org.uk",
+      "address_text": "Brentor Road, Heathfield, Tavistock PL19 0LF"
+    },
+    {
+      "name": "Animals in Distress",
+      "website_url": "https://www.animalsindistress.uk.com",
+      "phone": "01803 812142",
+      "email": "info@animalsindistress.uk.com",
+      "address_text": "Biltor, Edgelands Lane, Ipplepen, TQ12 5UG"
+    },
+    {
+      "name": "Blue Cross Tiverton Rehoming Centre",
+      "website_url": "https://www.bluecross.org.uk/devon-tiverton-rehoming-centre",
+      "phone": "0300 777 1560",
+      "email": "tiverton@bluecross.org.uk",
+      "address_text": "Chilton Gate, Bickleigh, Tiverton EX16 8RS"
+    },
+    {
+      "name": "Greyhound Trust South Devon",
+      "website_url": "https://www.greyhoundtrust.org.uk/regional-branches/south-devon",
+      "phone": "01803 392550",
+      "email": "southdevon@greyhoundtrust.org.uk",
+      "address_text": null
+    },
+    {
+      "name": "South West German Shepherd Rescue",
+      "website_url": "https://www.swgsr.org.uk",
+      "phone": "07703 400497",
+      "email": "swgsr@outlook.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Plymouth",
+    "Missing and Found Pets in and around Plymouth",
+    "Plymouth UK - Lost and Found Pets",
+    "Lost and Found Cats Plymouth",
+    "Lost and Found Cats In Plymouth UK",
+    "Lost and Found Dogs Plymouth & South Devon",
+    "Plympton & Plymstock Lost and Found Pets",
+    "Ivybridge & Plymouth Lost and Found Pets"
+  ],
+  "social_groups": []
+}

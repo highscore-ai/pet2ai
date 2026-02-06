@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CAN",
+    "country_slug": "canada",
+    "province_code": "BC",
+    "province_slug": "british-columbia",
+    "city_name": "Burnaby",
+    "city_slug": "burnaby",
+    "canonical_path": "/canada/british-columbia/burnaby",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "City of Burnaby Animal Services",
+      "website_url": "https://www.burnaby.ca/services-and-payments/safety-and-emergencies/animal-services",
+      "phone": "604-294-7200",
+      "email": "dogs@burnaby.ca",
+      "address_text": "3202 Norland Ave, Burnaby, BC V5B 3A6"
+    },
+    {
+      "name": "BC SPCA Burnaby Community Animal Centre",
+      "website_url": "https://spca.bc.ca/locations/burnaby/",
+      "phone": "604-291-7201",
+      "email": "burnaby@spca.bc.ca",
+      "address_text": "3202 Norland Ave, Burnaby, BC V5B 3A6"
+    },
+    {
+      "name": "BC SPCA Vancouver Community Animal Centre",
+      "website_url": "https://spca.bc.ca/locations/vancouver/",
+      "phone": "604-879-7721",
+      "email": "vancouver@spca.bc.ca",
+      "address_text": "1205 East 7th Ave, Vancouver, BC V5T 1R1"
+    },
+    {
+      "name": "VOKRA - Vancouver Orphan Kitten Rescue Association",
+      "website_url": "https://www.vokra.ca",
+      "phone": "604-731-2913",
+      "email": "lost@vokra.ca",
+      "address_text": "2028 Wall St, Vancouver, BC V5L 1B1"
+    },
+    {
+      "name": "Action for Animals in Distress Society",
+      "website_url": "https://actionforanimals.net",
+      "phone": "604-433-5241",
+      "email": "info@actionforanimals.net",
+      "address_text": "P.O. Box 82241, Burnaby, BC V5C 5P7"
+    },
+    {
+      "name": "RainCoast Dog Rescue Society",
+      "website_url": "https://raincoastdogrescue.com",
+      "phone": null,
+      "email": "raincoastdogrescue@gmail.com",
+      "address_text": "Vancouver, BC"
+    },
+    {
+      "name": "Cat Therapy and Rescue Society",
+      "website_url": "https://cattherapyandrescue.com",
+      "phone": null,
+      "email": "info@cattherapyandrescue.com",
+      "address_text": "118-20208 50 Ave, Langley, BC V3A 3T1"
+    },
+    {
+      "name": "HugABull Advocacy & Rescue Society",
+      "website_url": "https://hugabull.com",
+      "phone": null,
+      "email": "info@hugabull.com",
+      "address_text": "PO Box 21634, Vancouver, BC V5L 5G3"
+    },
+    {
+      "name": "Loved at Last Dog Rescue",
+      "website_url": "https://www.lovedatlastdogrescue.ca",
+      "phone": null,
+      "email": "info@lovedatlastdogrescue.ca",
+      "address_text": "14818 60 Ave, Surrey, BC V3S 1R8"
+    },
+    {
+      "name": "New Westminster Animal Shelter",
+      "website_url": "https://www.newwestcity.ca/services/animal-services",
+      "phone": "604-519-2008",
+      "email": "shelter@newwestcity.ca",
+      "address_text": "420 Boyne St, New Westminster, BC V3M 5K3"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Burnaby",
+    "Lost and Found Pets - Metro Vancouver",
+    "Missing Pets in BC",
+    "Lost Dogs BC",
+    "Lost & Found Cats of the Lower Mainland",
+    "Lost and Found Pets Vancouver, BC & Surrounding Areas",
+    "ROAM BC",
+    "Burnaby Community - Missing & Found Pets"
+  ],
+  "social_groups": []
+}

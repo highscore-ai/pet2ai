@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "McAllen",
+    "city_slug": "mcallen",
+    "canonical_path": "/united-states/texas/mcallen",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Palm Valley Animal Society",
+      "website_url": "https://www.pvastx.org",
+      "phone": "956-686-1141",
+      "email": "info@pvastx.org",
+      "address_text": "2501 W Trenton Rd, Edinburg, TX 78539"
+    },
+    {
+      "name": "McAllen Animal Control",
+      "website_url": "https://www.mcallen.net/departments/health/animal-control",
+      "phone": "956-681-1900",
+      "email": null,
+      "address_text": "300 S 15th St, McAllen, TX 78501"
+    },
+    {
+      "name": "Yaqui Animal Rescue",
+      "website_url": "https://yaquianimalrescue.com",
+      "phone": "956-600-3490",
+      "email": "yaquianimalrescue@gmail.com",
+      "address_text": "7216 FM 886, Sullivan City, TX 78595"
+    },
+    {
+      "name": "AristoCat Rescue",
+      "website_url": "https://www.aristocatrescue.org",
+      "phone": null,
+      "email": "info@aristocatrescue.org",
+      "address_text": null
+    },
+    {
+      "name": "Pawsitive Hearts Pet Rescue",
+      "website_url": "https://www.pawsitivehearts.org",
+      "phone": null,
+      "email": "pawsitivehearts@outlook.com",
+      "address_text": null
+    },
+    {
+      "name": "Border Animal Rescue",
+      "website_url": "https://www.borderanimalrescue.org",
+      "phone": "956-432-5561",
+      "email": "borderanimalrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Don't Forget Us Pet Rescue",
+      "website_url": "https://www.dontforgetuspetrescue.com",
+      "phone": null,
+      "email": "dontforgetuspetrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "RGV Pet Outreach",
+      "website_url": "https://www.rgvpetoutreach.org",
+      "phone": "956-222-3532",
+      "email": "rgvpo.contactus@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Recycled RGV",
+      "website_url": "https://recycledrgv.org",
+      "phone": "956-240-6644",
+      "email": "recycledrgv@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Rio Grande Valley Humane Society",
+      "website_url": "https://www.rgvhs.org",
+      "phone": "956-365-3353",
+      "email": "info@rgvhs.org",
+      "address_text": "1106 Markowsky Ave, Harlingen, TX 78550"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets McAllen/Mission/Edinburg/Pharr",
+    "RGV Lost and Found Pets",
+    "Lost and Found Pets of the Rio Grande Valley",
+    "Lost & Found Pets of McAllen, TX",
+    "McAllen/Mission Lost and Found Pets",
+    "Lost and Found Pets South Texas",
+    "Lost and Found Pets of Hidalgo County",
+    "RGV Lost & Found Pets and Sightings"
+  ],
+  "social_groups": []
+}

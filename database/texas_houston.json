@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Houston",
+    "city_slug": "houston",
+    "canonical_path": "/united-states/texas/houston",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "BARC Animal Shelter & Adoptions",
+      "website_url": "https://www.houstontx.gov/barc/",
+      "phone": "713-222-3737",
+      "email": "barc@houstontx.gov",
+      "address_text": "3300 Carr St, Houston, TX 77026"
+    },
+    {
+      "name": "Harris County Pets",
+      "website_url": "https://www.countypets.com/",
+      "phone": "281-999-3191",
+      "email": "hcp@phs.hctx.net",
+      "address_text": "612 Canino Rd, Houston, TX 77076"
+    },
+    {
+      "name": "Houston Humane Society",
+      "website_url": "https://www.houstonhumane.org/",
+      "phone": "713-433-6421",
+      "email": "info@houstonhumane.org",
+      "address_text": "14700 Almeda Rd, Houston, TX 77053"
+    },
+    {
+      "name": "Houston SPCA",
+      "website_url": "https://houstonspca.org/",
+      "phone": "713-869-7722",
+      "email": "info@houstonspca.org",
+      "address_text": "7007 Old Katy Rd, Houston, TX 77024"
+    },
+    {
+      "name": "Citizens for Animal Protection (CAP)",
+      "website_url": "https://www.cap4pets.org/",
+      "phone": "281-497-0591",
+      "email": "info@cap4pets.org",
+      "address_text": "17555 Katy Fwy, Houston, TX 77094"
+    },
+    {
+      "name": "Friends For Life Animal Shelter",
+      "website_url": "https://friends4life.org/",
+      "phone": "713-863-9835",
+      "email": "info@friends4life.org",
+      "address_text": "107 E 22nd St, Houston, TX 77008"
+    },
+    {
+      "name": "Special Pals",
+      "website_url": "https://specialpals.org/",
+      "phone": "281-579-7387",
+      "email": "info@specialpals.org",
+      "address_text": "3830 Greenhouse Rd, Houston, TX 77084"
+    },
+    {
+      "name": "Houston Pet Alive!",
+      "website_url": "https://www.houstonpetalive.org/",
+      "phone": "832-786-9310",
+      "email": "info@houstonpetalive.org",
+      "address_text": "2800 Antoine Dr, Houston, TX 77092"
+    },
+    {
+      "name": "K-9 Angels Rescue",
+      "website_url": "https://www.k9angelsrescue.org/",
+      "phone": null,
+      "email": "info@k9angelsrescue.org",
+      "address_text": "1215 Bevis St, Houston, TX 77008"
+    },
+    {
+      "name": "ADORE Houston",
+      "website_url": "https://www.adorehouston.org/",
+      "phone": "281-923-2851",
+      "email": "info@adorehouston.org",
+      "address_text": "PO Box 70557, Houston, TX 77270"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Houston, Texas",
+    "Houston Lost and Found Pets",
+    "Lost & Found Pets Houston/Harris County",
+    "Lost and Found Pets Houston Area",
+    "Houston Lost Dogs, Cats & Pets",
+    "Lost and Found Pets of Inner Loop Houston",
+    "Lost and Found Pets North Houston",
+    "LOST AND FOUND PETS - HOUSTON & SURROUNDING AREAS"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Oceanside",
+    "city_slug": "oceanside",
+    "canonical_path": "/united-states/california/oceanside",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "San Diego Humane Society (Oceanside Campus)",
+      "website_url": "https://www.sdhumane.org",
+      "phone": "(619) 299-7012",
+      "email": "info@sdhumane.org",
+      "address_text": "2905 San Luis Rey Rd, Oceanside, CA 92058"
+    },
+    {
+      "name": "Rancho Coastal Humane Society",
+      "website_url": "https://rchumanesociety.org",
+      "phone": "(760) 753-6413",
+      "email": "info@rchumanesociety.org",
+      "address_text": "389 Requeza St, Encinitas, CA 92024"
+    },
+    {
+      "name": "Last Chance at Life",
+      "website_url": "https://lastchanceatlife.org",
+      "phone": "(442) 615-7437",
+      "email": "info@lastchanceatlife.org",
+      "address_text": "3314 Mission Ave, Oceanside, CA 92058"
+    },
+    {
+      "name": "Helen Woodward Animal Center",
+      "website_url": "https://animalcenter.org",
+      "phone": "(858) 756-4117",
+      "email": "info@animalcenter.org",
+      "address_text": "6461 El Apajo, Rancho Santa Fe, CA 92067"
+    },
+    {
+      "name": "Amazing Strays Rescue",
+      "website_url": "https://www.amazingstraysrescue.org",
+      "phone": null,
+      "email": "info@amazingstraysrescue.org",
+      "address_text": null
+    },
+    {
+      "name": "The Rescued Dog",
+      "website_url": "https://therescueddog.org",
+      "phone": "(619) 356-3390",
+      "email": "info@therescueddog.org",
+      "address_text": null
+    },
+    {
+      "name": "Lionel’s Legacy",
+      "website_url": "https://lionelslegacyrescue.org",
+      "phone": "(619) 212-5623",
+      "email": "info@lionelslegacy.org",
+      "address_text": null
+    },
+    {
+      "name": "Frosted Faces Foundation",
+      "website_url": "https://frostedfacesfoundation.org",
+      "phone": "(714) 914-9464",
+      "email": "info@frostedfacesfoundation.org",
+      "address_text": "1448 Pine St, Ramona, CA 92065"
+    },
+    {
+      "name": "Feral Cat Coalition",
+      "website_url": "https://www.feralcat.com",
+      "phone": "(619) 752-4275",
+      "email": "fcc@feralcat.com",
+      "address_text": "9528 Miramar Rd, San Diego, CA 92126"
+    },
+    {
+      "name": "Scratch My Belly",
+      "website_url": "https://www.scratchmybelly.org",
+      "phone": null,
+      "email": "info@scratchmybelly.org",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Oceanside, CA",
+    "Lost and Found Pets of North County San Diego (Vista, Oceanside, Carlsbad)",
+    "Lost and Found Pets San Diego",
+    "Lost and Found Pets North County San Diego",
+    "Oceanside Lost and Found Pets",
+    "Lost and Found Pets in Oceanside and Vista CA",
+    "San Diego County Lost and Found Pets",
+    "Oceanside - Lost & Found Pets - California"
+  ],
+  "social_groups": []
+}

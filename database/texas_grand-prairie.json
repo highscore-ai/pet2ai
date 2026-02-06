@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Grand Prairie",
+    "city_slug": "grand-prairie",
+    "canonical_path": "/united-states/texas/grand-prairie",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Grand Prairie Animal Services",
+      "website_url": "https://www.gptx.org/city-government/city-departments/animal-services",
+      "phone": "972-237-8575",
+      "email": "aservices@gptx.org",
+      "address_text": "2222 W. Warrior Trail, Grand Prairie, TX 75052"
+    },
+    {
+      "name": "SPCA of Texas",
+      "website_url": "https://spca.org",
+      "phone": "214-742-7722",
+      "email": "spca@spca.org",
+      "address_text": "2400 Lone Star Dr, Dallas, TX 75212"
+    },
+    {
+      "name": "Humane Society of North Texas",
+      "website_url": "https://www.hsnt.org",
+      "phone": "817-332-2140",
+      "email": "info@hsnt.org",
+      "address_text": "1840 E Lancaster Ave, Fort Worth, TX 76103"
+    },
+    {
+      "name": "Arlington Animal Services",
+      "website_url": "https://www.arlingtontx.gov/city_hall/departments/animal_services",
+      "phone": "817-459-5898",
+      "email": "animalservices@arlingtontx.gov",
+      "address_text": "1000 S.E. Green Oaks Blvd, Arlington, TX 76018"
+    },
+    {
+      "name": "Dallas Animal Services",
+      "website_url": "https://bedallas90.org",
+      "phone": "214-670-6800",
+      "email": "dasadopt@dallascityhall.com",
+      "address_text": "1818 N Westmoreland Rd, Dallas, TX 75212"
+    },
+    {
+      "name": "Operation Kindness",
+      "website_url": "https://www.operationkindness.org",
+      "phone": "972-418-7297",
+      "email": "ok@operationkindness.org",
+      "address_text": "3201 Earhart Dr, Carrollton, TX 75006"
+    },
+    {
+      "name": "Friends of Grand Prairie Animals",
+      "website_url": "http://www.fogpa.org",
+      "phone": "972-237-8575",
+      "email": "info@fogpa.org",
+      "address_text": "2222 W. Warrior Trail, Grand Prairie, TX 75052"
+    },
+    {
+      "name": "Tassie's Hope",
+      "website_url": "https://tassieshope.org",
+      "phone": null,
+      "email": "tassieshope@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Apollo Support & Rescue",
+      "website_url": "https://apollosupportandrescue.org",
+      "phone": "817-658-9738",
+      "email": "asrapplications@gmail.com",
+      "address_text": "1170 Dove Court, Justin, TX 76247"
+    },
+    {
+      "name": "Dallas Cat Lady Adoptions",
+      "website_url": "https://dallascatlady.org",
+      "phone": null,
+      "email": "adoptions@dallascatlady.org",
+      "address_text": "PO Box 171263, Dallas, TX 75217"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Grand Prairie, TX",
+    "Grand Prairie TX - Lost & Found Pets",
+    "Lost and Found Pets of Grand Prairie, Texas",
+    "Lost and Found Pets Arlington / Grand Prairie / Mansfield",
+    "DFW Lost and Found Pets",
+    "LOST AND FOUND PETS IN DFW",
+    "Lost and Found Pets North Texas"
+  ],
+  "social_groups": []
+}

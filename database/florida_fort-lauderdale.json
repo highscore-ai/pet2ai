@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "FL",
+    "province_slug": "florida",
+    "city_name": "Fort Lauderdale",
+    "city_slug": "fort-lauderdale",
+    "canonical_path": "/united-states/florida/fort-lauderdale",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Broward County Animal Care",
+      "website_url": "https://www.broward.org/Animal",
+      "phone": "954-359-1313",
+      "email": "animalcare@broward.org",
+      "address_text": "2400 SW 42nd St, Fort Lauderdale, FL 33312"
+    },
+    {
+      "name": "Humane Society of Broward County",
+      "website_url": "https://hsbroward.com",
+      "phone": "954-989-3977",
+      "email": "info@hsbroward.com",
+      "address_text": "2070 Griffin Rd, Fort Lauderdale, FL 33312"
+    },
+    {
+      "name": "Abandon Pet Rescue",
+      "website_url": "https://www.abandonpetrescue.org",
+      "phone": "954-728-9010",
+      "email": "info@abandonpetrescue.org",
+      "address_text": "1137 NE 9th Ave, Fort Lauderdale, FL 33304"
+    },
+    {
+      "name": "Good Karma Pet Rescue",
+      "website_url": "https://www.goodkarmapetrescue.org",
+      "phone": "754-200-1738",
+      "email": "info@goodkarmapetrescue.org",
+      "address_text": "3100 NW 19th Terrace, Pompano Beach, FL 33064"
+    },
+    {
+      "name": "Saving Sage Animal Rescue Foundation",
+      "website_url": "https://www.savingsagerescue.org",
+      "phone": "954-530-1508",
+      "email": "savingsagefoundation@gmail.com",
+      "address_text": "2090 SW 71st Terrace, Davie, FL 33317"
+    },
+    {
+      "name": "Everglades Angels Dog Rescue",
+      "website_url": "https://evergladesangelsdogrescue.org",
+      "phone": "800-511-3647",
+      "email": "info@evergladesangelsdogrescue.org",
+      "address_text": "1131 SW 31st Ave, Fort Lauderdale, FL 33312"
+    },
+    {
+      "name": "Grateful Paws Dog & Cat Rescue",
+      "website_url": "https://gratefulpaws.org",
+      "phone": "954-462-8840",
+      "email": "info@gratefulpaws.org",
+      "address_text": "PO Box 2276, Fort Lauderdale, FL 33303"
+    },
+    {
+      "name": "Beyond Nine Cat Rescue",
+      "website_url": "https://www.beyondninecatrescue.org",
+      "phone": "954-314-7264",
+      "email": "beyondnine@gmail.com",
+      "address_text": "3201 W Commercial Blvd #108, Fort Lauderdale, FL 33309"
+    },
+    {
+      "name": "Wonder Paws Rescue",
+      "website_url": "https://www.wonderpawsrescue.com",
+      "phone": "954-701-4431",
+      "email": "info@wonderpawsrescue.com",
+      "address_text": "PO Box 21251, Fort Lauderdale, FL 33335"
+    },
+    {
+      "name": "Lady Luck Animal Rescue",
+      "website_url": "https://www.ladyluckanimalrescue.org",
+      "phone": "754-222-6377",
+      "email": "ladyluckanimalrescue@gmail.com",
+      "address_text": "3159 NW 20th Ave, Fort Lauderdale, FL 33311"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Fort Lauderdale",
+    "Broward County Lost and Found Pets",
+    "LOST AND FOUND PETS IN BROWARD COUNTY FLORIDA",
+    "Lost & Found Pets of Broward County, FL",
+    "Lost and Found Cats of Broward County",
+    "Lost and Found Dogs of Broward County",
+    "South Florida Lost and Found Pets"
+  ],
+  "social_groups": []
+}

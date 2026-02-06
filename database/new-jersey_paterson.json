@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NJ",
+    "province_slug": "new-jersey",
+    "city_name": "Paterson",
+    "city_slug": "paterson",
+    "canonical_path": "/united-states/new-jersey/paterson",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Paterson Animal Control",
+      "website_url": "https://www.patersonnj.gov/department/division.php?structureid=17",
+      "phone": "(973) 881-3640",
+      "email": null,
+      "address_text": "441 Broadway, Paterson, NJ 07501"
+    },
+    {
+      "name": "Friends of the Paterson Animal Shelter",
+      "website_url": "https://www.fpasnj.org/",
+      "phone": "(973) 333-3331",
+      "email": "friends@fpasnj.org",
+      "address_text": "441 Broadway, Paterson, NJ 07501"
+    },
+    {
+      "name": "Wayne Animal Shelter",
+      "website_url": "https://waynetownship.com/animal-shelter.html",
+      "phone": "(973) 694-0767",
+      "email": "animalshelter@waynetownship.com",
+      "address_text": "201 Pompton Plains Crossroad, Wayne, NJ 07470"
+    },
+    {
+      "name": "Ramapo-Bergen Animal Refuge, Inc.",
+      "website_url": "https://rbari.org/",
+      "phone": "(201) 337-5180",
+      "email": "adopt@rbari.org",
+      "address_text": "2 Shelter Lane, Oakland, NJ 07436"
+    },
+    {
+      "name": "FOWA Rescue",
+      "website_url": "https://fowarescue.org/",
+      "phone": "(973) 902-7515",
+      "email": "fowarescue@yahoo.com",
+      "address_text": "PO Box 3701, Wayne, NJ 07470"
+    },
+    {
+      "name": "St. Hubert's Animal Welfare Center",
+      "website_url": "https://www.sthuberts.org/",
+      "phone": "(973) 377-2295",
+      "email": "info@sthuberts.org",
+      "address_text": "575 Woodland Ave, Madison, NJ 07940"
+    },
+    {
+      "name": "PAWS Montclair",
+      "website_url": "https://www.pawsmontclair.org/",
+      "phone": "(973) 746-5212",
+      "email": "info@pawsmontclair.org",
+      "address_text": "PO Box 43533, Montclair, NJ 07043"
+    },
+    {
+      "name": "Halfway Home Animal Rescue Team",
+      "website_url": "https://www.hharteam.org/",
+      "phone": null,
+      "email": "halfwayhomeanimalrescueteam@gmail.com",
+      "address_text": "PO Box 412, Short Hills, NJ 07078"
+    },
+    {
+      "name": "Chance at Life Cat Rescue",
+      "website_url": "http://www.chanceatlifecatrescue.com/",
+      "phone": "(201) 982-2219",
+      "email": "chanceatlifecatrescue@gmail.com",
+      "address_text": "PO Box 1148, Wallington, NJ 07057"
+    },
+    {
+      "name": "North Jersey Community Animal Shelter",
+      "website_url": "https://www.bloomingdalenj.net/cit-e-access/webpage.cfm?TID=137&TPID=16463",
+      "phone": "(973) 838-2220",
+      "email": "shelter@bloomingdalenj.net",
+      "address_text": "23 Brandt Lane, Bloomingdale, NJ 07403"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Paterson NJ",
+    "Lost and Found Pets of Passaic County, NJ",
+    "Lost and Found Pets of Clifton, Passaic, & Paterson NJ",
+    "North Jersey Lost and Found Pets",
+    "Lost and Found Pets New Jersey",
+    "NJ Lost and Found Pets",
+    "North Jersey Animal Sightings and Lost and Found",
+    "Lost & Found Pets of Northern NJ"
+  ],
+  "social_groups": []
+}

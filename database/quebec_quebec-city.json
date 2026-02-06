@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "QC",
+    "province_slug": "quebec",
+    "city_name": "Quebec City",
+    "city_slug": "quebec-city",
+    "canonical_path": "/canada/quebec/quebec-city",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "SPA de Québec",
+      "website_url": "https://spadequebec.ca/",
+      "phone": "418-527-9104",
+      "email": "info@spadequebec.ca",
+      "address_text": "1130 Avenue Galilée, Québec, QC G1P 4B7"
+    },
+    {
+      "name": "Services Animaliers de la Rive-Sud (SARS)",
+      "website_url": "https://sars.qc.ca/",
+      "phone": "418-834-4081",
+      "email": "info@sars.qc.ca",
+      "address_text": "1225 Cours de la Martinière, Lévis, QC G6W 5M7"
+    },
+    {
+      "name": "Les Fidèles Moustaches",
+      "website_url": "https://lesfidelesmoustaches.com/",
+      "phone": "418-570-3660",
+      "email": "info@lesfidelesmoustaches.com",
+      "address_text": "1675 Boulevard Wilfrid-Hamel, Québec, QC G1N 3Y7"
+    },
+    {
+      "name": "Refuge Magoo",
+      "website_url": "https://refugemagoo.com/",
+      "phone": "418-496-6330",
+      "email": "refugemagoo@gmail.com",
+      "address_text": "1515 Avenue Jules-Verne, Québec, QC G2G 2R8"
+    },
+    {
+      "name": "Casca Québec",
+      "website_url": "https://cascaquebec.org/",
+      "phone": "581-741-2675",
+      "email": "casca.quebec@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "SOS Félins",
+      "website_url": "http://sosfelins.ca/",
+      "phone": "418-204-5858",
+      "email": "sosfelins@gmail.com",
+      "address_text": "1150 Bd René-Lévesque O, Québec, QC G1S 1V7"
+    },
+    {
+      "name": "Refuge Ann-Sophie",
+      "website_url": "https://refugeannsophie.com/",
+      "phone": "581-308-4122",
+      "email": "refugeannsophie@outlook.com",
+      "address_text": "1675 Bd Wilfrid-Hamel, Québec, QC G1N 3Y7"
+    },
+    {
+      "name": "Adoption Lapins Sans Abri (ALSA)",
+      "website_url": "https://alsalapin.com/",
+      "phone": null,
+      "email": "info@alsalapin.com",
+      "address_text": "341 Rue de l'Espinay, Québec, QC G1L 2J2"
+    },
+    {
+      "name": "Les Chats de la rue",
+      "website_url": "https://leschatsdelarue.com/",
+      "phone": null,
+      "email": "info@leschatsdelarue.com",
+      "address_text": null
+    },
+    {
+      "name": "Refuge l'Arche de Noé",
+      "website_url": "https://refugelarchedenoe.ca/",
+      "phone": "418-831-5085",
+      "email": "info@refugelarchedenoe.ca",
+      "address_text": "3326-B rue de l'Hêtrière, Saint-Augustin-de-Desmaures, QC G3A 2A4"
+    }
+  ],
+  "facebook_groups": [
+    "Animaux perdus et trouvés - Québec",
+    "CHATS perdus / trouvés (Ville de Québec)",
+    "CHIENS perdus / trouvés (Ville de Québec)",
+    "Signalement d'animaux perdus/trouvés Québec et environs",
+    "Animaux Perdus / Trouvés (Ville de Québec)",
+    "Lost and Found Pets of Quebec",
+    "Info Animaux Perdus Trouvés Québec",
+    "SOS Animaux Perdus/Trouvés/Vus Québec"
+  ],
+  "social_groups": []
+}

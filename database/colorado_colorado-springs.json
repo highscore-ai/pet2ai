@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CO",
+    "province_slug": "colorado",
+    "city_name": "Colorado Springs",
+    "city_slug": "colorado-springs",
+    "canonical_path": "/united-states/colorado/colorado-springs",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Humane Society of the Pikes Peak Region",
+      "website_url": "https://www.hsppr.org",
+      "phone": "719-473-1741",
+      "email": "info@hsppr.org",
+      "address_text": "610 Abbot Ln, Colorado Springs, CO 80905"
+    },
+    {
+      "name": "All Breed Rescue & Training",
+      "website_url": "https://www.abrt.org",
+      "phone": "719-264-6460",
+      "email": "info@abrt.org",
+      "address_text": "410 1/2 E Fillmore St, Colorado Springs, CO 80907"
+    },
+    {
+      "name": "National Mill Dog Rescue",
+      "website_url": "https://nmdr.org",
+      "phone": "719-683-3334",
+      "email": "customerservice@nmdr.org",
+      "address_text": "5335 J D Johnson Rd, Peyton, CO 80831"
+    },
+    {
+      "name": "Lucky Dog Rescue",
+      "website_url": "https://www.luckydogcolorado.org",
+      "phone": "719-522-0466",
+      "email": "luckydogrescue@comcast.net",
+      "address_text": "1040 Garden of the Gods Rd, Colorado Springs, CO 80907"
+    },
+    {
+      "name": "From Forgotten to Forever",
+      "website_url": "https://www.forgotten2forever.org",
+      "phone": "719-299-1052",
+      "email": "forgotten2foreverrescue@gmail.com",
+      "address_text": "12229 Voyager Pkwy, Colorado Springs, CO 80921"
+    },
+    {
+      "name": "Dreampower Animal Rescue",
+      "website_url": "https://www.dreampoweranimalrescue.com",
+      "phone": "719-390-7838",
+      "email": "dreampoweranimalrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Happy Cats Haven",
+      "website_url": "https://happycatshaven.org",
+      "phone": "719-362-4600",
+      "email": "info@happycatshaven.org",
+      "address_text": "327 Manitou Ave, Manitou Springs, CO 80829"
+    },
+    {
+      "name": "Look What the Cat Brought In",
+      "website_url": "https://www.lookwhatthecatbroughtin.org",
+      "phone": "719-351-4141",
+      "email": "lwcbicats@gmail.com",
+      "address_text": "2129 E Boulder St, Colorado Springs, CO 80909"
+    },
+    {
+      "name": "Wild Blue Cats!",
+      "website_url": "https://www.wildbluecats.org",
+      "phone": "719-900-2287",
+      "email": "contact@wildbluecats.org",
+      "address_text": "5975 S Academy Blvd Ste 100, Colorado Springs, CO 80906"
+    },
+    {
+      "name": "Teller County Regional Animal Shelter",
+      "website_url": "https://www.tcrascolorado.org",
+      "phone": "719-686-7707",
+      "email": "office@tcrascolorado.com",
+      "address_text": "308 Weaverville Rd, Divide, CO 80814"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets in Colorado Springs",
+    "Colorado Springs Lost & Found Pets",
+    "719 Lost and Found Pets",
+    "Missing Pets of Colorado Springs",
+    "Falcon/Peyton/Colorado Springs Lost and Found Pets",
+    "Lost & Found Pets of El Paso County, CO",
+    "Colorado Springs Neighborhood Lost and Found Pets",
+    "Lost and Found Pets in Colorado Springs (Official)"
+  ],
+  "social_groups": []
+}

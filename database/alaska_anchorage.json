@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "AK",
+    "province_slug": "alaska",
+    "city_name": "Anchorage",
+    "city_slug": "anchorage",
+    "canonical_path": "/united-states/alaska/anchorage",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Anchorage Animal Care and Control",
+      "website_url": "https://www.muni.org/Departments/health/Admin/animal_control/Pages/default.aspx",
+      "phone": "907-343-8122",
+      "email": "acc@muni.org",
+      "address_text": "4711 Elmore Road, Anchorage, AK 99507"
+    },
+    {
+      "name": "Alaska SPCA",
+      "website_url": "https://www.alaskaspca.org",
+      "phone": "907-562-2999",
+      "email": "info@alaskaspca.org",
+      "address_text": "3710 East 20th Avenue, Anchorage, AK 99508"
+    },
+    {
+      "name": "Alaska Humane Society",
+      "website_url": "https://www.adopt-a-cat.org",
+      "phone": "907-344-8808",
+      "email": "info@adopt-a-cat.org",
+      "address_text": "1201 Huffman Road, Anchorage, AK 99515"
+    },
+    {
+      "name": "Friends of Pets",
+      "website_url": "https://www.friendsofpets.org",
+      "phone": "907-562-2535",
+      "email": "info@friendsofpets.org",
+      "address_text": "PO Box 240981, Anchorage, AK 99524"
+    },
+    {
+      "name": "Alaska Animal Rescue Friends (AARF)",
+      "website_url": "https://www.aarfanimalrescue.org",
+      "phone": "907-727-6728",
+      "email": "aarf-ak@hotmail.com",
+      "address_text": "521 W Tudor Rd Suite 101, Anchorage, AK 99503"
+    },
+    {
+      "name": "Alaska Dog & Puppy Rescue",
+      "website_url": "https://www.akdogandpuppyrescue.org",
+      "phone": "907-745-7030",
+      "email": "info@akdpr.com",
+      "address_text": "PO Box 874028, Wasilla, AK 99687"
+    },
+    {
+      "name": "Alaska Cat Adoption Team (ACAT)",
+      "website_url": "https://www.alaskacatadoptionteam.org",
+      "phone": "907-982-2228",
+      "email": "acat@alaskacatadoptionteam.org",
+      "address_text": "PO Box 242693, Anchorage, AK 99524"
+    },
+    {
+      "name": "Straw for Dogs",
+      "website_url": "https://www.strawfordogs.org",
+      "phone": "907-717-5674",
+      "email": "info@strawfordogs.org",
+      "address_text": "PO Box 230756, Anchorage, AK 99523"
+    },
+    {
+      "name": "Clear Creek Cat Rescue",
+      "website_url": "https://www.clearcreekcatrescue.org",
+      "phone": "907-980-8898",
+      "email": "clearcreekcatrescue@gmail.com",
+      "address_text": "PO Box 2315, Eagle River, AK 99577"
+    },
+    {
+      "name": "Mat-Su Borough Animal Care and Regulation",
+      "website_url": "https://www.matsugov.us/departments/animalcare",
+      "phone": "907-761-7501",
+      "email": "animal.care@matsugov.us",
+      "address_text": "9470 E. Chanlyut Circle, Palmer, AK 99645"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Anchorage, Alaska",
+    "Anchorage Pets Lost and Found",
+    "Lost and Found Pets of Mat-Su and Anchorage",
+    "LOST AND FOUND PETS - ANCHORAGE, ALASKA",
+    "Lost and Found Pets - Eagle River / Chugiak / Anchorage",
+    "Lost & Found Pets of Alaska",
+    "Missing Pets of Alaska",
+    "Alaska's Lost and Found Pets"
+  ],
+  "social_groups": []
+}

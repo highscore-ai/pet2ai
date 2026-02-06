@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "BC",
+    "province_slug": "british-columbia",
+    "city_name": "Vancouver",
+    "city_slug": "vancouver",
+    "canonical_path": "/canada/british-columbia/vancouver",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Vancouver Animal Services",
+      "website_url": "https://vancouver.ca/home-property-development/animal-services-and-licensing.aspx",
+      "phone": "604-873-7000",
+      "email": "animalservices@vancouver.ca",
+      "address_text": "1280 Raymur Ave, Vancouver, BC V6A 3L2"
+    },
+    {
+      "name": "BC SPCA Vancouver Community Animal Centre",
+      "website_url": "https://spca.bc.ca/locations/vancouver/",
+      "phone": "604-879-7721",
+      "email": "vancouver@spca.bc.ca",
+      "address_text": "1205 East 7th Avenue, Vancouver, BC V5T 1R1"
+    },
+    {
+      "name": "BC SPCA Provincial Office",
+      "website_url": "https://spca.bc.ca/",
+      "phone": "1-855-622-7722",
+      "email": "info@spca.bc.ca",
+      "address_text": "1245 East 7th Avenue, Vancouver, BC V5T 1R1"
+    },
+    {
+      "name": "Vancouver Orphan Kitten Rescue Association (VOKRA)",
+      "website_url": "https://www.vokra.ca/",
+      "phone": "604-731-2913",
+      "email": "info@vokra.ca",
+      "address_text": "2028 Wall St, Vancouver, BC V5L 1B1"
+    },
+    {
+      "name": "Paws for Hope Animal Foundation",
+      "website_url": "https://www.pawsforhope.org/",
+      "phone": "604-396-9297",
+      "email": "info@pawsforhope.org",
+      "address_text": "PO Box 12152, Vancouver, BC V6R 4N5"
+    },
+    {
+      "name": "Rabbitats Rescue Society",
+      "website_url": "https://rabbitats.org/",
+      "phone": "604-345-8120",
+      "email": "info@rabbitats.org",
+      "address_text": "2125 Main St, Vancouver, BC V5T 3C6"
+    },
+    {
+      "name": "Thank DOG I Am Out Dog Rescue",
+      "website_url": "https://www.thankdogiamout.com/",
+      "phone": "604-737-2384",
+      "email": "info@thankdogiamout.com",
+      "address_text": "141-6200 McKay Avenue, Burnaby, BC V5H 4L7"
+    },
+    {
+      "name": "HugABull Advocacy & Rescue Society",
+      "website_url": "http://hugabull.com/",
+      "phone": null,
+      "email": "info@hugabull.com",
+      "address_text": "PO Box 74533, Vancouver, BC V6K 4P4"
+    },
+    {
+      "name": "Cat Therapy and Rescue Society",
+      "website_url": "https://cattherapyandrescue.com/",
+      "phone": null,
+      "email": "info@cattherapyandrescue.com",
+      "address_text": "1740 W 2nd Ave, Vancouver, BC V6J 1H6"
+    },
+    {
+      "name": "Helping Paw Society",
+      "website_url": "https://helpingpaw.ca/",
+      "phone": null,
+      "email": "helpingpaw@outlook.com",
+      "address_text": "PO Box 11043 Royal Centre, Vancouver, BC V6E 4L7"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Vancouver BC",
+    "Vancouver Lost and Found Pets",
+    "Lower Mainland Lost and Found Pets",
+    "Lost and Found Pets of Greater Vancouver",
+    "Missing & Found Pets of BC",
+    "Lost and Found Pets Lower Mainland",
+    "VOKRA Lost and Found Kitties",
+    "East Vancouver Lost and Found Pets"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "ENG",
+    "province_slug": "england",
+    "city_name": "Leeds",
+    "city_slug": "leeds",
+    "canonical_path": "/united-kingdom/england/leeds",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "Leeds City Council Dog Wardens",
+      "website_url": "https://www.leeds.gov.uk/environmental-health/stray-dogs",
+      "phone": "0113 222 4406",
+      "email": "environmental.health@leeds.gov.uk",
+      "address_text": "Civic Hall, Calverley Street, Leeds LS1 1UR"
+    },
+    {
+      "name": "RSPCA Leeds & Wakefield District Branch",
+      "website_url": "https://www.rspca-leedsandwakefield.org.uk/",
+      "phone": "0113 253 6952",
+      "email": "info@rspcaleedsandwakefield.org.uk",
+      "address_text": "Moor Knoll Lane, East Ardsley, Wakefield WF3 2DX"
+    },
+    {
+      "name": "Dogs Trust Leeds",
+      "website_url": "https://www.dogstrust.org.uk/rehoming/our-centres/leeds",
+      "phone": "0113 281 4920",
+      "email": "info@dogstrust.org.uk",
+      "address_text": "Woodlands Farm, York Road, Leeds LS15 4NL"
+    },
+    {
+      "name": "Cats Protection - Leeds & District Branch",
+      "website_url": "https://www.cats.org.uk/leeds",
+      "phone": "0113 232 6960",
+      "email": "enquiries@leeds.cats.org.uk",
+      "address_text": null
+    },
+    {
+      "name": "Whitehall Dog Rescue",
+      "website_url": "http://www.whitehalldogrescue.org/",
+      "phone": "0113 285 4528",
+      "email": "whitehalldogrescue@gmail.com",
+      "address_text": "Green Farm, Gildersome, Leeds LS27 7QT"
+    },
+    {
+      "name": "Yorkshire Cat Rescue",
+      "website_url": "https://yorkshirecatrescue.org/",
+      "phone": "01535 630111",
+      "email": "admin@yorkshirecatrescue.org",
+      "address_text": "Lower Mead, Keighley BD22 6NR"
+    },
+    {
+      "name": "Aireworth Dogs in Need",
+      "website_url": "https://aireworthdogsinneed.co.uk/",
+      "phone": "07551 891117",
+      "email": "aireworthdogsinneed@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Royston Animal Welfare",
+      "website_url": "https://roystonanimalwelfare.org.uk/",
+      "phone": "07935 911574",
+      "email": "roystonanimalwelfare@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Bramley Cats Rescue",
+      "website_url": "https://bramleycatsrescue.co.uk/",
+      "phone": null,
+      "email": "bramleycats@btinternet.com",
+      "address_text": "Leeds, LS13"
+    },
+    {
+      "name": "Hope Pastures",
+      "website_url": "https://www.hopepastures.org/",
+      "phone": "0113 261 4344",
+      "email": "office@hopepastures.org",
+      "address_text": "Westwood Lane, Leeds LS16 5PH"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Leeds",
+    "Pets Lost and Found Leeds",
+    "Missing and Found Pets in Leeds",
+    "Leeds Pets: Lost, Found and Sighted",
+    "Cats Lost and Found Leeds",
+    "Lost and Found Pets LS",
+    "Dogs Lost and Found Leeds",
+    "Leeds & West Yorkshire Lost / Found Pets"
+  ],
+  "social_groups": []
+}

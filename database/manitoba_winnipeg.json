@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "MB",
+    "province_slug": "manitoba",
+    "city_name": "Winnipeg",
+    "city_slug": "winnipeg",
+    "canonical_path": "/canada/manitoba/winnipeg",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Winnipeg Animal Services",
+      "website_url": "https://www.winnipeg.ca/animalservices",
+      "phone": "204-986-2155",
+      "email": "animalservices@winnipeg.ca",
+      "address_text": "1057 Logan Ave, Winnipeg, MB R3E 3N8"
+    },
+    {
+      "name": "Winnipeg Humane Society",
+      "website_url": "https://winnipeghumanesociety.ca",
+      "phone": "204-982-2021",
+      "email": "reception@winnipeghumanesociety.ca",
+      "address_text": "45 Hurst Way, Winnipeg, MB R3T 0R3"
+    },
+    {
+      "name": "D'Arcy's Animal Rescue Centre",
+      "website_url": "https://www.darcysarc.ca",
+      "phone": "204-888-2266",
+      "email": "info@darcysarc.ca",
+      "address_text": "730B Century St, Winnipeg, MB R3H 0M1"
+    },
+    {
+      "name": "Winnipeg Pet Rescue Shelter",
+      "website_url": "https://winnipegpetrescue.com",
+      "phone": "204-832-7387",
+      "email": "petrescue@shaw.ca",
+      "address_text": "3062 Portage Ave, Winnipeg, MB R3K 0Y1"
+    },
+    {
+      "name": "Craig Street Cats",
+      "website_url": "https://www.craigstreetcats.ca",
+      "phone": "204-421-1919",
+      "email": "info@craigstreetcats.ca",
+      "address_text": "16-1421 St. James St, Winnipeg, MB R3H 0Y9"
+    },
+    {
+      "name": "Manitoba Mutts Dog Rescue",
+      "website_url": "https://www.manitobamutts.org",
+      "phone": null,
+      "email": "info@manitobamutts.org",
+      "address_text": null
+    },
+    {
+      "name": "Manitoba Underdogs Rescue",
+      "website_url": "https://www.manitobaunderdogs.org",
+      "phone": null,
+      "email": "info@manitobaunderdogs.org",
+      "address_text": null
+    },
+    {
+      "name": "Hull's Haven-Free Spirit Rescue",
+      "website_url": "https://www.hullshaven.org",
+      "phone": "204-226-0690",
+      "email": "hullshaven@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Before the Bridge Senior K9 Rescue",
+      "website_url": "https://www.btbrescue.ca",
+      "phone": "204-290-7940",
+      "email": "info@btbrescue.ca",
+      "address_text": null
+    },
+    {
+      "name": "Penny's All Breed Animal Rescue",
+      "website_url": "https://www.pennysallbreedanimalrescue.ca",
+      "phone": "204-291-7505",
+      "email": "pennysallbreedanimalrescue@gmail.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Winnipeg Lost Dog Alert",
+    "Lost and Found Pets of Winnipeg and Manitoba",
+    "Winnipeg Cat Alert",
+    "Winnipeg & Area Lost and Found Pets",
+    "Transcona Lost & Found Pets",
+    "St. Vital Lost and Found Pets",
+    "Charleswood Lost & Found Pets",
+    "St. James Lost and Found Pets"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "AL",
+    "province_slug": "alabama",
+    "city_name": "Huntsville",
+    "city_slug": "huntsville",
+    "canonical_path": "/united-states/alabama/huntsville",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Huntsville Animal Services",
+      "website_url": "https://www.huntsvilleal.gov/environment/animal-services/",
+      "phone": "256-883-3782",
+      "email": "animalservices@huntsvilleal.gov",
+      "address_text": "4950 Triana Blvd SW, Huntsville, AL 35805"
+    },
+    {
+      "name": "Madison County Animal Control",
+      "website_url": "https://www.madisoncountyal.gov/departments/animal-control",
+      "phone": "256-532-1519",
+      "email": null,
+      "address_text": "100 North Side Square, Huntsville, AL 35801"
+    },
+    {
+      "name": "Greater Huntsville Humane Society",
+      "website_url": "https://ghhs.org/",
+      "phone": "256-881-8081",
+      "email": "info@ghhs.org",
+      "address_text": "2812 Johnson Rd SW, Huntsville, AL 35805"
+    },
+    {
+      "name": "Madison City Animal Control",
+      "website_url": "https://www.madisonal.gov/117/Animal-Control",
+      "phone": "256-722-7190",
+      "email": null,
+      "address_text": "100 Hughes Rd, Madison, AL 35758"
+    },
+    {
+      "name": "A New Leash on Life",
+      "website_url": "https://anewleash.org/",
+      "phone": "256-489-7387",
+      "email": "pets@anewleash.org",
+      "address_text": "707 Andrew Jackson Way NE, Huntsville, AL 35801"
+    },
+    {
+      "name": "Ark Inc. Shelter",
+      "website_url": "https://www.arkinc.org/",
+      "phone": "256-851-4088",
+      "email": "arkinfo@arkinc.org",
+      "address_text": "139 Bo Cole Rd NW, Huntsville, AL 35806"
+    },
+    {
+      "name": "Friends of Rescue",
+      "website_url": "https://forrescue.net/",
+      "phone": null,
+      "email": "info@forrescue.net",
+      "address_text": "P.O. Box 49, Harvest, AL 35749"
+    },
+    {
+      "name": "Rocket City Rescue",
+      "website_url": "https://rocketcityrescue.com/",
+      "phone": "256-694-1498",
+      "email": "rocketcityrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Forgotten Felines",
+      "website_url": "https://www.ffhsv.org/",
+      "phone": "256-430-1011",
+      "email": "info@ffhsv.org",
+      "address_text": "1012 Airport Rd SE #10, Huntsville, AL 35802"
+    },
+    {
+      "name": "The Cattyshack",
+      "website_url": "https://cattyshackhuntsville.org/",
+      "phone": null,
+      "email": "info@cattyshackhuntsville.org",
+      "address_text": "2211 Seminole Dr SW, Ste 1061, Huntsville, AL 35805"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Huntsville/Madison County AL",
+    "Lost and Found Pets of Huntsville, Alabama",
+    "Huntsville/Madison County, AL - Lost & Found Pets",
+    "Lost and Found Pets of Madison County Alabama",
+    "North Alabama Lost and Found Pets",
+    "Lost and Found Pets Huntsville, AL and surrounding area",
+    "Madison, Alabama Lost & Found Pets",
+    "Lost and Found Pets of North Alabama"
+  ],
+  "social_groups": []
+}

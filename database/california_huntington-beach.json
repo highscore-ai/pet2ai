@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Huntington Beach",
+    "city_slug": "huntington-beach",
+    "canonical_path": "/united-states/california/huntington-beach",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Huntington Beach Police Department Animal Control",
+      "website_url": "https://www.hbpd.org/services/animal_control.php",
+      "phone": "(714) 536-5601",
+      "email": null,
+      "address_text": "2000 Main Street, Huntington Beach, CA 92648"
+    },
+    {
+      "name": "Orange County Humane Society",
+      "website_url": "https://ochumanesociety.com",
+      "phone": "(714) 536-8480",
+      "email": "info@ochumanesociety.com",
+      "address_text": "21632 Newland St, Huntington Beach, CA 92646"
+    },
+    {
+      "name": "Priceless Pets Huntington Beach",
+      "website_url": "https://pricelesspetsadvocates.org",
+      "phone": "(714) 373-2003",
+      "email": "info@pricelesspetsadvocates.org",
+      "address_text": "15330 Goldenwest St, Huntington Beach, CA 92647"
+    },
+    {
+      "name": "WAGS Pet Adoption & Wellness Center",
+      "website_url": "https://www.wagspetadoption.org",
+      "phone": "(714) 887-6156",
+      "email": "info@wagspetadoption.org",
+      "address_text": "6621 Westminster Blvd, Westminster, CA 92683"
+    },
+    {
+      "name": "German Shepherd Rescue of Orange County",
+      "website_url": "https://www.gsroc.org",
+      "phone": "(714) 974-7762",
+      "email": "gsroc@gsroc.org",
+      "address_text": "120 Tustin Ave, Suite C-111, Newport Beach, CA 92663"
+    },
+    {
+      "name": "Southern California Bulldog Rescue",
+      "website_url": "https://socalbulldogrescue.org",
+      "phone": "(714) 612-0265",
+      "email": "info@socalbulldogrescue.org",
+      "address_text": "P.O. Box 10378, Santa Ana, CA 92711"
+    },
+    {
+      "name": "MeoowzResQ",
+      "website_url": "https://meoowzresq.org",
+      "phone": "(714) 997-0868",
+      "email": "info@meoowzresq.org",
+      "address_text": "P.O. Box 2894, Orange, CA 92859"
+    },
+    {
+      "name": "CatNap Hangout",
+      "website_url": "https://catnaphangout.org",
+      "phone": "(714) 465-4424",
+      "email": "info@catnaphangout.org",
+      "address_text": "15302 Goldenwest St, Huntington Beach, CA 92647"
+    },
+    {
+      "name": "Coastal German Shepherd Rescue OC",
+      "website_url": "https://www.coastalgsr.org",
+      "phone": "(714) 528-4730",
+      "email": "info@coastalgsr.org",
+      "address_text": "P.O. Box 5072, Fullerton, CA 92838"
+    },
+    {
+      "name": "I.C.A.R.E. Dog Rescue",
+      "website_url": "https://www.icaredogrescue.org",
+      "phone": "(800) 560-6078",
+      "email": "info@icaredogrescue.org",
+      "address_text": "P.O. Box 113, Rancho Santa Margarita, CA 92688"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Huntington Beach, CA",
+    "Lost and Found Pets of Orange County",
+    "Huntington Beach, CA - Lost and Found Pets",
+    "Missing Pets of Orange County CA",
+    "OC Lost and Found Pets",
+    "Lost Pets of Huntington Beach",
+    "Huntington Beach Community Lost & Found Pets",
+    "Orange County CA - Lost and Found Pets"
+  ],
+  "social_groups": []
+}

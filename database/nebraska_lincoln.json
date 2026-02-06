@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NE",
+    "province_slug": "nebraska",
+    "city_name": "Lincoln",
+    "city_slug": "lincoln",
+    "canonical_path": "/united-states/nebraska/lincoln",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Lincoln Animal Control",
+      "website_url": "https://www.lincoln.ne.gov/City/Departments/Health-Department/Animal-Control",
+      "phone": "402-441-7900",
+      "email": "animal@lincoln.ne.gov",
+      "address_text": "3131 O Street, Lincoln, NE 68510"
+    },
+    {
+      "name": "Capital Humane Society",
+      "website_url": "https://www.capitalhumanesociety.org",
+      "phone": "402-441-4488",
+      "email": "info@capitalhumanesociety.org",
+      "address_text": "2320 Park Boulevard, Lincoln, NE 68502"
+    },
+    {
+      "name": "The Cat House",
+      "website_url": "https://thecathouse.org",
+      "phone": "402-441-9593",
+      "email": "info@thecathouse.org",
+      "address_text": "1935 Q Street, Lincoln, NE 68503"
+    },
+    {
+      "name": "Revolution Rescue",
+      "website_url": "https://www.revolutionrescue.com",
+      "phone": "402-817-1011",
+      "email": "revolutionrescue@gmail.com",
+      "address_text": "PO Box 22292, Lincoln, NE 68542"
+    },
+    {
+      "name": "Dolly's Legacy Animal Rescue",
+      "website_url": "https://www.dollyslegacyanimalrescue.org",
+      "phone": null,
+      "email": "adopt@dollyslegacyanimalrescue.org",
+      "address_text": "PO Box 23001, Lincoln, NE 68542"
+    },
+    {
+      "name": "Sadie Dog Rescue",
+      "website_url": "https://www.sadiedogrescue.com",
+      "phone": "402-310-9081",
+      "email": "sadiedogrescue@gmail.com",
+      "address_text": "Lincoln, NE"
+    },
+    {
+      "name": "Cat's Pajamas Rescue",
+      "website_url": "https://catspajamasrescue.org",
+      "phone": null,
+      "email": "catspajamasrescue@gmail.com",
+      "address_text": "Lincoln, NE"
+    },
+    {
+      "name": "The Bridge Rescue & Rehab",
+      "website_url": "https://thebridgerescue.org",
+      "phone": null,
+      "email": "thebridgerescue@gmail.com",
+      "address_text": "Lincoln, NE"
+    },
+    {
+      "name": "Northern Lights Sled Dog Rescue",
+      "website_url": "http://www.nlsdr.com",
+      "phone": "402-489-4082",
+      "email": "nlsdr@nlsdr.com",
+      "address_text": "Lincoln, NE"
+    },
+    {
+      "name": "Hearts United for Animals",
+      "website_url": "https://hua.org",
+      "phone": "402-274-3679",
+      "email": "hua@hua.org",
+      "address_text": "73418 632nd Avenue, Auburn, NE 68305"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Lincoln, NE",
+    "Lincoln, NE - Lost and Found Pets",
+    "Lost and Found Pets in Lincoln Nebraska and Surrounding areas",
+    "Lancaster County Nebraska Lost and Found Pets",
+    "Missing/Found Pets - Lincoln, Nebraska",
+    "Lincoln NE Lost and Found Pets",
+    "Lost and Found Pets - Lincoln, NE"
+  ],
+  "social_groups": []
+}

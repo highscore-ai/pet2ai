@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "MN",
+    "province_slug": "minnesota",
+    "city_name": "Saint Paul",
+    "city_slug": "saint-paul",
+    "canonical_path": "/united-states/minnesota/saint-paul",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Saint Paul Animal Control",
+      "website_url": "https://www.stpaul.gov/departments/safety-inspections/animal-control",
+      "phone": "651-266-1100",
+      "email": "dsi-animalcontrol@ci.stpaul.mn.us",
+      "address_text": "1285 Jessamine Ave W, St. Paul, MN 55108"
+    },
+    {
+      "name": "Animal Humane Society",
+      "website_url": "https://www.animalhumanesociety.org",
+      "phone": "952-435-7738",
+      "email": "centralintake@animalhumanesociety.org",
+      "address_text": "1150 Brookfield Ave, St Paul, MN 55116"
+    },
+    {
+      "name": "The Retrievers",
+      "website_url": "https://theretrievers.org",
+      "phone": "612-405-3309",
+      "email": "info@theretrievers.org",
+      "address_text": "PO Box 11442, St. Paul, MN 55111"
+    },
+    {
+      "name": "Pet Haven Inc. of MN",
+      "website_url": "https://pethavenmn.org",
+      "phone": "952-831-3825",
+      "email": "director@pethavenmn.org",
+      "address_text": "PO Box 19105, Minneapolis, MN 55419"
+    },
+    {
+      "name": "Twin Cities Pet Rescue",
+      "website_url": "https://www.twincitiespetrescue.org",
+      "phone": "612-203-9113",
+      "email": "info@twincitiespetrescue.org",
+      "address_text": "PO Box 28054, St. Paul, MN 55128"
+    },
+    {
+      "name": "Feline Rescue, Inc.",
+      "website_url": "https://felinerescue.org",
+      "phone": "651-642-5900",
+      "email": "info@felinerescue.org",
+      "address_text": "593 Fairview Ave N, St Paul, MN 55104"
+    },
+    {
+      "name": "Underdog Rescue, MN",
+      "website_url": "https://underdogrescuemn.com",
+      "phone": "952-929-0777",
+      "email": "info@underdogrescuemn.com",
+      "address_text": "PO Box 16453, St. Louis Park, MN 55416"
+    },
+    {
+      "name": "Secondhand Hounds",
+      "website_url": "https://www.secondhandhounds.org",
+      "phone": "952-322-7643",
+      "email": "info@secondhandhounds.org",
+      "address_text": "5959 Baker Rd, Minnetonka, MN 55345"
+    },
+    {
+      "name": "Retrieve a Golden of Minnesota",
+      "website_url": "https://ragom.org",
+      "phone": "952-946-8070",
+      "email": "enquiries@ragom.org",
+      "address_text": "5800 Baker Rd, Suite 120, Minnetonka, MN 55345"
+    },
+    {
+      "name": "Midwest Animal Rescue & Services",
+      "website_url": "https://www.midwestanimalrescue.org",
+      "phone": "763-503-4990",
+      "email": "info@midwestanimalrescue.org",
+      "address_text": "PO Box 22614, Robbinsdale, MN 55422"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Saint Paul, Minnesota",
+    "Lost and Found Pets Twin Cities",
+    "Lost Dogs MN",
+    "Lost Cats MN",
+    "Ramsey County MN Lost and Found Pets",
+    "Twin Cities Lost and Found Pets",
+    "Lost & Found Pets Minnesota",
+    "Saint Paul MN Lost and Found Pets"
+  ],
+  "social_groups": []
+}

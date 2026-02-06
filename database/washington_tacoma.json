@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "WA",
+    "province_slug": "washington",
+    "city_name": "Tacoma",
+    "city_slug": "tacoma",
+    "canonical_path": "/united-states/washington/tacoma",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Humane Society for Tacoma & Pierce County",
+      "website_url": "https://www.thehumanesociety.org",
+      "phone": "(253) 383-2033",
+      "email": "info@thehumanesociety.org",
+      "address_text": "2608 Center St, Tacoma, WA 98409"
+    },
+    {
+      "name": "Pierce County Animal Control",
+      "website_url": "https://www.piercecountywa.gov/61/Animal-Control",
+      "phone": "(253) 798-7387",
+      "email": "pcanimalcontrol@piercecountywa.gov",
+      "address_text": "2401 S 35th St, Tacoma, WA 98409"
+    },
+    {
+      "name": "City of Tacoma Animal Control",
+      "website_url": "https://www.cityoftacoma.org/cms/One.aspx?portalId=169&pageId=12551",
+      "phone": "(253) 627-7387",
+      "email": "animalcontrol@cityoftacoma.org",
+      "address_text": "2608 Center St, Tacoma, WA 98409"
+    },
+    {
+      "name": "Sunny Sky's Animal Rescue",
+      "website_url": "https://sunnyskysanimalrescue.org",
+      "phone": "(253) 845-8866",
+      "email": "info@sunnyskysanimalrescue.org",
+      "address_text": "1102 E Main Ave, Puyallup, WA 98372"
+    },
+    {
+      "name": "Kindred Souls Foundation",
+      "website_url": "https://www.kindredsoulsfoundation.org",
+      "phone": "(253) 226-3135",
+      "email": "info@kindredsoulsfoundation.org",
+      "address_text": "PO Box 99633, Lakewood, WA 98496"
+    },
+    {
+      "name": "Wet Noses Foster Crew",
+      "website_url": "https://www.wetnosesfostercrew.org",
+      "phone": "(253) 223-9582",
+      "email": "wetnosesfostercrew@gmail.com",
+      "address_text": "Tacoma, WA 98407"
+    },
+    {
+      "name": "Furry Tale City",
+      "website_url": "https://www.furrytalecity.org",
+      "phone": "(253) 441-1153",
+      "email": "info@furrytalecity.org",
+      "address_text": "Tacoma, WA 98405"
+    },
+    {
+      "name": "The Rescuers",
+      "website_url": "https://www.therescuerswa.org",
+      "phone": null,
+      "email": "therescuerswa@gmail.com",
+      "address_text": "Tacoma, WA"
+    },
+    {
+      "name": "Left Behind K9 Rescue",
+      "website_url": "https://www.leftbehindk9.org",
+      "phone": "(253) 255-0723",
+      "email": "leftbehindk9@gmail.com",
+      "address_text": "PO Box 72, Spanaway, WA 98387"
+    },
+    {
+      "name": "Heart of the Underdog",
+      "website_url": "https://www.heartoftheunderdog.org",
+      "phone": null,
+      "email": "heartoftheunderdog@gmail.com",
+      "address_text": "Tacoma, WA"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Pierce County, WA",
+    "Lost and Found Pets Tacoma",
+    "Lost & Found Pets - Tacoma/Pierce County, WA",
+    "Pierce County WA Lost and Found Pets",
+    "Lost & Found Pets of South Sound",
+    "Lost and Found Pets of Tacoma",
+    "Tacoma, WA - Lost and Found Pets",
+    "North Tacoma Lost and Found Pets"
+  ],
+  "social_groups": []
+}

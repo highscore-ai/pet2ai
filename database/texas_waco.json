@@ -1,0 +1,93 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Waco",
+    "city_slug": "waco",
+    "canonical_path": "/united-states/texas/waco",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "City of Waco Animal Services",
+      "website_url": "https://www.waco-texas.com/Resident/Animal-Services",
+      "phone": "(254) 750-1765",
+      "email": "animalcontrol@wacotx.gov",
+      "address_text": "2032 Circle Rd, Waco, TX 76706"
+    },
+    {
+      "name": "Humane Society of Central Texas",
+      "website_url": "https://www.humanesocietycentraltexas.org",
+      "phone": "(254) 754-1454",
+      "email": "info@humanesocietycentraltexas.org",
+      "address_text": "2032 Circle Rd, Waco, TX 76706"
+    },
+    {
+      "name": "Fuzzy Friends Rescue",
+      "website_url": "https://fuzzyfriendsrescue.com",
+      "phone": "(254) 754-9444",
+      "email": "fuzzyfriendsrescue@gmail.com",
+      "address_text": "6321 Airport Rd, Waco, TX 76708"
+    },
+    {
+      "name": "Waco Pets Alive!",
+      "website_url": "https://www.wacopetsalive.org",
+      "phone": "(254) 400-2440",
+      "email": "info@wacopetsalive.org",
+      "address_text": "PO Box 20731, Waco, TX 76702"
+    },
+    {
+      "name": "Long Way Home Adoptables",
+      "website_url": "https://www.lwhadoptables.org",
+      "phone": "(254) 221-0260",
+      "email": "info@lwhadoptables.org",
+      "address_text": "PO Box 113, Moody, TX 76557"
+    },
+    {
+      "name": "The Unforgotten Souls",
+      "website_url": "https://theunforgottensouls.com",
+      "phone": "(254) 640-1413",
+      "email": "unforgotten_souls@yahoo.com",
+      "address_text": "Waco, TX"
+    },
+    {
+      "name": "CenTex Animal Rescue",
+      "website_url": "https://centexanimalrescue.org",
+      "phone": "(254) 829-2198",
+      "email": "info@centexanimalrescue.org",
+      "address_text": "PO Box 102, Gholson, TX 76705"
+    },
+    {
+      "name": "Relocation Rescue",
+      "website_url": "https://www.relocationrescue.com",
+      "phone": null,
+      "email": "info@relocationrescue.com",
+      "address_text": "Waco, TX 76710"
+    },
+    {
+      "name": "The Barking Cat",
+      "website_url": "http://www.thebarkingcat.org",
+      "phone": null,
+      "email": "info@thebarkingcat.org",
+      "address_text": "Waco, TX"
+    },
+    {
+      "name": "Lakeside Animal Rescue",
+      "website_url": "https://lakesideanimalrescue.com",
+      "phone": "(254) 732-2630",
+      "email": "lakesideanimalrescue@gmail.com",
+      "address_text": "Waco, TX"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Waco, TX",
+    "Waco & McLennan County Lost and Found Pets",
+    "Lost/Found Pets of Central Texas",
+    "McLennan County Lost and Found Pets",
+    "Lost and Found Pets - Waco/Hewitt/Woodway/McGregor/Lorena",
+    "Lost & Found Pets Waco, Texas"
+  ],
+  "social_groups": []
+}

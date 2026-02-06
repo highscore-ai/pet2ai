@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "WI",
+    "province_slug": "wisconsin",
+    "city_name": "Milwaukee",
+    "city_slug": "milwaukee",
+    "canonical_path": "/united-states/wisconsin/milwaukee",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Milwaukee Area Domestic Animal Control Commission (MADACC)",
+      "website_url": "https://madacc.org",
+      "phone": "414-649-8640",
+      "email": "info@madacc.org",
+      "address_text": "3839 W Burnham St, West Milwaukee, WI 53215"
+    },
+    {
+      "name": "Wisconsin Humane Society",
+      "website_url": "https://www.wihumane.org",
+      "phone": "414-264-6257",
+      "email": "feedback@wihumane.org",
+      "address_text": "4500 W Wisconsin Ave, Milwaukee, WI 53208"
+    },
+    {
+      "name": "Humane Animal Welfare Society of Waukesha County (HAWS)",
+      "website_url": "https://hawspets.org",
+      "phone": "262-542-8851",
+      "email": "office@hawspets.org",
+      "address_text": "701 Northview Rd, Waukesha, WI 53188"
+    },
+    {
+      "name": "Elmbrook Humane Society",
+      "website_url": "https://ebhs.org",
+      "phone": "262-782-9261",
+      "email": "ebhs@ebhs.org",
+      "address_text": "20950 Enterprise Ave, Brookfield, WI 53045"
+    },
+    {
+      "name": "Rescue Gang",
+      "website_url": "https://rescuegang.org",
+      "phone": null,
+      "email": "info@rescuegang.org",
+      "address_text": "2321 S Kinnickinnic Ave, Milwaukee, WI 53207"
+    },
+    {
+      "name": "Lucky Mutts Rescue",
+      "website_url": "https://www.luckymuttsrescue.org",
+      "phone": "262-260-9150",
+      "email": "info@luckymuttsrescue.org",
+      "address_text": "9225 W Beloit Rd, Milwaukee, WI 53227"
+    },
+    {
+      "name": "Milwaukee Pets Alive",
+      "website_url": "https://www.milwaukeepetsalive.org",
+      "phone": "414-214-3882",
+      "email": "info@milwaukeepetsalive.org",
+      "address_text": "PO Box 2102, Milwaukee, WI 53201"
+    },
+    {
+      "name": "Happy Endings No Kill Shelter",
+      "website_url": "https://happyendings.us",
+      "phone": "414-327-0232",
+      "email": "info@happyendings.us",
+      "address_text": "5349 W Forest Home Ave, Milwaukee, WI 53220"
+    },
+    {
+      "name": "Urban Cat Coalition",
+      "website_url": "https://www.urbancatcoalition.org",
+      "phone": null,
+      "email": "info@urbancatcoalition.org",
+      "address_text": "PO Box 1162, Milwaukee, WI 53201"
+    },
+    {
+      "name": "Second Hand Purrs",
+      "website_url": "https://www.secondhandpurrs.org",
+      "phone": "414-727-7877",
+      "email": "info@secondhandpurrs.org",
+      "address_text": "4300 S Howell Ave, Milwaukee, WI 53207"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Milwaukee County",
+    "Lost Dogs of Wisconsin",
+    "Lost Cats of Wisconsin",
+    "Missing & Found Pets Milwaukee and Surrounding Areas",
+    "Lost and Found Pets of South Eastern Wisconsin",
+    "Milwaukee Lost and Found Pets",
+    "Lost and Found Pets of Waukesha County",
+    "Lost & Found Pets - Milwaukee, WI"
+  ],
+  "social_groups": []
+}

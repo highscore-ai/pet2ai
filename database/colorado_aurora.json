@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CO",
+    "province_slug": "colorado",
+    "city_name": "Aurora",
+    "city_slug": "aurora",
+    "canonical_path": "/united-states/colorado/aurora",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Aurora Animal Services",
+      "website_url": "https://www.auroragov.org/animalservices",
+      "phone": "303-326-8280",
+      "email": "animalservices@auroragov.org",
+      "address_text": "15750 E. 32nd Ave, Aurora, CO 80011"
+    },
+    {
+      "name": "Dumb Friends League",
+      "website_url": "https://www.ddfl.org",
+      "phone": "303-751-5772",
+      "email": "info@ddfl.org",
+      "address_text": "2080 S. Quebec St., Denver, CO 80231"
+    },
+    {
+      "name": "Riverdale Animal Shelter",
+      "website_url": "https://adcogov.org/riverdale-animal-shelter",
+      "phone": "303-288-3294",
+      "email": "animalshelter@adcogov.org",
+      "address_text": "12155 Park Blvd, Brighton, CO 80601"
+    },
+    {
+      "name": "Denver Animal Shelter",
+      "website_url": "https://www.denvergov.org/denveranimalshelter",
+      "phone": "720-913-1311",
+      "email": "denveranimalshelter@denvergov.org",
+      "address_text": "1241 W. Bayaud Ave, Denver, CO 80223"
+    },
+    {
+      "name": "Humane Society of the South Platte Valley",
+      "website_url": "https://hsspv.org",
+      "phone": "303-703-2938",
+      "email": "info@hsspv.org",
+      "address_text": "2129 W. Chenango Ave, Unit A, Littleton, CO 80120"
+    },
+    {
+      "name": "MaxFund Animal Shelter",
+      "website_url": "https://maxfund.org",
+      "phone": "303-595-4917",
+      "email": "info@maxfund.org",
+      "address_text": "1005 Galapago St, Denver, CO 80204"
+    },
+    {
+      "name": "Foothills Animal Shelter",
+      "website_url": "https://foothillsanimalshelter.org",
+      "phone": "303-278-7575",
+      "email": "info@foothillsanimalshelter.org",
+      "address_text": "580 McIntyre St, Golden, CO 80401"
+    },
+    {
+      "name": "Cat Care Society",
+      "website_url": "https://catcaresociety.org",
+      "phone": "303-239-9680",
+      "email": "info@catcaresociety.org",
+      "address_text": "5787 W. 6th Ave, Lakewood, CO 80214"
+    },
+    {
+      "name": "Rocky Mountain Feline Rescue",
+      "website_url": "https://www.rmfr-colorado.org",
+      "phone": "303-744-6076",
+      "email": "info@rmfr-colorado.org",
+      "address_text": "2390 S. Delaware St, Denver, CO 80223"
+    },
+    {
+      "name": "Animal Rescue of the Rockies",
+      "website_url": "https://arrcolorado.org",
+      "phone": "970-389-8324",
+      "email": "info@arrcolorado.org",
+      "address_text": "PO Box 705, Evergreen, CO 80437"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Aurora CO",
+    "Aurora, CO - Lost & Found Pets",
+    "Lost and Found Pets of Aurora, CO",
+    "Lost and Found Pets of Arapahoe County",
+    "Lost and Found Pets of Adams County, CO",
+    "Lost & Found Pets of Colorado",
+    "Denver & Surroundings Lost and Found Pets",
+    "Lost & Found Cats - Denver Metro Area"
+  ],
+  "social_groups": []
+}

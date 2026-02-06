@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Bakersfield",
+    "city_slug": "bakersfield",
+    "canonical_path": "/united-states/california/bakersfield",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Bakersfield Animal Care Center",
+      "website_url": "https://www.bakersfieldcity.us/413/Animal-Control",
+      "phone": "661-326-3436",
+      "email": "animalcontrol@bakersfieldcity.us",
+      "address_text": "201 S Mt Vernon Ave, Bakersfield, CA 93307"
+    },
+    {
+      "name": "Kern County Animal Services",
+      "website_url": "https://www.kerncountyanimalservices.org/",
+      "phone": "661-868-7100",
+      "email": "animalservices@kerncounty.com",
+      "address_text": "3951 Fruitvale Ave, Bakersfield, CA 93308"
+    },
+    {
+      "name": "Bakersfield SPCA",
+      "website_url": "https://bakersfieldspca.org/",
+      "phone": "661-323-8353",
+      "email": "info@bakersfieldspca.org",
+      "address_text": "3000 Gibson St, Bakersfield, CA 93308"
+    },
+    {
+      "name": "Marley's Mutts Dog Rescue",
+      "website_url": "https://www.marleysmutts.org/",
+      "phone": "661-556-7177",
+      "email": "info@marleysmutts.org",
+      "address_text": "PO Box 2261, Tehachapi, CA 93581"
+    },
+    {
+      "name": "H.A.L.T. (Helping Animals Live Tomorrow)",
+      "website_url": "https://haltrescue.org/",
+      "phone": "661-323-4258",
+      "email": "info@haltrescue.org",
+      "address_text": "PO Box 12101, Bakersfield, CA 93389"
+    },
+    {
+      "name": "Streets of Bakersfield Animal Rescue",
+      "website_url": "https://sobar.org/",
+      "phone": "661-303-3467",
+      "email": "streetsofbakersfieldrescue@gmail.com",
+      "address_text": "PO Box 12591, Bakersfield, CA 93389"
+    },
+    {
+      "name": "The Cat People",
+      "website_url": "https://thecatpeople.org/",
+      "phone": "661-327-4006",
+      "email": "info@thecatpeople.org",
+      "address_text": "PO Box 13610, Bakersfield, CA 93389"
+    },
+    {
+      "name": "MEOW Now Rescue",
+      "website_url": "https://www.meownowrescue.com/",
+      "phone": "661-578-1854",
+      "email": "meownowrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Pet Matchmaker Rescue",
+      "website_url": "https://petmatchmaker.org/",
+      "phone": "661-330-7434",
+      "email": "info@petmatchmaker.org",
+      "address_text": "PO Box 12423, Bakersfield, CA 93389"
+    },
+    {
+      "name": "Lucky's Legacy",
+      "website_url": "https://luckyslegacy.com/",
+      "phone": "661-303-1250",
+      "email": "luckyslegacyrescue@gmail.com",
+      "address_text": "PO Box 20954, Bakersfield, CA 93390"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Kern County",
+    "Bakersfield Lost and Found Pets",
+    "Kern County Animal Services - Lost & Found",
+    "Lost & Found Pets of Bakersfield, CA",
+    "Lost and Found Pets (Bakersfield)",
+    "Lost & Found Dogs - Bakersfield, CA",
+    "North Bakersfield Lost and Found Pets",
+    "Oildale/Bakersfield Lost & Found Pets"
+  ],
+  "social_groups": []
+}

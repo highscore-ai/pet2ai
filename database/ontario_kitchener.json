@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "ON",
+    "province_slug": "ontario",
+    "city_name": "Kitchener",
+    "city_slug": "kitchener",
+    "canonical_path": "/canada/ontario/kitchener",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Humane Society of Kitchener Waterloo & Stratford Perth",
+      "website_url": "https://kwsp.ca/",
+      "phone": "519-745-5615",
+      "email": "info@kwsp.ca",
+      "address_text": "250 Riverbend Dr, Kitchener, ON N2B 2E9"
+    },
+    {
+      "name": "K-W Ground Search and Rescue",
+      "website_url": "https://www.kwgsar.com/",
+      "phone": "519-574-3252",
+      "email": "kwgsar@gmail.com",
+      "address_text": "Waterloo, ON"
+    },
+    {
+      "name": "Pound Dog Rescue",
+      "website_url": "https://pounddog.ca/",
+      "phone": null,
+      "email": "info@pounddog.ca",
+      "address_text": "PO Box 23018, Woodstock, ON N4S 8W1"
+    },
+    {
+      "name": "Save Me Dog Rescue",
+      "website_url": "https://savemedogrescue.ca/",
+      "phone": null,
+      "email": "info@savemedogrescue.ca",
+      "address_text": null
+    },
+    {
+      "name": "Grand River All Breed Rescue",
+      "website_url": "https://www.grandriverallbreedrescue.ca/",
+      "phone": null,
+      "email": "grandriverrescue@hotmail.com",
+      "address_text": "PO Box 32085, Cambridge, ON N3H 5M2"
+    },
+    {
+      "name": "Helping Paws Rescue",
+      "website_url": "https://www.helpingpawsrescue.ca/",
+      "phone": null,
+      "email": "helpingpawsrescue@gmail.com",
+      "address_text": "Kitchener, ON"
+    },
+    {
+      "name": "Full Circle Rescue",
+      "website_url": "https://www.fullcirclerescue.ca/",
+      "phone": null,
+      "email": "info@fullcirclerescue.ca",
+      "address_text": "Kitchener, ON"
+    },
+    {
+      "name": "Pet Patrol",
+      "website_url": "https://www.petpatrol.ca/",
+      "phone": "519-669-1979",
+      "email": "info@petpatrol.ca",
+      "address_text": "P.O. Box 91, St. Clements, ON N0B 2M0"
+    },
+    {
+      "name": "Kitchener Stray Cat Rescue",
+      "website_url": "https://kitchenerstraycatrescue.com/",
+      "phone": null,
+      "email": "kitchenerstraycatrescue@gmail.com",
+      "address_text": "Kitchener, ON"
+    },
+    {
+      "name": "Animal Outreach",
+      "website_url": "https://www.animaloutreach.ca/",
+      "phone": null,
+      "email": "info@animaloutreach.ca",
+      "address_text": "PO Box 48013, Kitchener, ON N2E 4K6"
+    }
+  ],
+  "facebook_groups": [
+    "Ground Search and Rescue KW - Lost and Found Pets",
+    "Lost and Found Pets KW and Surrounding Areas",
+    "Lost and Found Cats - Kitchener, Waterloo, Cambridge",
+    "Lost and Found Dogs Kitchener Waterloo",
+    "KW Lost and Found Pets",
+    "Kitchener-Waterloo Community Lost and Found Pets",
+    "Missing Pets in KW",
+    "Kitchener Waterloo - Lost & Found Pets"
+  ],
+  "social_groups": []
+}

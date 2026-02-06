@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "MI",
+    "province_slug": "michigan",
+    "city_name": "Detroit",
+    "city_slug": "detroit",
+    "canonical_path": "/united-states/michigan/detroit",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Detroit Animal Care",
+      "website_url": "https://detroitmi.gov/departments/detroit-animal-care",
+      "phone": "(313) 922-4700",
+      "email": "dacc@detroitmi.gov",
+      "address_text": "7007 W. Chicago, Detroit, MI 48204"
+    },
+    {
+      "name": "Michigan Humane",
+      "website_url": "https://www.michiganhumane.org/",
+      "phone": "(866) 648-6263",
+      "email": "feedback@michiganhumane.org",
+      "address_text": "7887 Chrysler Dr, Detroit, MI 48211"
+    },
+    {
+      "name": "Michigan Anti-Cruelty Society",
+      "website_url": "https://macsshelter.org/",
+      "phone": "(313) 891-7188",
+      "email": "info@macsshelter.org",
+      "address_text": "13569 Joseph Campau Ave, Detroit, MI 48212"
+    },
+    {
+      "name": "Detroit Dog Rescue",
+      "website_url": "https://detroitdogrescue.com/",
+      "phone": "(313) 458-8014",
+      "email": "support@detroitdogrescue.com",
+      "address_text": "P.O. Box 806119, St. Clair Shores, MI 48080"
+    },
+    {
+      "name": "Rebel Dogs Detroit",
+      "website_url": "https://rebeldogsdetroit.com/",
+      "phone": "(313) 338-4398",
+      "email": "info@rebeldogsdetroit.com",
+      "address_text": "8325 Colfax St, Detroit, MI 48204"
+    },
+    {
+      "name": "Friends of Detroit Animal Care and Control",
+      "website_url": "https://www.friendsofdacc.org/",
+      "phone": null,
+      "email": "help@friendsofdacc.org",
+      "address_text": "P.O. Box 14333, Detroit, MI 48214"
+    },
+    {
+      "name": "Detroit Animal Welfare Group",
+      "website_url": "https://www.dawghous.com/",
+      "phone": "(586) 354-8500",
+      "email": "info@dawghous.com",
+      "address_text": "78440 McKay Rd, Romeo, MI 48065"
+    },
+    {
+      "name": "Bark Nation",
+      "website_url": "https://www.barknation.org/",
+      "phone": null,
+      "email": "info@barknation.org",
+      "address_text": "P.O. Box 1121, Walled Lake, MI 48390"
+    },
+    {
+      "name": "Detroit Community Cat Rescue",
+      "website_url": "https://www.detroitcommunitycatrescue.com/",
+      "phone": "(313) 424-9410",
+      "email": "detroitcommunitycatrescue@gmail.com",
+      "address_text": "11000 W McNichols Rd, Detroit, MI 48221"
+    },
+    {
+      "name": "Dog Aide",
+      "website_url": "https://dogaide.com/",
+      "phone": "(313) 355-3221",
+      "email": "info@dogaide.com",
+      "address_text": "P.O. Box 27154, Detroit, MI 48227"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Detroit",
+    "Lost and Found Pets of Metro Detroit",
+    "For the Love of Louie * Michigan Lost Pet Alive Network",
+    "Detroit Lost and Found Pets and Sightings",
+    "Eastside Detroit Lost and Found Pets",
+    "Lost and Found Pets of Wayne County, Michigan",
+    "Southwest Detroit Lost and Found Pets",
+    "Lost & Found Pets of Detroit/Hamtramck/Highland Park"
+  ],
+  "social_groups": []
+}

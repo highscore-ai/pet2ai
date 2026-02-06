@@ -1,0 +1,67 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Laredo",
+    "city_slug": "laredo",
+    "canonical_path": "/united-states/texas/laredo",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "City of Laredo Animal Care Services",
+      "website_url": "https://www.cityoflaredo.com/departments/animal-care-services/",
+      "phone": "(956) 625-1860",
+      "email": null,
+      "address_text": "5202 Maher Ave, Laredo, TX 78041"
+    },
+    {
+      "name": "Laredo Animal Protective Society",
+      "website_url": "https://www.petadoptlaredo.org/",
+      "phone": "(956) 724-8364",
+      "email": "info@petadoptlaredo.org",
+      "address_text": "2500 Gonzalez St, Laredo, TX 78040"
+    },
+    {
+      "name": "Webb County Sheriff's Office Animal Control",
+      "website_url": "https://www.webbcountytx.gov/",
+      "phone": "(956) 523-4400",
+      "email": null,
+      "address_text": "1001 Washington St, Laredo, TX 78040"
+    },
+    {
+      "name": "Best Friends for Life",
+      "website_url": "https://www.bestfriendsforlife.org/",
+      "phone": "(956) 286-2375",
+      "email": "bestfriendsforlife15@yahoo.com",
+      "address_text": "517 Shiloh Dr Ste 2, Laredo, TX 78045"
+    },
+    {
+      "name": "Pets Alive Laredo",
+      "website_url": "http://www.petsalivelaredo.org/",
+      "phone": null,
+      "email": "petsalivelaredo@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Gateway City Cat Rescue",
+      "website_url": "https://gatewaycitycatrescue.org/",
+      "phone": "(956) 231-1589",
+      "email": "gatewaycitycatrescue@gmail.com",
+      "address_text": "601 Market St, Laredo, TX 78040"
+    }
+  ],
+  "facebook_groups": [
+    "Webb Co / Laredo Area Lost & Found Pets",
+    "Laredo, TX - Lost Dogs, Cats & Pets",
+    "Laredo Dogs: Lost and Found",
+    "Lost and Found: Laredo Pets",
+    "Laredo, Texas Lost and Found Pets",
+    "Lost and Found Pets of Laredo, Texas",
+    "Pets of Laredo",
+    "Missing/Found Pets of Laredo, TX"
+  ],
+  "social_groups": []
+}

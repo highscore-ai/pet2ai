@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Santa Clarita",
+    "city_slug": "santa-clarita",
+    "canonical_path": "/united-states/california/santa-clarita",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Los Angeles County Department of Animal Care and Control (Castaic Care Center)",
+      "website_url": "https://animalcare.lacounty.gov",
+      "phone": "(661) 257-3191",
+      "email": "castaic@animalcare.lacounty.gov",
+      "address_text": "31044 North Charlie Canyon Road, Castaic, CA 91384"
+    },
+    {
+      "name": "The Brittany Foundation",
+      "website_url": "http://brittanyfoundationonline.org",
+      "phone": "(661) 713-5240",
+      "email": "brittanyfoundation@gmail.com",
+      "address_text": "36220 Anthony Rd, Santa Clarita, CA 91390"
+    },
+    {
+      "name": "St. Bonnie's Sanctuary (Lange Foundation)",
+      "website_url": "https://langefoundation.org",
+      "phone": "(661) 251-5590",
+      "email": "st.bonnies@gmail.com",
+      "address_text": "27567 Oak Spring Canyon Rd, Canyon Country, CA 91387"
+    },
+    {
+      "name": "New Leash on Life",
+      "website_url": "https://newleash.org",
+      "phone": "(661) 255-0097",
+      "email": "info@newleash.org",
+      "address_text": "16742 Placerita Canyon Rd, Santa Clarita, CA 91321"
+    },
+    {
+      "name": "Friends of Castaic Shelter",
+      "website_url": "http://friendsofcastaicshelter.org",
+      "phone": "(661) 257-3191",
+      "email": "friendsofcastaicshelter@gmail.com",
+      "address_text": "PO Box 800921, Santa Clarita, CA 91380"
+    },
+    {
+      "name": "Hank's Legacy Foundation",
+      "website_url": "https://hankslegacyfoundation.org",
+      "phone": "(661) 367-1785",
+      "email": "info@hankslegacyfoundation.org",
+      "address_text": "27943 Smyth Dr, Ste 105, Santa Clarita, CA 91355"
+    },
+    {
+      "name": "Little Angels Pug Rescue",
+      "website_url": "http://pugdogrescue.com",
+      "phone": "(626) 795-3944",
+      "email": "pugs@lapr.org",
+      "address_text": "PO Box 801124, Santa Clarita, CA 91380"
+    },
+    {
+      "name": "Boxer Rescue LA",
+      "website_url": "https://www.boxer-rescue-la.com",
+      "phone": "(310) 862-0044",
+      "email": "volunteers@boxer-rescue-la.com",
+      "address_text": "1013 Harbor Blvd #16, Oxnard, CA 93035"
+    },
+    {
+      "name": "Golden Retriever Club of Greater Los Angeles Rescue",
+      "website_url": "https://www.grcglarescue.org",
+      "phone": "(818) 700-5200",
+      "email": "info@grcglarescue.org",
+      "address_text": "PO Box 491209, Los Angeles, CA 90049"
+    },
+    {
+      "name": "Stray Cat Alliance",
+      "website_url": "https://straycatalliance.org",
+      "phone": "(310) 281-6973",
+      "email": "info@straycatalliance.org",
+      "address_text": "2116 Arlington Ave, Los Angeles, CA 90018"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Santa Clarita",
+    "SCV Lost and Found Pets",
+    "Santa Clarita Valley Lost & Found Pets",
+    "Lost & Found Pets - Santa Clarita Valley",
+    "Missing Pets of Santa Clarita",
+    "Lost and Found Pets SCV",
+    "SCV Community Pets - Lost and Found",
+    "Lost/Found/Rehome Pets SCV"
+  ],
+  "social_groups": []
+}

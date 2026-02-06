@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Killeen",
+    "city_slug": "killeen",
+    "canonical_path": "/united-states/texas/killeen",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Killeen Animal Services",
+      "website_url": "https://www.killeentexas.gov/224/Animal-Services",
+      "phone": "(254) 526-4455",
+      "email": "animalservices@killeentexas.gov",
+      "address_text": "3118 Commerce Dr, Killeen, TX 76541"
+    },
+    {
+      "name": "Harker Heights Pet Adoption Center",
+      "website_url": "https://www.harkerheights.gov/index.php/pet-adoption-center",
+      "phone": "(254) 953-5472",
+      "email": "pac@harkerheights.gov",
+      "address_text": "503 Pan American Dr, Harker Heights, TX 76548"
+    },
+    {
+      "name": "Copperas Cove Animal Control",
+      "website_url": "https://www.copperascovetx.gov/police/animal_control/",
+      "phone": "(254) 547-5584",
+      "email": null,
+      "address_text": "408 Public Works Dr, Copperas Cove, TX 76522"
+    },
+    {
+      "name": "Bell County Animal Shelter",
+      "website_url": "https://www.bellcountytx.com/departments/animal_shelter/index.php",
+      "phone": "(254) 933-6780",
+      "email": "animal.shelter@bellcounty.texas.gov",
+      "address_text": "2502 Lake Rd, Belton, TX 76513"
+    },
+    {
+      "name": "Texas Humane Heroes",
+      "website_url": "https://humaneheroes.org/",
+      "phone": "(512) 260-3602",
+      "email": "info@humaneheroes.org",
+      "address_text": "5501 Clear Creek Rd, Killeen, TX 76549"
+    },
+    {
+      "name": "Humane Society of Central Texas",
+      "website_url": "https://www.humanesocietycentraltexas.org/",
+      "phone": "(254) 754-1454",
+      "email": "info@hsct.org",
+      "address_text": "2032 Circle Rd, Waco, TX 76706"
+    },
+    {
+      "name": "Killeen Pets Alive!",
+      "website_url": "https://www.killeenpetsalive.org/",
+      "phone": null,
+      "email": "info@killeenpetsalive.org",
+      "address_text": "P.O. Box 1148, Killeen, TX 76540"
+    },
+    {
+      "name": "Central Texas 4 Paws",
+      "website_url": "https://www.centraltexas4paws.org/",
+      "phone": null,
+      "email": "centraltexas4paws@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Babes & Beagles Dog Rescue",
+      "website_url": "https://www.babesandbeagles.org/",
+      "phone": null,
+      "email": "babesandbeagles@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "City of Temple Animal Services",
+      "website_url": "https://www.templetx.gov/departments/animal_services/index.php",
+      "phone": "(254) 298-5732",
+      "email": null,
+      "address_text": "620 Mama Dog Circle, Temple, TX 76504"
+    }
+  ],
+  "facebook_groups": [
+    "Killeen, TX - Lost and Found Pets",
+    "Lost and Found Pets of Bell County, TX",
+    "Lost and Found Pets Killeen/Harker Heights/Copperas Cove",
+    "Central Texas Lost & Found Pets",
+    "Missing Pets of Killeen TX",
+    "Fort Cavazos Lost & Found Pets",
+    "Harker Heights/Killeen Lost and Found Pets",
+    "Lost and Found Pets of Central Texas"
+  ],
+  "social_groups": []
+}

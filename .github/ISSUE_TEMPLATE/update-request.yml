@@ -1,0 +1,33 @@
+name: Shelter update request
+description: Suggest an update or addition to a city database file.
+title: "[Update] City or organization update"
+labels: ["data-update"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: City and region
+      description: Example: Garden Grove, CA, United States
+      placeholder: City, Province/State, Country
+    validations:
+      required: true
+  - type: input
+    id: organization
+    attributes:
+      label: Organization name
+      placeholder: Shelter or rescue name
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Update details
+      description: Provide corrected info (website, phone, email, address) or the new organization info.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source link
+      description: Website or proof of the update
+      placeholder: https://example.org

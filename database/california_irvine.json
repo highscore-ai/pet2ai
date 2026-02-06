@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Irvine",
+    "city_slug": "irvine",
+    "canonical_path": "/united-states/california/irvine",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Irvine Animal Care Center",
+      "website_url": "https://www.cityofirvine.org/irvine-animal-care-center",
+      "phone": "(949) 724-7740",
+      "email": "animalcare@cityofirvine.org",
+      "address_text": "6443 Oak Canyon, Irvine, CA 92618"
+    },
+    {
+      "name": "Orange County Animal Care",
+      "website_url": "https://www.ocpetinfo.com/",
+      "phone": "(714) 935-6848",
+      "email": "occcinfodesk@occr.ocgov.com",
+      "address_text": "1630 Victory Rd, Tustin, CA 92782"
+    },
+    {
+      "name": "Orange County SPCA",
+      "website_url": "https://orangecountyspca.org/",
+      "phone": "(714) 964-4449",
+      "email": "info@orangecountyspca.org",
+      "address_text": "P.O. Box 6507, Huntington Beach, CA 92615"
+    },
+    {
+      "name": "Orange County Humane Society",
+      "website_url": "https://www.ochumanesociety.com/",
+      "phone": "(714) 536-8480",
+      "email": "info@ochumanesociety.com",
+      "address_text": "21632 Newland St, Huntington Beach, CA 92646"
+    },
+    {
+      "name": "Priceless Pets",
+      "website_url": "https://pricelesspetrescue.org/",
+      "phone": "(909) 203-3695",
+      "email": "info@pricelesspetrescue.org",
+      "address_text": "1536 Newport Blvd, Costa Mesa, CA 92627"
+    },
+    {
+      "name": "German Shepherd Rescue of Orange County",
+      "website_url": "https://www.gsroc.org/",
+      "phone": "(714) 974-7762",
+      "email": "gsroc@gsroc.org",
+      "address_text": "120 Tustin Ave, Suite C, Newport Beach, CA 92663"
+    },
+    {
+      "name": "Coastal German Shepherd Rescue",
+      "website_url": "https://www.coastalgsr.org/",
+      "phone": "(714) 528-4730",
+      "email": "info@coastalgsr.org",
+      "address_text": "P.O. Box 2018, Yorba Linda, CA 92885"
+    },
+    {
+      "name": "Southern California Bulldog Rescue",
+      "website_url": "https://www.socalbulldogrescue.org/",
+      "phone": "(714) 612-0265",
+      "email": "info@socalbulldogrescue.org",
+      "address_text": "P.O. Box 10398, Santa Ana, CA 92711"
+    },
+    {
+      "name": "MeoowzResQ",
+      "website_url": "https://meoowzresq.org/",
+      "phone": "(714) 997-0333",
+      "email": "meoowzresq@aol.com",
+      "address_text": "2515 E Chapman Ave, Suite 107, Fullerton, CA 92831"
+    },
+    {
+      "name": "National Cat Protection Society",
+      "website_url": "https://www.natcat.org/",
+      "phone": "(949) 650-1232",
+      "email": "info@natcat.org",
+      "address_text": "1592 Newport Blvd, Newport Beach, CA 92627"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Irvine, CA",
+    "Orange County Lost & Found Pets",
+    "Lost and Found Pets of Orange County, CA",
+    "Missing Pets of Irvine",
+    "Irvine Pets - Lost, Found and Rehoming",
+    "Lost and Found Pets Irvine California",
+    "Lost & Found Dogs Orange County, CA",
+    "Lost & Found Cats Orange County, CA"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NY",
+    "province_slug": "new-york",
+    "city_name": "Syracuse",
+    "city_slug": "syracuse",
+    "canonical_path": "/united-states/new-york/syracuse",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Syracuse Bureau of Dog Control",
+      "website_url": "https://www.syr.gov/Departments/Police/Dog-Control",
+      "phone": "315-442-5346",
+      "email": null,
+      "address_text": "4100 New Court Ave, Syracuse, NY 13206"
+    },
+    {
+      "name": "Central New York SPCA",
+      "website_url": "https://cnyspca.org/",
+      "phone": "315-454-4479",
+      "email": "info@cnyspca.org",
+      "address_text": "5878 E Molloy Rd, Syracuse, NY 13211"
+    },
+    {
+      "name": "Humane Association of Central New York (HumaneCNY)",
+      "website_url": "https://www.humanecny.org/",
+      "phone": "315-457-4420",
+      "email": "info@humanecny.org",
+      "address_text": "4915 West Taft Road, Liverpool, NY 13088"
+    },
+    {
+      "name": "Helping Hounds Dog Rescue",
+      "website_url": "https://www.helpinghoundsdogrescue.org/",
+      "phone": "315-446-5970",
+      "email": "info@helpinghoundsdogrescue.org",
+      "address_text": "7268 Caswell St, North Syracuse, NY 13212"
+    },
+    {
+      "name": "Cuse Pit Crew",
+      "website_url": "https://cusepitcrew.org/",
+      "phone": null,
+      "email": "info@cusepitcrew.org",
+      "address_text": "PO Box 2833, Syracuse, NY 13220"
+    },
+    {
+      "name": "Animal Alliance of Greater Syracuse",
+      "website_url": "https://animalallianceofgreatersyracuse.org/",
+      "phone": "315-475-9980",
+      "email": "info@animalallianceofgreatersyracuse.org",
+      "address_text": "PO Box 11524, Syracuse, NY 13218"
+    },
+    {
+      "name": "CNY Cat Coalition",
+      "website_url": "http://www.cnycatcoalition.org/",
+      "phone": "315-420-7730",
+      "email": "info@cnycatcoalition.org",
+      "address_text": "PO Box 11201, Syracuse, NY 13218"
+    },
+    {
+      "name": "Friends of Forever Animals Rescue",
+      "website_url": "https://www.friendsofforeveranimalsrescue.com/",
+      "phone": "315-399-5660",
+      "email": "friendsofforever@outlook.com",
+      "address_text": "PO Box 263, East Syracuse, NY 13057"
+    },
+    {
+      "name": "Paws Across CNY",
+      "website_url": "https://pawsacrosscny.org/",
+      "phone": "315-400-0708",
+      "email": "pawsacrosscny@gmail.com",
+      "address_text": "PO Box 101, Syracuse, NY 13209"
+    },
+    {
+      "name": "Seventh Heaven Rescue",
+      "website_url": "https://seventhheavenrescue.org/",
+      "phone": "315-308-0131",
+      "email": "seventhheavenrescue@gmail.com",
+      "address_text": "PO Box 15004, Syracuse, NY 13215"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Onondaga County",
+    "Lost and Found Pets of Syracuse, NY",
+    "CNY Lost and Found Pets",
+    "Syracuse, NY - Lost Dogs, Cats & Pets",
+    "Missing Pets of Onondaga County",
+    "Lost and Found Pets CNY",
+    "Lost & Found Pets of Liverpool and Syracuse NY",
+    "Syracuse Lost and Found Pets"
+  ],
+  "social_groups": []
+}

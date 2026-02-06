@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "ENG",
+    "province_slug": "england",
+    "city_name": "Bradford",
+    "city_slug": "bradford",
+    "canonical_path": "/united-kingdom/england/bradford",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "Bradford Metropolitan District Council Animal Control",
+      "website_url": "https://www.bradford.gov.uk/environmental-health-and-pollution/animal-care-and-control/stray-dogs/",
+      "phone": "01274 433927",
+      "email": "council.contact@bradford.gov.uk",
+      "address_text": "Britannia House, Hall Ings, Bradford BD1 1HX"
+    },
+    {
+      "name": "RSPCA Bradford & District Branch",
+      "website_url": "https://www.rspca.org.uk/local/bradford-and-district-branch",
+      "phone": "01274 723063",
+      "email": "enquiries@rspcabradford.org.uk",
+      "address_text": "Mount Street, Bradford BD3 9SR"
+    },
+    {
+      "name": "RSPCA Halifax, Huddersfield & District Branch",
+      "website_url": "https://www.rspca-halifaxandhuddersfield.org.uk/",
+      "phone": "01422 365628",
+      "email": "enquiries@rspca-halifaxandhuddersfield.org.uk",
+      "address_text": "Wade Street, Halifax HX1 1SN"
+    },
+    {
+      "name": "Dogs Trust Leeds",
+      "website_url": "https://www.dogstrust.org.uk/rehoming/our-centres/leeds",
+      "phone": "0113 281 4920",
+      "email": "info@dogstrust.org.uk",
+      "address_text": "Woodlands Farm, York Road, Leeds LS15 4NL"
+    },
+    {
+      "name": "Bradford Cat Watch Rescue & Sanctuary",
+      "website_url": "https://www.bcwr-cats.org.uk/",
+      "phone": "07942 822509",
+      "email": "katie@bcwr-cats.org.uk",
+      "address_text": "1 Ashbourne Avenue, Bradford BD2 4AW"
+    },
+    {
+      "name": "Yorkshire Cat Rescue",
+      "website_url": "https://yorkshirecatrescue.org/",
+      "phone": "01535 630753",
+      "email": "mail@yorkshirecatrescue.org.uk",
+      "address_text": "Lower Pierce Close, Cross Roads, Keighley BD22 9AQ"
+    },
+    {
+      "name": "Cats Protection - Bradford & District",
+      "website_url": "https://www.cats.org.uk/bradford",
+      "phone": "01274 612735",
+      "email": "enquiries@bradford.cats.org.uk",
+      "address_text": "15-17 North Parade, Bradford BD1 3JL"
+    },
+    {
+      "name": "Miss Mollies Dog Rescue",
+      "website_url": "https://www.missmolliesrescue.org.uk/",
+      "phone": "07474 186000",
+      "email": "info@missmolliesrescue.org.uk",
+      "address_text": "Unit 2, Hartington Works, Hartington St, Keighley BD21 3BX"
+    },
+    {
+      "name": "Yorkshire Rose Dog Rescue",
+      "website_url": "https://www.yrdr.co.uk/",
+      "phone": "07738 201309",
+      "email": "mail@yrdr.co.uk",
+      "address_text": "15 St. Andrews Drive, Gomersal, Cleckheaton BD19 4PT"
+    },
+    {
+      "name": "Aireworth Dogs in Need",
+      "website_url": "https://aireworthdogsinneed.co.uk/",
+      "phone": "07551 891117",
+      "email": "aireworthdogsinneed@gmail.com",
+      "address_text": "5 North Street, Keighley BD21 3SL"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets in Bradford (West Yorkshire)",
+    "Missing and Found Pets in Bradford",
+    "Bradford Lost and Found Pets",
+    "Lost and Found Pets Bradford & West Yorkshire",
+    "Lost/Found Dogs/Pets Bradford and surrounding areas",
+    "Missing Dogs and Cats in Bradford",
+    "Cats Lost and Found - Bradford",
+    "Lost and Found Pets BD postcodes"
+  ],
+  "social_groups": []
+}

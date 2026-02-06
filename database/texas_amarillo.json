@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Amarillo",
+    "city_slug": "amarillo",
+    "canonical_path": "/united-states/texas/amarillo",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Amarillo Animal Management & Welfare",
+      "website_url": "https://www.amarillo.gov/departments/community-services/animal-management-welfare",
+      "phone": "(806) 378-9032",
+      "email": "animalwelfare@amarillo.gov",
+      "address_text": "3501 S Osage St, Amarillo, TX 79118"
+    },
+    {
+      "name": "Amarillo SPCA",
+      "website_url": "https://www.amarillospca.net/",
+      "phone": "(806) 622-0555",
+      "email": "amarillospca@outlook.com",
+      "address_text": "11901 S Coulter St, Amarillo, TX 79119"
+    },
+    {
+      "name": "Panhandle PAWS of Hope",
+      "website_url": "https://www.panhandlepawsofhope.org/",
+      "phone": "(806) 670-3645",
+      "email": "panhandlepawsofhope@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Amarillo Area Street Dogs",
+      "website_url": "https://www.amarilloareastreetdogs.com/",
+      "phone": "(806) 240-0080",
+      "email": "info@amarilloareastreetdogs.com",
+      "address_text": null
+    },
+    {
+      "name": "Texas Panhandle Pet Savers",
+      "website_url": "https://tppssafehouse.org/",
+      "phone": "(806) 674-8054",
+      "email": "tppssafehouse@gmail.com",
+      "address_text": "5507 Bushland Blvd, Amarillo, TX 79106"
+    },
+    {
+      "name": "Gracie's Project",
+      "website_url": "https://www.graciesproject.com/",
+      "phone": "(806) 335-5121",
+      "email": "graciesprojecttx@gmail.com",
+      "address_text": "7401 Tradewind Dr, Amarillo, TX 79118"
+    },
+    {
+      "name": "Furry Endeavors",
+      "website_url": "https://www.furryendeavors.org/",
+      "phone": "(806) 674-5555",
+      "email": "info@furryendeavors.org",
+      "address_text": null
+    },
+    {
+      "name": "Snookums Cat Rescue",
+      "website_url": "https://www.snookumscatrescue.org/",
+      "phone": "(806) 420-5616",
+      "email": "snookumscatrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Forgotten Felines of Amarillo",
+      "website_url": "https://www.forgottenfelinesofamarillo.org/",
+      "phone": "(806) 410-0255",
+      "email": "forgottenfelinesofamarillo@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "The Kittie Corner",
+      "website_url": "http://thekittiecorner.com/",
+      "phone": "(806) 410-0220",
+      "email": "thekittiecorner@gmail.com",
+      "address_text": "1515 S Kentucky St, Ste B-140, Amarillo, TX 79102"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Amarillo, TX",
+    "Amarillo, TX - Lost & Found Pets",
+    "Lost & Found Pets Amarillo/Canyon and surrounding areas",
+    "Panhandle Lost and Found Pets",
+    "Lost & Found Pets of Potter & Randall Counties",
+    "Lost and Found Animals of Amarillo, TX",
+    "Amarillo Area Lost and Found Pets",
+    "Amarillo Lost/Found Pets and Sightings"
+  ],
+  "social_groups": []
+}

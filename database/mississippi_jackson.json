@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "MS",
+    "province_slug": "mississippi",
+    "city_name": "Jackson",
+    "city_slug": "jackson",
+    "canonical_path": "/united-states/mississippi/jackson",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "City of Jackson Animal Shelter",
+      "website_url": "https://www.jacksonms.gov/animal-control/",
+      "phone": "601-960-1774",
+      "email": "animalservices@jacksonms.gov",
+      "address_text": "1400 N West St, Jackson, MS 39202"
+    },
+    {
+      "name": "Mississippi Animal Rescue League (MARL)",
+      "website_url": "https://www.marl.org/",
+      "phone": "601-969-1631",
+      "email": "info@marl.org",
+      "address_text": "5221 Greenway Dr Ext, Jackson, MS 39204"
+    },
+    {
+      "name": "Community Animal Rescue & Adoption (CARA)",
+      "website_url": "https://www.carams.org/",
+      "phone": "601-922-7575",
+      "email": "cara@carams.org",
+      "address_text": "960 N Flag Chapel Rd, Jackson, MS 39209"
+    },
+    {
+      "name": "Animal Rescue Fund of Mississippi (ARF)",
+      "website_url": "https://www.arfms.org/",
+      "phone": "601-371-1111",
+      "email": "arfms@comcast.net",
+      "address_text": "12028 Highway 49 Frontage Road, Jackson, MS 39209"
+    },
+    {
+      "name": "Webster Animal Shelter",
+      "website_url": "https://www.madisonms.com/department/animal-control/",
+      "phone": "601-853-0921",
+      "email": "animalcontrol@madisonms.com",
+      "address_text": "525 Post Oak Rd, Madison, MS 39110"
+    },
+    {
+      "name": "Rankin County Animal Shelter",
+      "website_url": "https://www.rankincounty.org/department/index.php?structureid=17",
+      "phone": "601-824-2024",
+      "email": "animalshelter@rankincounty.org",
+      "address_text": "710 Marquette Rd, Brandon, MS 39042"
+    },
+    {
+      "name": "Madison County Animal Control",
+      "website_url": "https://www.madison-co.com/departments/animal-control",
+      "phone": "601-859-2110",
+      "email": "madisoncountyanimalcontrol@madison-co.com",
+      "address_text": "152 Watford Pkwy Dr, Canton, MS 39046"
+    },
+    {
+      "name": "City of Pearl Animal Control",
+      "website_url": "https://www.cityofpearl.com/departments/animal-control/",
+      "phone": "601-932-3353",
+      "email": null,
+      "address_text": "1530 S Pearson Rd, Pearl, MS 39208"
+    },
+    {
+      "name": "Cheshire Cat Rescue",
+      "website_url": "https://www.cheshirecatrescue.org/",
+      "phone": "601-345-1228",
+      "email": "info@cheshirecatrescue.org",
+      "address_text": null
+    },
+    {
+      "name": "Little Orphan Annie's Pet Rescue",
+      "website_url": "https://www.littleorphanannies.org/",
+      "phone": "601-502-3932",
+      "email": "littleorphanannies@gmail.com",
+      "address_text": "130 Lakeover Dr, Madison, MS 39110"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Jackson, MS",
+    "Mississippi Lost and Found Pets",
+    "Lost & Found Pets of Central MS",
+    "Lost & Found Pets of Hinds County MS",
+    "Lost & Found Pets of Rankin County MS",
+    "Lost & Found Pets of Madison County MS",
+    "Jackson MS - Lost/Found/Rehome Pets",
+    "Lost & Found Pets of Clinton MS"
+  ],
+  "social_groups": []
+}

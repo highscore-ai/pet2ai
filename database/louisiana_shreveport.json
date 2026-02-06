@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "LA",
+    "province_slug": "louisiana",
+    "city_name": "Shreveport",
+    "city_slug": "shreveport",
+    "canonical_path": "/united-states/louisiana/shreveport",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Shreveport Animal Welfare",
+      "website_url": "https://www.shreveportla.gov/160/Animal-Services",
+      "phone": "318-673-7387",
+      "email": "animal.control@shreveportla.gov",
+      "address_text": "1530 Monty St, Shreveport, LA 71101"
+    },
+    {
+      "name": "Caddo Parish Animal Services",
+      "website_url": "https://www.caddo.org/218/Animal-Services",
+      "phone": "318-226-6624",
+      "email": "animal@caddo.org",
+      "address_text": "1500 Monty St, Shreveport, LA 71101"
+    },
+    {
+      "name": "Humane Society of Northwest Louisiana",
+      "website_url": "http://www.hsnwla.com/",
+      "phone": "318-219-7387",
+      "email": "hsnwla@gmail.com",
+      "address_text": "2544 Linwood Ave, Shreveport, LA 71103"
+    },
+    {
+      "name": "Pet Savers of Shreveport",
+      "website_url": "https://www.petsaversshreveport.org/",
+      "phone": "318-636-0400",
+      "email": "petsaversshreveport@gmail.com",
+      "address_text": "4380 Noyes Dr, Shreveport, LA 71119"
+    },
+    {
+      "name": "Bossier City Animal Control",
+      "website_url": "https://www.bossiercity.org/210/Animal-Control",
+      "phone": "318-741-8499",
+      "email": "animalcontrol@bossiercity.org",
+      "address_text": "3217 Shed Rd, Bossier City, LA 71111"
+    },
+    {
+      "name": "Port City Cat Rescue",
+      "website_url": "http://www.portcitycatrescue.org/",
+      "phone": "318-230-6744",
+      "email": "portcitycatrescue@gmail.com",
+      "address_text": "2501 Line Ave, Shreveport, LA 71104"
+    },
+    {
+      "name": "Ninjas with Syringes",
+      "website_url": "https://www.ninjaswithsyringes.org/",
+      "phone": "318-464-6330",
+      "email": "ninjaswithsyringes@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Rockers Rescue",
+      "website_url": "https://www.rockersrescue.org/",
+      "phone": null,
+      "email": "rockersrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Hand in Paw",
+      "website_url": "https://www.handinpawrescue.com/",
+      "phone": null,
+      "email": "handinpawrescue@outlook.com",
+      "address_text": null
+    },
+    {
+      "name": "Saved by Grace Animal Rescue",
+      "website_url": "https://www.savedbygraceanimalrescue.com/",
+      "phone": null,
+      "email": "savedbygracerescue@gmail.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Shreveport/Bossier",
+    "Lost and Found Pets of Caddo & Bossier Parish",
+    "Shreveport/Bossier City Lost & Found Pets",
+    "Lost/Found Pets of Northwest Louisiana",
+    "Lost and Found Cats Shreveport Bossier",
+    "Northwest Louisiana Lost and Found Pets",
+    "Shreveport/Bossier City Lost & Found Pets (Networking)"
+  ],
+  "social_groups": []
+}

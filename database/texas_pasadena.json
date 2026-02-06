@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Pasadena",
+    "city_slug": "pasadena",
+    "canonical_path": "/united-states/texas/pasadena",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Pasadena Animal Control & Adoptions",
+      "website_url": "https://www.pasadenatx.gov/151/Animal-Control",
+      "phone": "(281) 991-0602",
+      "email": "animalcontrol@pasadenatx.gov",
+      "address_text": "5150 Burke Rd, Pasadena, TX 77504"
+    },
+    {
+      "name": "Harris County Pets",
+      "website_url": "https://www.countypets.com/",
+      "phone": "(281) 999-3191",
+      "email": null,
+      "address_text": "612 Canino Rd, Houston, TX 77076"
+    },
+    {
+      "name": "Houston SPCA",
+      "website_url": "https://houstonspca.org/",
+      "phone": "(713) 869-7722",
+      "email": "info@houstonspca.org",
+      "address_text": "7007 Old Katy Rd, Houston, TX 77024"
+    },
+    {
+      "name": "Houston Humane Society",
+      "website_url": "https://www.houstonhumane.org/",
+      "phone": "(713) 433-6421",
+      "email": "info@houstonhumane.org",
+      "address_text": "14700 Almeda Rd, Houston, TX 77053"
+    },
+    {
+      "name": "BARC Animal Shelter & Adoptions",
+      "website_url": "https://www.houstontx.gov/barc/",
+      "phone": "(713) 229-7300",
+      "email": "barc.aid@houstontx.gov",
+      "address_text": "3300 Carr St, Houston, TX 77026"
+    },
+    {
+      "name": "Bay Area Pet Adoptions",
+      "website_url": "https://www.bayareapetadoptions.org/",
+      "phone": "(281) 339-2086",
+      "email": "info@bayareapetadoptions.org",
+      "address_text": "3000 Gulf Fwy, San Leon, TX 77539"
+    },
+    {
+      "name": "Friends For Life Animal Shelter",
+      "website_url": "https://friends4life.org/",
+      "phone": "(713) 863-9835",
+      "email": "info@friends4life.org",
+      "address_text": "107 E 22nd St, Houston, TX 77008"
+    },
+    {
+      "name": "Citizens for Animal Protection (CAP)",
+      "website_url": "https://www.cap4pets.org/",
+      "phone": "(281) 497-0591",
+      "email": "info@cap4pets.org",
+      "address_text": "17555 Katy Fwy, Houston, TX 77094"
+    },
+    {
+      "name": "K-9 Angels Rescue",
+      "website_url": "https://www.k-9angelsrescue.org/",
+      "phone": "(713) 300-4752",
+      "email": "info@k-9angelsrescue.org",
+      "address_text": "1220 W. 23rd St, Houston, TX 77008"
+    },
+    {
+      "name": "Houston K-911 Rescue",
+      "website_url": "https://houstonk911rescue.org/",
+      "phone": null,
+      "email": "info@houstonk911rescue.org",
+      "address_text": "PO Box 925341, Houston, TX 77292"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets in Pasadena, TX",
+    "Pasadena Texas Lost and Found Pets",
+    "Lost and Found Pets of South Houston/Pasadena/Deer Park",
+    "Lost and Found Pets - Deer Park/Pasadena/La Porte/Baytown/Clear Lake",
+    "Lost & Found Pets of Houston, Texas",
+    "Harris County Lost and Found Pets",
+    "Southeast Houston/Pasadena Lost & Found Pets",
+    "Lost and Found Pets - Houston, TX"
+  ],
+  "social_groups": []
+}

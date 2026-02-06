@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "ON",
+    "province_slug": "ontario",
+    "city_name": "Hamilton",
+    "city_slug": "hamilton",
+    "canonical_path": "/canada/ontario/hamilton",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Hamilton Animal Services",
+      "website_url": "https://www.hamilton.ca/home-neighbourhood/animals-pets/lost-found-pets",
+      "phone": "905-574-3433",
+      "email": "animal_services@hamilton.ca",
+      "address_text": "247 Dartnall Road, Hamilton, ON L8W 3V9"
+    },
+    {
+      "name": "Hamilton/Burlington SPCA",
+      "website_url": "https://www.hbspca.com",
+      "phone": "905-574-7722",
+      "email": "info@hbspca.com",
+      "address_text": "245 Dartnall Road, Hamilton, ON L8W 3V9"
+    },
+    {
+      "name": "Animal Adoptions of Flamborough",
+      "website_url": "https://www.animaladoptions.ca",
+      "phone": "905-689-7801",
+      "email": "aaf.flam@gmail.com",
+      "address_text": "1269 Centre Road, Waterdown, ON L8B 0G5"
+    },
+    {
+      "name": "Ladybird Animal Sanctuary",
+      "website_url": "https://www.ladybirdanimalsanctuary.com",
+      "phone": "905-304-4700",
+      "email": "info@ladybirdanimalsanctuary.com",
+      "address_text": "P.O. Box 80005 RPO Concession, Hamilton, ON L9A 0A6"
+    },
+    {
+      "name": "Abandoned Cat Rescue",
+      "website_url": "https://www.werescuecats.ca",
+      "phone": "905-962-0988",
+      "email": "info@werescuecats.ca",
+      "address_text": null
+    },
+    {
+      "name": "Save Me Dog Rescue",
+      "website_url": "https://savemedogrescue.ca",
+      "phone": null,
+      "email": "info@savemedogrescue.ca",
+      "address_text": null
+    },
+    {
+      "name": "Ugly Mutts Dog Rescue",
+      "website_url": "https://uglymuttsdogrescue.com",
+      "phone": null,
+      "email": "adoption@uglymuttsdogrescue.com",
+      "address_text": null
+    },
+    {
+      "name": "Salty Animal Rescue",
+      "website_url": "https://www.saltyanimalrescue.com",
+      "phone": null,
+      "email": "info@saltyanimalrescue.com",
+      "address_text": null
+    },
+    {
+      "name": "Hamilton Street Cats",
+      "website_url": "https://www.hamiltonstreetcats.ca",
+      "phone": null,
+      "email": "info@hamiltonstreetcats.ca",
+      "address_text": null
+    },
+    {
+      "name": "Pantry Four Paws",
+      "website_url": "https://www.pantryfourpaws.ca",
+      "phone": null,
+      "email": "pantryfourpaws@gmail.com",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets - Hamilton, Ontario",
+    "Lost and Found Pets Hamilton, Ontario and Surrounding Areas",
+    "Hamilton & Area Lost and Found Pets",
+    "Lost & Found Pets of Hamilton & Vicinity",
+    "Lost and Found Animals Hamilton Ontario",
+    "Stoney Creek Lost and Found Pets",
+    "Ancaster/Dundas/Hamilton Lost and Found Pets",
+    "Lost Pets Hamilton"
+  ],
+  "social_groups": []
+}

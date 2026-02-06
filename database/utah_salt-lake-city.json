@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "UT",
+    "province_slug": "utah",
+    "city_name": "Salt Lake City",
+    "city_slug": "salt-lake-city",
+    "canonical_path": "/united-states/utah/salt-lake-city",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Salt Lake County Animal Services",
+      "website_url": "https://slco.org/animal-services/",
+      "phone": "385-468-7387",
+      "email": "animal@slco.org",
+      "address_text": "511 W 3900 S, Salt Lake City, UT 84123"
+    },
+    {
+      "name": "Humane Society of Utah",
+      "website_url": "https://www.utahhumane.org",
+      "phone": "801-261-2919",
+      "email": "info@utahhumane.org",
+      "address_text": "4242 S 300 W, Murray, UT 84107"
+    },
+    {
+      "name": "Best Friends Animal Society - Utah",
+      "website_url": "https://bestfriends.org/salt-lake-city",
+      "phone": "801-574-2454",
+      "email": "utahadoptions@bestfriends.org",
+      "address_text": "2005 S 1100 E, Salt Lake City, UT 84106"
+    },
+    {
+      "name": "South Salt Lake Animal Services",
+      "website_url": "https://www.sslc.com/departments/animal-services",
+      "phone": "801-483-6024",
+      "email": "animalcontrol@sslc.com",
+      "address_text": "2274 S 600 W, South Salt Lake, UT 84115"
+    },
+    {
+      "name": "West Valley City Animal Services",
+      "website_url": "https://www.wvc-ut.gov/animal-services",
+      "phone": "801-965-5800",
+      "email": "animal.services@wvc-ut.gov",
+      "address_text": "4522 W 3500 S, West Valley City, UT 84120"
+    },
+    {
+      "name": "Sandy City Animal Services",
+      "website_url": "https://sandy.utah.gov/animal-services",
+      "phone": "801-352-4450",
+      "email": "animalcontrol@sandy.utah.gov",
+      "address_text": "8715 S 700 W, Sandy, UT 84070"
+    },
+    {
+      "name": "CAWS (Community Animal Welfare Society)",
+      "website_url": "https://caws.org",
+      "phone": "801-328-4731",
+      "email": "info@caws.org",
+      "address_text": "PO Box 160554, Clearfield, UT 84016"
+    },
+    {
+      "name": "Utah Animal Advocacy Foundation",
+      "website_url": "https://uaaf.org",
+      "phone": "801-467-8223",
+      "email": "info@uaaf.org",
+      "address_text": "PO Box 651097, Salt Lake City, UT 84165"
+    },
+    {
+      "name": "Arctic Rescue",
+      "website_url": "https://arcticrescue.com",
+      "phone": "801-611-5400",
+      "email": "info@arcticrescue.com",
+      "address_text": "PO Box 711904, Salt Lake City, UT 84171"
+    },
+    {
+      "name": "Second Chance Animal Rescue",
+      "website_url": "https://utahidog.com",
+      "phone": "801-859-4595",
+      "email": "info@utahidog.com",
+      "address_text": "PO Box 135, Salt Lake City, UT 84110"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Utah",
+    "Lost and Found Pets - Salt Lake City",
+    "Utah Lost and Found Pets",
+    "Salt Lake City Lost and Found Pets",
+    "Lost & Found Pets of Salt Lake City & Surroundings",
+    "Utah Lost and Found Dogs",
+    "Found & Lost Cats of Utah",
+    "Northern Utah Lost and Found Pets"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "AB",
+    "province_slug": "alberta",
+    "city_name": "Edmonton",
+    "city_slug": "edmonton",
+    "canonical_path": "/canada/alberta/edmonton",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Edmonton Animal Care & Control Centre",
+      "website_url": "https://www.edmonton.ca/city_government/bylaws/animal-care-control-centre",
+      "phone": "311",
+      "email": "311@edmonton.ca",
+      "address_text": "13550 163 St NW, Edmonton, AB T5V 0B2"
+    },
+    {
+      "name": "Edmonton Humane Society",
+      "website_url": "https://www.edmontonhumanesociety.com/",
+      "phone": "780-471-1774",
+      "email": "info@edmontonhumanesociety.com",
+      "address_text": "13620 163 St NW, Edmonton, AB T5V 0B2"
+    },
+    {
+      "name": "Alberta Animal Rescue Crew Society (AARCS) - North Haven",
+      "website_url": "https://aarcs.ca/",
+      "phone": "587-498-0814",
+      "email": "edmonton@aarcs.ca",
+      "address_text": "8108 Roper Rd NW, Edmonton, AB T6E 6E1"
+    },
+    {
+      "name": "Infinite Woofs Animal Rescue Society",
+      "website_url": "https://www.infinitewoofs.com/",
+      "phone": "587-987-4340",
+      "email": "info.iwar@gmail.com",
+      "address_text": "11519 160 St NW, Edmonton, AB T5M 3V9"
+    },
+    {
+      "name": "Zoe's Animal Rescue Society",
+      "website_url": "https://www.zoesanimalrescue.org/",
+      "phone": "780-800-4100",
+      "email": "info@zoesanimalrescue.org",
+      "address_text": "PO Box 42022, Edmonton, AB T6W 1G0"
+    },
+    {
+      "name": "Northern Alberta Society for Animal Protection (NASAP)",
+      "website_url": "https://www.nasap.ca/",
+      "phone": "780-922-0250",
+      "email": "admin@nasap.ca",
+      "address_text": "PO Box 77029, Edmonton, AB T6L 6G3"
+    },
+    {
+      "name": "Humanely Assisted Rescue Team (hart)",
+      "website_url": "https://rescuehart.org/",
+      "phone": "780-988-5139",
+      "email": "info@rescuehart.org",
+      "address_text": "PO Box 62102, Edmonton, AB T5M 4B5"
+    },
+    {
+      "name": "Greater Edmonton Animal Rescue Society (GEARS)",
+      "website_url": "https://edmontonanimalrescue.org/",
+      "phone": null,
+      "email": "info@edmontonanimalrescue.org",
+      "address_text": "PO Box 68212, Edmonton, AB T6W 2G8"
+    },
+    {
+      "name": "Second Chance Animal Rescue Society (SCARS)",
+      "website_url": "https://www.scarscare.ca/",
+      "phone": "780-466-7227",
+      "email": "scars@scarscare.ca",
+      "address_text": "PO Box 3045, Athabasca, AB T9S 2B9"
+    },
+    {
+      "name": "Little Cats Lost (Society)",
+      "website_url": "http://www.littlecatslost.tnr.ca/",
+      "phone": "780-800-5228",
+      "email": "info@littlecatslost.tnr.ca",
+      "address_text": "PO Box 21106, Edmonton, AB T6R 2V4"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Edmonton and Area",
+    "Edmonton & Area Lost & Found Pets",
+    "Lost & Found Pets - Edmonton - St. Albert - Sherwood Park",
+    "Lost Cats Edmonton",
+    "Edmonton Lost and Found Pets - sightings and found animals",
+    "Mill Woods Lost & Found Pets",
+    "North Edmonton Lost & Found Pets",
+    "West Edmonton Lost and Found Pets"
+  ],
+  "social_groups": []
+}

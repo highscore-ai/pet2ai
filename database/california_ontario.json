@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Ontario",
+    "city_slug": "ontario",
+    "canonical_path": "/united-states/california/ontario",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Inland Valley Humane Society & S.P.C.A.",
+      "website_url": "https://www.ivhsspca.org",
+      "phone": "(909) 623-9777",
+      "email": "info@ivhsspca.org",
+      "address_text": "500 N Danbury Rd, Pomona, CA 91767"
+    },
+    {
+      "name": "Rancho Cucamonga Animal Care and Services",
+      "website_url": "https://www.rcpets.info",
+      "phone": "(909) 466-7387",
+      "email": "animalservices@cityofrc.us",
+      "address_text": "11780 Arrow Route, Rancho Cucamonga, CA 91730"
+    },
+    {
+      "name": "Friends of Upland Animal Shelter",
+      "website_url": "https://www.friendsofuplandanimalshelter.org",
+      "phone": "(909) 931-4185",
+      "email": "info@friendsofuplandanimalshelter.org",
+      "address_text": "1275 San Bernardino Rd, Upland, CA 91786"
+    },
+    {
+      "name": "Riverside County Department of Animal Services - Western Riverside City/County Animal Shelter",
+      "website_url": "https://rcdas.org",
+      "phone": "(951) 358-7387",
+      "email": "shelterinfo@rivco.org",
+      "address_text": "6851 Van Buren Blvd, Jurupa Valley, CA 92509"
+    },
+    {
+      "name": "San Bernardino County Animal Care and Control - Devore Shelter",
+      "website_url": "https://animalcare.sbcounty.gov",
+      "phone": "(909) 386-9820",
+      "email": "animalservices@dph.sbcounty.gov",
+      "address_text": "19777 Shelter Way, San Bernardino, CA 92407"
+    },
+    {
+      "name": "Priceless Pet Rescue",
+      "website_url": "https://pricelesspetrescue.org",
+      "phone": "(909) 203-3695",
+      "email": "info@pricelesspetrescue.org",
+      "address_text": "15330 Central Ave, Chino, CA 91710"
+    },
+    {
+      "name": "Mary S. Roberts Pet Adoption Center",
+      "website_url": "https://www.petsadoption.org",
+      "phone": "(951) 688-4340",
+      "email": "info@petsadoption.org",
+      "address_text": "6165 Industrial Ave, Riverside, CA 92504"
+    },
+    {
+      "name": "Ontario Rescue",
+      "website_url": "http://www.ontariorescue.org",
+      "phone": "(909) 266-3112",
+      "email": "info@ontariorescue.org",
+      "address_text": null
+    },
+    {
+      "name": "It's The Pits Dog Rescue",
+      "website_url": "https://itsthepits.charity",
+      "phone": null,
+      "email": "info@itsthepits.charity",
+      "address_text": null
+    },
+    {
+      "name": "MeoowzResQ",
+      "website_url": "https://meoowzresq.org",
+      "phone": "(714) 997-0868",
+      "email": "info@meoowzresq.org",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost & Found Pets Ontario CA",
+    "Ontario, CA - Lost and Found Pets",
+    "Lost and Found Pets of Inland Empire",
+    "Lost and Found Pets Pomona / Ontario / Montclair / Chino / Chino Hills",
+    "Rancho Cucamonga/Upland/Ontario Lost and Found Pets",
+    "Lost & Found Pets of San Bernardino County",
+    "Inland Empire Lost and Found Pets",
+    "Lost and Found Pets in Chino, Chino Hills, Ontario, Montclair"
+  ],
+  "social_groups": []
+}

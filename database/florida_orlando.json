@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "FL",
+    "province_slug": "florida",
+    "city_name": "Orlando",
+    "city_slug": "orlando",
+    "canonical_path": "/united-states/florida/orlando",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Orange County Animal Services",
+      "website_url": "https://www.orangecountyanimalservicesfl.net/",
+      "phone": "(407) 836-3111",
+      "email": "animalservices@ocfl.net",
+      "address_text": "2769 Conroy Road, Orlando, FL 32839"
+    },
+    {
+      "name": "Pet Alliance of Greater Orlando",
+      "website_url": "https://petallianceorlando.org/",
+      "phone": "(407) 351-7722",
+      "email": "info@petallianceorlando.org",
+      "address_text": "2727 Conroy Road, Orlando, FL 32839"
+    },
+    {
+      "name": "Happy Trails Animal Rescue",
+      "website_url": "https://www.happytrailsanimalrescue.com/",
+      "phone": "(407) 270-7074",
+      "email": "info@happytrailsanimalrescue.com",
+      "address_text": "P.O. Box 783713, Orlando, FL 32878"
+    },
+    {
+      "name": "Poodle and Pooch Rescue of Florida",
+      "website_url": "https://poodleandpoochrescue.org/",
+      "phone": null,
+      "email": "info@poodleandpoochrescue.org",
+      "address_text": "P.O. Box 781921, Orlando, FL 32878"
+    },
+    {
+      "name": "Polka Dogz Pet Rescue",
+      "website_url": "https://polkadogz.org/",
+      "phone": "(352) 205-5553",
+      "email": "info@polkadogz.org",
+      "address_text": "P.O. Box 784405, Winter Garden, FL 34778"
+    },
+    {
+      "name": "A New Beginning Pet Care and Rescue",
+      "website_url": "https://www.anbrescue.org/",
+      "phone": "(407) 417-1065",
+      "email": "info@anbrescue.org",
+      "address_text": null
+    },
+    {
+      "name": "The Orlando Dog Mother Rescue",
+      "website_url": "https://www.theorlandodogmother.com/",
+      "phone": "(407) 925-2364",
+      "email": "theorlandodogmother@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Florida Little Dog Rescue",
+      "website_url": "https://www.floridalittledogrescue.com/",
+      "phone": "(407) 279-1127",
+      "email": "littledogrescue@gmail.com",
+      "address_text": "P.O. Box 702308, St. Cloud, FL 34770"
+    },
+    {
+      "name": "Candy's Cats",
+      "website_url": "https://www.candyscats.org/",
+      "phone": "(407) 440-2287",
+      "email": "candyscats@gmail.com",
+      "address_text": "1121 S Orange Blossom Trail, Apopka, FL 32703"
+    },
+    {
+      "name": "Liberation Cat House",
+      "website_url": "https://www.liberationcathouse.org/",
+      "phone": "(407) 534-4537",
+      "email": "info@liberationcathouse.org",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Orlando, FL",
+    "Orange County FL Lost and Found Pets",
+    "Lost and Found Pets of Central Florida",
+    "Orlando Florida - Lost and Found Pets",
+    "Lost Pets of Orlando",
+    "Lost and Found Pets of Orange County, Florida",
+    "East Orlando Lost and Found Pets"
+  ],
+  "social_groups": []
+}

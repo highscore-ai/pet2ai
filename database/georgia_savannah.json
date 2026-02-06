@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "GA",
+    "province_slug": "georgia",
+    "city_name": "Savannah",
+    "city_slug": "savannah",
+    "canonical_path": "/united-states/georgia/savannah",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Chatham County Animal Services",
+      "website_url": "https://animalservices.chathamcountyga.gov/",
+      "phone": "912-652-6363",
+      "email": "animalservices@chathamcounty.org",
+      "address_text": "7211 Sallie Mood Dr, Savannah, GA 31406"
+    },
+    {
+      "name": "Humane Society for Greater Savannah",
+      "website_url": "https://www.humanesocietyga.org/",
+      "phone": "912-354-9515",
+      "email": "info@humanesocietyga.org",
+      "address_text": "7215 Sallie Mood Dr, Savannah, GA 31406"
+    },
+    {
+      "name": "One Love Animal Rescue",
+      "website_url": "https://oneloveanimalrescue.com/",
+      "phone": "912-352-1141",
+      "email": "info@oneloveanimalrescue.com",
+      "address_text": "P.O. Box 13955, Savannah, GA 31416"
+    },
+    {
+      "name": "Coastal Pet Rescue",
+      "website_url": "http://coastalpetrescue.org/",
+      "phone": "912-228-3538",
+      "email": "info@coastalpetrescue.org",
+      "address_text": "7430 Louisville Rd, Savannah, GA 31415"
+    },
+    {
+      "name": "Renegade Paws Rescue",
+      "website_url": "https://www.renegadepawsrescue.org/",
+      "phone": "912-503-4560",
+      "email": "info@renegadepawsrescue.org",
+      "address_text": "2357 Ogeechee Rd, Savannah, GA 31415"
+    },
+    {
+      "name": "Save-A-Life, Inc.",
+      "website_url": "https://savealifepets.org/",
+      "phone": "912-598-7729",
+      "email": "savealifepets@gmail.com",
+      "address_text": "P.O. Box 16730, Savannah, GA 31416"
+    },
+    {
+      "name": "Georgia Rescue Rehabilitation & Relocation",
+      "website_url": "https://www.grrr-rescue.org/",
+      "phone": "912-656-9792",
+      "email": "grrr_rescue@yahoo.com",
+      "address_text": null
+    },
+    {
+      "name": "Island Cat Resources and Adoption",
+      "website_url": "https://www.islandcat.org/",
+      "phone": "912-341-3837",
+      "email": "islandcat@comcast.net",
+      "address_text": "P.O. Box 30311, Savannah, GA 31410"
+    },
+    {
+      "name": "Pooler Paws",
+      "website_url": "https://poolerpaws.com/",
+      "phone": "912-547-4185",
+      "email": "info@poolerpaws.com",
+      "address_text": "P.O. Box 125, Pooler, GA 31322"
+    },
+    {
+      "name": "Palmetto Animal League",
+      "website_url": "https://palmettoanimalleague.org/",
+      "phone": "843-645-1725",
+      "email": "info@palmettoanimalleague.org",
+      "address_text": "56 Riverwalk Blvd, Okatie, SC 29936"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Savannah, GA",
+    "Lost & Found Pets - Savannah, Georgia and Surrounding Areas",
+    "Savannah/Chatham County Lost and Found Pets",
+    "Lost and Found Pets of Pooler/Savannah/Garden City",
+    "Chatham County GA Lost & Found Pets",
+    "Lost and Found Pets of Effingham/Savannah and Surrounding Areas",
+    "Savannah Georgia Lost and Found Pets"
+  ],
+  "social_groups": []
+}

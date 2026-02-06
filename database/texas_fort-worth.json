@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TX",
+    "province_slug": "texas",
+    "city_name": "Fort Worth",
+    "city_slug": "fort-worth",
+    "canonical_path": "/united-states/texas/fort-worth",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Fort Worth Animal Care & Control",
+      "website_url": "https://www.fortworthtexas.gov/departments/animal-care",
+      "phone": "817-392-1234",
+      "email": "animalservices@fortworthtexas.gov",
+      "address_text": "4900 Martin St, Fort Worth, TX 76119"
+    },
+    {
+      "name": "Humane Society of North Texas",
+      "website_url": "https://www.hsnt.org",
+      "phone": "817-332-4768",
+      "email": "info@hsnt.org",
+      "address_text": "1840 E Lancaster Ave, Fort Worth, TX 76103"
+    },
+    {
+      "name": "Saving Hope Animal Rescue",
+      "website_url": "https://savinghoperescue.org",
+      "phone": "817-723-5591",
+      "email": "savinghoperescue@gmail.com",
+      "address_text": "1201 Montgomery St, Fort Worth, TX 76107"
+    },
+    {
+      "name": "Animal Hope",
+      "website_url": "https://animalhope.org",
+      "phone": "817-984-1129",
+      "email": "contact@animalhope.org",
+      "address_text": "6708 S Hulen St, Fort Worth, TX 76133"
+    },
+    {
+      "name": "Apollo Support & Rescue for Abandoned Animals",
+      "website_url": "https://apollosupportandrescue.org",
+      "phone": "817-658-9738",
+      "email": "asrapplications@outlook.com",
+      "address_text": "1170 Dove Crossing Rd, Justin, TX 76247"
+    },
+    {
+      "name": "Buddy's Place Cat Rescue",
+      "website_url": "https://buddysplacecatrescue.org",
+      "phone": "817-480-1436",
+      "email": "buddysplacecats@gmail.com",
+      "address_text": "P.O. Box 123841, Fort Worth, TX 76121"
+    },
+    {
+      "name": "The Abandoned Ones (TAO) Animal Rescue",
+      "website_url": "https://taoanimalrescue.com",
+      "phone": "817-841-9494",
+      "email": "info@taoanimalrescue.com",
+      "address_text": "P.O. Box 150031, Fort Worth, TX 76108"
+    },
+    {
+      "name": "Texas Little Cuties Rescue",
+      "website_url": "https://texaslittlecuties.org",
+      "phone": "817-313-1008",
+      "email": "texaslittlecuties@yahoo.com",
+      "address_text": "P.O. Box 163011, Fort Worth, TX 76161"
+    },
+    {
+      "name": "DFW FurGotten Friends",
+      "website_url": "https://dfwfgf.org",
+      "phone": "469-556-9464",
+      "email": "info@dfwfgf.org",
+      "address_text": "P.O. Box 101032, Fort Worth, TX 76185"
+    },
+    {
+      "name": "Tall Tails Rescue",
+      "website_url": "https://talltailsrescue.org",
+      "phone": "817-913-6447",
+      "email": "info@talltailsrescue.org",
+      "address_text": "P.O. Box 153072, Arlington, TX 76015"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Fort Worth, Texas",
+    "Lost & Found Pets of Tarrant County",
+    "Haslet, Saginaw, North Fort Worth Lost and Found Pets",
+    "Lost and Found Pets of Dallas/Fort Worth",
+    "Benbrook Lost and Found Pets",
+    "Lost and Found Pets of North Texas",
+    "Fort Worth Lost & Found Pets"
+  ],
+  "social_groups": []
+}

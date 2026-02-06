@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "FL",
+    "province_slug": "florida",
+    "city_name": "Cape Coral",
+    "city_slug": "cape-coral",
+    "canonical_path": "/united-states/florida/cape-coral",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Lee County Domestic Animal Services",
+      "website_url": "https://www.leegov.com/animalservices",
+      "phone": "239-533-7387",
+      "email": "pets@leegov.com",
+      "address_text": "5600 Banner Dr, Fort Myers, FL 33912"
+    },
+    {
+      "name": "Cape Coral Animal Shelter",
+      "website_url": "https://capecoralanimalshelter.com/",
+      "phone": "239-573-2002",
+      "email": "info@capecoralanimalshelter.com",
+      "address_text": "1215 SW 7th Terrace, Cape Coral, FL 33991"
+    },
+    {
+      "name": "Gulf Coast Humane Society",
+      "website_url": "https://gulfcoasthumanesociety.org/",
+      "phone": "239-332-0364",
+      "email": "info@gulfcoasthumanesociety.org",
+      "address_text": "2010 Arcadia St, Fort Myers, FL 33916"
+    },
+    {
+      "name": "Animal Refuge Center",
+      "website_url": "https://animalrefugecenter.com/",
+      "phone": "239-731-3535",
+      "email": "info@animalrefugecenter.com",
+      "address_text": "18011 Old Bayshore Rd, North Fort Myers, FL 33917"
+    },
+    {
+      "name": "Mutts and Meows Rescue",
+      "website_url": "https://muttsandmeows.org/",
+      "phone": "239-219-5364",
+      "email": "muttsandmeowsrescue@gmail.com",
+      "address_text": "PO Box 101416, Cape Coral, FL 33910"
+    },
+    {
+      "name": "Big Hearts for Big Dogs Rescue",
+      "website_url": "https://bigheartsbigdogs.com/",
+      "phone": "239-240-1049",
+      "email": "info@bigheartsbigdogs.com",
+      "address_text": "PO Box 150244, Cape Coral, FL 33915"
+    },
+    {
+      "name": "Lakeside Paw Rescue",
+      "website_url": "https://lakesidepaw.org/",
+      "phone": "239-314-8742",
+      "email": "lakesidepaw@gmail.com",
+      "address_text": "4818 Coronado Pkwy #8, Cape Coral, FL 33904"
+    },
+    {
+      "name": "Pawsitive Puppy Dog Rescue",
+      "website_url": "https://pawsitivepuppydogrescue.com/",
+      "phone": "239-205-3333",
+      "email": "info@pawsitivepuppydogrescue.com",
+      "address_text": "Cape Coral, FL"
+    },
+    {
+      "name": "Helping Paws Animal Sanctuary",
+      "website_url": "https://www.helpingpawsas.com/",
+      "phone": "239-283-9100",
+      "email": "info@helpingpawsas.com",
+      "address_text": "10060 Kentucky Way, St James City, FL 33956"
+    },
+    {
+      "name": "Haven on Earth Animal League",
+      "website_url": "https://www.havenonearthanimalleague.org/",
+      "phone": "239-220-2641",
+      "email": "havenonearthanimalleague@gmail.com",
+      "address_text": "PO Box 152864, Cape Coral, FL 33915"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Cape Coral",
+    "Cape Coral Lost & Found Pets",
+    "Lost & Found Pets of Lee County, Florida",
+    "Lost & Found Pets of SWFL",
+    "Cape Coral Pet Sightings and Lost/Found",
+    "Missing & Found Pets of Cape Coral and surrounding areas",
+    "Lost & Found Pets of North Fort Myers & Cape Coral",
+    "Lost and Found Pets - Cape Coral, FL"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "CA",
+    "country_slug": "canada",
+    "province_code": "BC",
+    "province_slug": "british-columbia",
+    "city_name": "Surrey",
+    "city_slug": "surrey",
+    "canonical_path": "/canada/british-columbia/surrey",
+    "country_name": "Canada"
+  },
+  "organizations": [
+    {
+      "name": "Surrey Animal Resource Centre",
+      "website_url": "https://www.surrey.ca/services-payments/pets-animals/surrey-animal-resource-centre",
+      "phone": "604-574-6622",
+      "email": "animalcontrol@surrey.ca",
+      "address_text": "17900 56 Ave, Surrey, BC V3S 1C7"
+    },
+    {
+      "name": "BC SPCA Surrey Community Animal Centre",
+      "website_url": "https://spca.bc.ca/locations/surrey/",
+      "phone": "604-574-1711",
+      "email": "surrey@spca.bc.ca",
+      "address_text": "16748 50 Ave, Surrey, BC V3S 1E2"
+    },
+    {
+      "name": "A Better Life Dog Rescue",
+      "website_url": "https://abetterlifedogrescue.com",
+      "phone": "604-808-4443",
+      "email": "abetterlifedogrescue@gmail.com",
+      "address_text": "PO Box 34053, Surrey, BC V3S 8C4"
+    },
+    {
+      "name": "Home at Last Dog Rescue",
+      "website_url": "https://homeatlastdogrescue.ca",
+      "phone": null,
+      "email": "info@homeatlastdogrescue.ca",
+      "address_text": "PO Box 34107, RPO Fort Surrey, Surrey, BC V3S 8C4"
+    },
+    {
+      "name": "Loved at Last Dog Rescue",
+      "website_url": "https://www.lovedatlastdogrescue.ca",
+      "phone": null,
+      "email": "info@lovedatlastdogrescue.ca",
+      "address_text": "PO Box 71092, Delta, BC V4E 3L1"
+    },
+    {
+      "name": "Cat Therapy & Rescue Society",
+      "website_url": "https://cattherapyandrescue.com",
+      "phone": null,
+      "email": "cattherapyandrescue@gmail.com",
+      "address_text": "PO Box 34107, RPO Fort Surrey, Surrey, BC V3S 8C4"
+    },
+    {
+      "name": "Surrey Community Cat Foundation",
+      "website_url": "https://surreycats.ca",
+      "phone": "604-512-2591",
+      "email": "info@surreycats.ca",
+      "address_text": "PO Box 33023, Surrey, BC V3W 1A0"
+    },
+    {
+      "name": "Circle of Friends Cat Society",
+      "website_url": "https://circleoffriendscatsociety.org",
+      "phone": null,
+      "email": "info@circleoffriendscatsociety.org",
+      "address_text": "PO Box 33503, Surrey, BC V3W 1A0"
+    },
+    {
+      "name": "VOKRA - Vancouver Orphan Kitten Rescue Association",
+      "website_url": "https://www.vokra.ca",
+      "phone": "604-731-2913",
+      "email": "info@vokra.ca",
+      "address_text": "2028 Wall St, Vancouver, BC V5L 1B1"
+    },
+    {
+      "name": "Paws for Hope Animal Foundation",
+      "website_url": "https://www.pawsforhope.org",
+      "phone": "604-396-9297",
+      "email": "info@pawsforhope.org",
+      "address_text": "PO Box 64722, Sunwood Square, Coquitlam, BC V3B 0H1"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets in Surrey BC",
+    "Surrey BC Lost and Found Pets",
+    "Lost and Found Pets Surrey and White Rock",
+    "North Surrey Lost & Found Pets",
+    "Cloverdale Lost & Found Pets",
+    "South Surrey / White Rock Lost and Found Pets",
+    "Surrey and Delta Lost and Found Pets",
+    "Lost and Found Pets - Langley, Surrey, Abbotsford, Aldergrove"
+  ],
+  "social_groups": []
+}

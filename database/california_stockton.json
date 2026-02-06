@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Stockton",
+    "city_slug": "stockton",
+    "canonical_path": "/united-states/california/stockton",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Stockton Animal Services",
+      "website_url": "http://www.stocktonca.gov/shelter",
+      "phone": "(209) 937-7445",
+      "email": "animal.services@stocktonca.gov",
+      "address_text": "2113 E Hammer Ln, Stockton, CA 95210"
+    },
+    {
+      "name": "San Joaquin County Animal Services",
+      "website_url": "http://www.sjgov.org/sheriff/animal-services",
+      "phone": "(209) 953-6070",
+      "email": null,
+      "address_text": "2101 E Earhart Ave, Stockton, CA 95206"
+    },
+    {
+      "name": "Delta Humane Society & SPCA of San Joaquin County",
+      "website_url": "https://www.deltahumane.org",
+      "phone": "(209) 466-0339",
+      "email": "info@deltahumane.org",
+      "address_text": "4590 CA-99, Stockton, CA 95215"
+    },
+    {
+      "name": "Animal Friends Connection Humane Society",
+      "website_url": "https://animalfriendsconnect.org",
+      "phone": "(209) 365-0535",
+      "email": "afchs@doglover.com",
+      "address_text": "933 S Cherokee Ln, Lodi, CA 95240"
+    },
+    {
+      "name": "Lodi Animal Services",
+      "website_url": "https://www.lodi.gov/224/Animal-Services",
+      "phone": "(209) 333-6741",
+      "email": "animaloffice@lodi.gov",
+      "address_text": "1345 S Ham Ln, Lodi, CA 95242"
+    },
+    {
+      "name": "Humane Society of San Joaquin County",
+      "website_url": "https://www.humanesocietysjc.org",
+      "phone": "(209) 469-2313",
+      "email": "hssjc@humanesocietysjc.org",
+      "address_text": "PO Box 691512, Stockton, CA 95269"
+    },
+    {
+      "name": "PALS (People Assisting Lodi Shelters)",
+      "website_url": "https://palslodi.org",
+      "phone": "(209) 224-0354",
+      "email": "info@palslodi.org",
+      "address_text": "1040 W Kettleman Ln, Ste 1B, Lodi, CA 95240"
+    },
+    {
+      "name": "Friends of Stockton Animal Shelter",
+      "website_url": "https://www.stocktonanimalshelter.org",
+      "phone": null,
+      "email": "info@stocktonanimalshelter.org",
+      "address_text": "2113 E Hammer Ln, Stockton, CA 95210"
+    },
+    {
+      "name": "Stockton Cat Rescue",
+      "website_url": "https://stocktoncatrescue.org",
+      "phone": null,
+      "email": "info@stocktoncatrescue.org",
+      "address_text": "PO Box 691162, Stockton, CA 95269"
+    },
+    {
+      "name": "Synergy Animal Rescue",
+      "website_url": "http://synergyanimalrescue.org",
+      "phone": "(209) 662-3112",
+      "email": "synergyrescue@gmail.com",
+      "address_text": "PO Box 690204, Stockton, CA 95269"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Stockton, CA",
+    "Stockton CA - Lost & Found Pets",
+    "San Joaquin County Lost & Found Pets",
+    "Lost and Found Pets of San Joaquin County",
+    "Lost and Found Pets - Stockton/Lodi/Manteca/Tracy",
+    "Lodi/Stockton CA - Lost and Found Pets",
+    "209 Lost and Found Pets"
+  ],
+  "social_groups": []
+}

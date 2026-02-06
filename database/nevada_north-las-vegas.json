@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "NV",
+    "province_slug": "nevada",
+    "city_name": "North Las Vegas",
+    "city_slug": "north-las-vegas",
+    "canonical_path": "/united-states/nevada/north-las-vegas",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "North Las Vegas Animal Control",
+      "website_url": "https://www.cityofnorthlasvegas.com/residents/animal-control",
+      "phone": "702-633-1750",
+      "email": null,
+      "address_text": "1301 E. Lake Mead Blvd, North Las Vegas, NV 89030"
+    },
+    {
+      "name": "The Animal Foundation",
+      "website_url": "https://animalfoundation.com",
+      "phone": "702-384-3333",
+      "email": "info@animalfoundation.com",
+      "address_text": "655 North Mojave Road, Las Vegas, NV 89101"
+    },
+    {
+      "name": "Nevada SPCA",
+      "website_url": "https://nevadaspca.org",
+      "phone": "702-873-7722",
+      "email": "info@nevadaspca.org",
+      "address_text": "5375 S. Procyon St, Las Vegas, NV 89118"
+    },
+    {
+      "name": "Hearts Alive Village Las Vegas",
+      "website_url": "https://heartsalivevillage.org",
+      "phone": "702-870-0065",
+      "email": "info@heartsalivevillage.org",
+      "address_text": "1750 S Rainbow Blvd #4, Las Vegas, NV 89146"
+    },
+    {
+      "name": "Las Vegas Valley Humane Society",
+      "website_url": "https://www.lvvhumane.org",
+      "phone": "702-434-2009",
+      "email": "lvvhs@lvvhumane.org",
+      "address_text": "3395 S Jones Blvd #454, Las Vegas, NV 89146"
+    },
+    {
+      "name": "A Home 4 Spot",
+      "website_url": "https://ahome4spot.com",
+      "phone": "702-239-7989",
+      "email": "ahome4spot@gmail.com",
+      "address_text": "7432 W Sahara Ave, Las Vegas, NV 89117"
+    },
+    {
+      "name": "Pawsitive Differences",
+      "website_url": "https://pawsitivedifferences.org",
+      "phone": "702-400-3460",
+      "email": "pawsitivedifferences@gmail.com",
+      "address_text": "6410 N. Durango Dr. #120, Las Vegas, NV 89149"
+    },
+    {
+      "name": "Animal Network",
+      "website_url": "https://animalnetwork-lv.com",
+      "phone": "702-582-7534",
+      "email": "info@animalnetwork-lv.com",
+      "address_text": null
+    },
+    {
+      "name": "Connor and Millie's Dog Rescue",
+      "website_url": "https://connorandmilliesdogrescue.org",
+      "phone": "702-606-2580",
+      "email": "cmdrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Homeward Bound Cat Adoptions",
+      "website_url": "https://homewardboundcats.org",
+      "phone": "702-463-9903",
+      "email": "contact@homewardboundcats.org",
+      "address_text": "2675 E Flamingo Rd #3, Las Vegas, NV 89121"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Las Vegas, Henderson and North Las Vegas",
+    "Lost and Found Pets of Las Vegas / Henderson / North Las Vegas",
+    "North Las Vegas - Lost and Found Pets",
+    "Lost & Found Pets of Las Vegas, NV",
+    "Aliante Lost & Found Pets",
+    "North Las Vegas Lost and Found Cats",
+    "Las Vegas & North Las Vegas Lost/Found Pets",
+    "Lost and Found Pets 702"
+  ],
+  "social_groups": []
+}

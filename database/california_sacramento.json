@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Sacramento",
+    "city_slug": "sacramento",
+    "canonical_path": "/united-states/california/sacramento",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "City of Sacramento Front Street Animal Shelter",
+      "website_url": "https://www.cityofsacramento.gov/community-development/animal-care",
+      "phone": "916-808-7387",
+      "email": "frontstreet@cityofsacramento.org",
+      "address_text": "2127 Front St, Sacramento, CA 95818"
+    },
+    {
+      "name": "Sacramento County Animal Care and Regulation",
+      "website_url": "https://animalcare.saccounty.gov",
+      "phone": "916-368-7387",
+      "email": "countyanimalcare@saccounty.gov",
+      "address_text": "3839 Bradshaw Rd, Sacramento, CA 95827"
+    },
+    {
+      "name": "Sacramento SPCA",
+      "website_url": "https://www.sspca.org",
+      "phone": "916-383-7387",
+      "email": "info@sspca.org",
+      "address_text": "6201 Florin Perkins Rd, Sacramento, CA 95828"
+    },
+    {
+      "name": "Happy Tails Pet Sanctuary",
+      "website_url": "https://www.happytails.org",
+      "phone": "916-556-1150",
+      "email": "happytails@happytails.org",
+      "address_text": "6001 Folsom Blvd, Sacramento, CA 95819"
+    },
+    {
+      "name": "Homeward Bound Golden Retriever Rescue & Sanctuary",
+      "website_url": "https://homewardboundgoldens.org",
+      "phone": "916-655-1410",
+      "email": "admin@homewardboundgoldens.org",
+      "address_text": "7495 Natomas Rd, Elverta, CA 95626"
+    },
+    {
+      "name": "Field of Dreams Rescue",
+      "website_url": "http://fieldofdreamsrescue.org",
+      "phone": "916-204-6178",
+      "email": "fieldofdreamsrescue@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Sacramento Independent Animal Rescuers",
+      "website_url": "http://www.siar.org",
+      "phone": null,
+      "email": "siarnetwork@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Sacramento Whisker Warriors",
+      "website_url": "https://www.sacramentowhiskerwarriors.org",
+      "phone": "916-800-4100",
+      "email": "sacwhiskerwarriors@gmail.com",
+      "address_text": null
+    },
+    {
+      "name": "Lapcats Pet Adoption Network",
+      "website_url": "https://www.lapcats.org",
+      "phone": "916-834-4537",
+      "email": "info@lapcats.org",
+      "address_text": null
+    },
+    {
+      "name": "Fat Kitty City Humane Society",
+      "website_url": "https://www.fatkittycity.org",
+      "phone": "916-939-3418",
+      "email": "info@fatkittycity.org",
+      "address_text": "2104 Ross Ln, El Dorado Hills, CA 95762"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Sacramento County",
+    "Lost & Found Pets Sacramento",
+    "Sacramento Lost and Found Pets",
+    "LOST AND FOUND PETS SACRAMENTO AREA",
+    "Lost and Found Dogs of Sacramento",
+    "Lost and Found Cats of Sacramento",
+    "Lost and Found Pets of Sacramento, CA",
+    "Elk Grove/Sacramento Lost & Found Pets"
+  ],
+  "social_groups": []
+}

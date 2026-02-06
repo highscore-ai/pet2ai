@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "TN",
+    "province_slug": "tennessee",
+    "city_name": "Chattanooga",
+    "city_slug": "chattanooga",
+    "canonical_path": "/united-states/tennessee/chattanooga",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "McKamey Animal Center",
+      "website_url": "https://mckameyanimalcenter.org",
+      "phone": "423-305-6500",
+      "email": "info@mckameyanimalcenter.org",
+      "address_text": "4500 N Access Rd, Chattanooga, TN 37415"
+    },
+    {
+      "name": "Humane Educational Society",
+      "website_url": "https://www.heschatt.org",
+      "phone": "423-624-5302",
+      "email": "info@heschatt.org",
+      "address_text": "4155 Randolph Cir, Chattanooga, TN 37406"
+    },
+    {
+      "name": "Pet Placement Center",
+      "website_url": "https://www.petplacementcenter.com",
+      "phone": "423-877-0738",
+      "email": "petplacementcenter@gmail.com",
+      "address_text": "5975 Dayton Blvd, Chattanooga, TN 37415"
+    },
+    {
+      "name": "Trooper's Treasures",
+      "website_url": "https://www.trooperstreasures.com",
+      "phone": "423-240-9076",
+      "email": "info@trooperstreasures.com",
+      "address_text": "PO Box 25301, Chattanooga, TN 37422"
+    },
+    {
+      "name": "For the Love of Woofers",
+      "website_url": "https://fortheloveofwoofers.com",
+      "phone": "423-421-4432",
+      "email": "fortheloveofwoofers@gmail.com",
+      "address_text": "1301 Central Ave, Chattanooga, TN 37404"
+    },
+    {
+      "name": "Catnip Village",
+      "website_url": "https://www.catnipvillage.org",
+      "phone": "423-320-1377",
+      "email": "info@catnipvillage.org",
+      "address_text": "PO Box 25345, Chattanooga, TN 37422"
+    },
+    {
+      "name": "Scratch Inc",
+      "website_url": "https://www.scratchinc.org",
+      "phone": "423-400-0196",
+      "email": "info@scratchinc.org",
+      "address_text": "Chattanooga, TN"
+    },
+    {
+      "name": "North Georgia Animal Alliance",
+      "website_url": "https://northgeorgiaanimalalliance.org",
+      "phone": "706-937-2287",
+      "email": "info@northgeorgiaanimalalliance.org",
+      "address_text": "PO Box 5484, Fort Oglethorpe, GA 30742"
+    },
+    {
+      "name": "Walker County Animal Shelter",
+      "website_url": "https://walkerga.us/departments/animal-shelter",
+      "phone": "706-375-2100",
+      "email": "animalcenter@walkerga.us",
+      "address_text": "5488 N Main St, LaFayette, GA 30728"
+    },
+    {
+      "name": "Catoosa County Animal Control",
+      "website_url": "https://www.catoosa.com/departments/animal-control",
+      "phone": "706-935-2454",
+      "email": "animal.control@catoosa.com",
+      "address_text": "101 Catoosa Cir, Ringgold, GA 30736"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Chattanooga",
+    "Lost & Found Pets - Chattanooga, TN & Surrounding Areas",
+    "Missing Pets of Chattanooga",
+    "Lost and Found Pets of Hamilton County, TN",
+    "Lost and Found Pets North GA/Chattanooga TN",
+    "Chattanooga Community Lost and Found Pets",
+    "Ringgold / Catoosa County / Chattanooga Lost and Found Pets"
+  ],
+  "social_groups": []
+}

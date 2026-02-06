@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "FL",
+    "province_slug": "florida",
+    "city_name": "St. Petersburg",
+    "city_slug": "st-petersburg",
+    "canonical_path": "/united-states/florida/st-petersburg",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Pinellas County Animal Services",
+      "website_url": "https://pinellas.gov/animal-services",
+      "phone": "727-582-2600",
+      "email": "animal-services@pinellas.gov",
+      "address_text": "12450 Ulmerton Rd, Largo, FL 33774"
+    },
+    {
+      "name": "SPCA Tampa Bay",
+      "website_url": "https://spcatampabay.org",
+      "phone": "727-586-3591",
+      "email": "info@spcatampabay.org",
+      "address_text": "9099 130th Ave N, Largo, FL 33773"
+    },
+    {
+      "name": "Humane Society of Pinellas",
+      "website_url": "https://www.humanesocietyofpinellas.org",
+      "phone": "727-797-7722",
+      "email": "info@humanesocietyofpinellas.org",
+      "address_text": "3040 State Rd 590, Clearwater, FL 33759"
+    },
+    {
+      "name": "Friends of Strays Animal Shelter",
+      "website_url": "https://www.friendsofstrays.org",
+      "phone": "727-522-6566",
+      "email": "info@friendsofstrays.org",
+      "address_text": "2911 47th Ave N, St. Petersburg, FL 33714"
+    },
+    {
+      "name": "Pet Pal Animal Shelter",
+      "website_url": "https://petpalanimalshelter.com",
+      "phone": "727-328-7738",
+      "email": "info@petpalanimalshelter.com",
+      "address_text": "405 22nd St S, St. Petersburg, FL 33712"
+    },
+    {
+      "name": "Suncoast Animal League",
+      "website_url": "https://suncoastanimalleague.org",
+      "phone": "727-786-1330",
+      "email": "info@suncoastanimalleague.org",
+      "address_text": "1030 Pennsylvania Ave, Palm Harbor, FL 34683"
+    },
+    {
+      "name": "Metta Rescue Family",
+      "website_url": "https://mettarescuefamily.org",
+      "phone": "727-412-4217",
+      "email": "info@mettarescuefamily.org",
+      "address_text": "1326 25th Ave N, St. Petersburg, FL 33704"
+    },
+    {
+      "name": "Limbo Chihuahuas",
+      "website_url": "https://limbochihuahuas.org",
+      "phone": "727-420-2224",
+      "email": "info@limbochihuahuas.org",
+      "address_text": "PO Box 331, South Pasadena, FL 33707"
+    },
+    {
+      "name": "Rugaz Rescue",
+      "website_url": "https://rugazrescue.com",
+      "phone": "727-201-2673",
+      "email": "rugazrescue@gmail.com",
+      "address_text": "2800 1st Ave N, St. Petersburg, FL 33713"
+    },
+    {
+      "name": "Cat Trap Fever",
+      "website_url": "https://www.cattrapfever.com",
+      "phone": "727-565-3850",
+      "email": "info@cattrapfever.com",
+      "address_text": "4774 Lakeview Ave S, St. Petersburg, FL 33711"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Pinellas County",
+    "LOST AND FOUND PETS TAMPA BAY",
+    "Lost Dogs of Pinellas County",
+    "Found Pets of Pinellas County",
+    "Lost and Found Pets of St. Petersburg and Pinellas County",
+    "Lost and Found Pets St. Petersburg FL",
+    "Lost & Found Pets Pinellas County FL",
+    "St. Pete Lost and Found Pets"
+  ],
+  "social_groups": []
+}

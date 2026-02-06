@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "IN",
+    "province_slug": "indiana",
+    "city_name": "Fort Wayne",
+    "city_slug": "fort-wayne",
+    "canonical_path": "/united-states/indiana/fort-wayne",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Fort Wayne Animal Care and Control",
+      "website_url": "https://www.cityoffortwayne.org/animal-care-and-control.html",
+      "phone": "260-427-1244",
+      "email": "animalcontrol@cityoffortwayne.org",
+      "address_text": "3020 Hillegas Rd, Fort Wayne, IN 46808"
+    },
+    {
+      "name": "Humane Fort Wayne",
+      "website_url": "https://humanefortwayne.org",
+      "phone": "260-744-0454",
+      "email": "info@humanefortwayne.org",
+      "address_text": "4914 S Hanna St, Fort Wayne, IN 46806"
+    },
+    {
+      "name": "Fort Wayne Pit Bull Coalition",
+      "website_url": "https://fwpbc.com",
+      "phone": "260-255-4722",
+      "email": "info@fwpbc.com",
+      "address_text": "PO Box 13344, Fort Wayne, IN 46868"
+    },
+    {
+      "name": "Indiana Bulldog Rescue",
+      "website_url": "http://indianabulldogrescue.com",
+      "phone": "765-610-1854",
+      "email": "info@indianabulldogrescue.com",
+      "address_text": "PO Box 10221, Fort Wayne, IN 46851"
+    },
+    {
+      "name": "Cat's Pajamas Rescue",
+      "website_url": "https://catspajamasrescue.org",
+      "phone": null,
+      "email": "catspajamasrescue@gmail.com",
+      "address_text": "PO Box 15264, Fort Wayne, IN 46885"
+    },
+    {
+      "name": "Purr-fect Companions Cat Shelter",
+      "website_url": "http://purr-fectcompanions.org",
+      "phone": "260-414-3870",
+      "email": "info@purr-fectcompanions.org",
+      "address_text": "PO Box 10255, Fort Wayne, IN 46851"
+    },
+    {
+      "name": "Perfectly Imperfect Paws",
+      "website_url": "https://perfectlyimperfectpaws.org",
+      "phone": null,
+      "email": "perfectlyimperfectpaws@gmail.com",
+      "address_text": "PO Box 15462, Fort Wayne, IN 46885"
+    },
+    {
+      "name": "Tails & Trails Rescue",
+      "website_url": "https://tailsandtrails.org",
+      "phone": null,
+      "email": "info@tailsandtrails.org",
+      "address_text": "PO Box 8338, Fort Wayne, IN 46898"
+    },
+    {
+      "name": "New Hope Pet Rescue",
+      "website_url": "https://newhopepetrescue.com",
+      "phone": "574-457-8245",
+      "email": "newhopepetrescue@gmail.com",
+      "address_text": "72555 Co Rd 29, Syracuse, IN 46567"
+    },
+    {
+      "name": "Lending A Paw Rescue",
+      "website_url": "https://lendingapawrescue.com",
+      "phone": "260-255-4683",
+      "email": "lendingapawrescue@gmail.com",
+      "address_text": "PO Box 12151, Fort Wayne, IN 46862"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Fort Wayne, Indiana",
+    "Lost and Found Pets of Allen County, Indiana",
+    "Fort Wayne, IN - Lost & Found Pets",
+    "Fort Wayne/Allen County Lost and Found Pets",
+    "Lost and Found Pets NE Indiana",
+    "Lost and Found Pets - Fort Wayne & Surrounding Areas",
+    "Lost and Found Cats of Fort Wayne",
+    "Lost and Found Dogs of Fort Wayne"
+  ],
+  "social_groups": []
+}

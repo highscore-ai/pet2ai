@@ -1,0 +1,94 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "CA",
+    "province_slug": "california",
+    "city_name": "Oxnard",
+    "city_slug": "oxnard",
+    "canonical_path": "/united-states/california/oxnard",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Ventura County Animal Services",
+      "website_url": "https://www.vcas.us",
+      "phone": "805-388-4341",
+      "email": "info@vcas.us",
+      "address_text": "600 Aviator Dr, Camarillo, CA 93010"
+    },
+    {
+      "name": "Humane Society of Ventura County",
+      "website_url": "https://www.hsvc.org",
+      "phone": "805-646-6505",
+      "email": "info@hsvc.org",
+      "address_text": "402 Bryant St, Ojai, CA 93023"
+    },
+    {
+      "name": "Canine Adoption and Rescue League (CARL)",
+      "website_url": "https://carldogs.org",
+      "phone": "805-644-7387",
+      "email": "info@carldogs.org",
+      "address_text": "901 Mission Rock Rd, Santa Paula, CA 93060"
+    },
+    {
+      "name": "Paw Works",
+      "website_url": "https://www.pawworks.org",
+      "phone": "805-852-1744",
+      "email": "info@pawworks.org",
+      "address_text": "79 E Daily Dr, Camarillo, CA 93010"
+    },
+    {
+      "name": "Santa Paula Animal Rescue Center (SPARC)",
+      "website_url": "https://www.santapaulaarc.org",
+      "phone": "805-525-8609",
+      "email": "info@santapaulaarc.org",
+      "address_text": "705 E Santa Barbara St, Santa Paula, CA 93060"
+    },
+    {
+      "name": "Surfcat Cafe & Adoptions",
+      "website_url": "https://www.surfcatcafe.org",
+      "phone": "805-200-3025",
+      "email": "surfcatcafe@gmail.com",
+      "address_text": "2470 N Rose Ave, Oxnard, CA 93036"
+    },
+    {
+      "name": "Tiny Loving Canines",
+      "website_url": "https://www.tinylovingcanines.org",
+      "phone": "805-527-7281",
+      "email": "info@tinylovingcanines.org",
+      "address_text": "2195 Tapo St, Simi Valley, CA 93063"
+    },
+    {
+      "name": "Greyfoot Cat Rescue and Sanctuary",
+      "website_url": "https://www.greyfoot.org",
+      "phone": "805-649-2844",
+      "email": "info@greyfoot.org",
+      "address_text": "PO Box 121, Oak View, CA 93022"
+    },
+    {
+      "name": "Valley Cats Inc",
+      "website_url": "http://valleycatsinc.org",
+      "phone": "805-915-8120",
+      "email": "valleycatsinc@gmail.com",
+      "address_text": "3840 E Thousand Oaks Blvd, Westlake Village, CA 91362"
+    },
+    {
+      "name": "Animal Rescue Volunteers",
+      "website_url": "https://www.arvsimi.org",
+      "phone": "805-579-8047",
+      "email": "info@arvsimi.org",
+      "address_text": "PO Box 941162, Simi Valley, CA 93094"
+    }
+  ],
+  "facebook_groups": [
+    "Oxnard Lost and Found Pets",
+    "Lost and Found Pets Oxnard, Ventura, Port Hueneme, Camarillo",
+    "Lost and Found Pets - Ventura County, CA",
+    "Lost and Found Pets of Ventura County",
+    "Oxnard/Ventura/Port Hueneme Lost and Found Pets",
+    "Ventura County Lost and Found Pets",
+    "Missing & Found Pets of Ventura County"
+  ],
+  "social_groups": []
+}

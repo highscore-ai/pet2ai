@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "MO",
+    "province_slug": "missouri",
+    "city_name": "St. Louis",
+    "city_slug": "st-louis",
+    "canonical_path": "/united-states/missouri/st-louis",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "St. Louis City Animal Care Services",
+      "website_url": "https://www.stlouis-mo.gov/government/departments/health/animal-care-services/",
+      "phone": "314-622-4800",
+      "email": "animalcareservices@stlouis-mo.gov",
+      "address_text": "1520 Market St, St. Louis, MO 63103"
+    },
+    {
+      "name": "CARE STL",
+      "website_url": "https://www.icarestl.org/",
+      "phone": "314-696-2444",
+      "email": "info@icarestl.org",
+      "address_text": "2700 Walnut St, St. Louis, MO 63103"
+    },
+    {
+      "name": "St. Louis County Animal Care and Control",
+      "website_url": "https://stlouiscountymo.gov/st-louis-county-departments/public-health/animal-care-and-control/",
+      "phone": "314-615-0650",
+      "email": "dph.acc@stlouiscountymo.gov",
+      "address_text": "10521 Baur Blvd, Olivette, MO 63132"
+    },
+    {
+      "name": "Humane Society of Missouri",
+      "website_url": "https://www.hsmo.org/",
+      "phone": "314-647-8800",
+      "email": "info@hsmo.org",
+      "address_text": "1201 Macklind Ave, St. Louis, MO 63110"
+    },
+    {
+      "name": "APA of Missouri",
+      "website_url": "https://apamo.org/",
+      "phone": "314-645-4610",
+      "email": "info@apamo.org",
+      "address_text": "1705 S Hanley Rd, St. Louis, MO 63144"
+    },
+    {
+      "name": "Stray Rescue of St. Louis",
+      "website_url": "https://www.strayrescue.org/",
+      "phone": "314-771-6121",
+      "email": "info@strayrescue.org",
+      "address_text": "2320 Pine St, St. Louis, MO 63103"
+    },
+    {
+      "name": "Gateway Pet Guardians",
+      "website_url": "https://gatewaypets.org/",
+      "phone": "618-687-8007",
+      "email": "program@gatewaypets.org",
+      "address_text": "725 N 15th St, East St. Louis, IL 62205"
+    },
+    {
+      "name": "St. Louis Pet Rescue",
+      "website_url": "https://stlpetrescue.com/",
+      "phone": "636-227-1919",
+      "email": "info@stlpetrescue.com",
+      "address_text": "P.O. Box 434, Valley Park, MO 63088"
+    },
+    {
+      "name": "Tenth Life Cat Rescue",
+      "website_url": "https://www.tenthlifecats.org/",
+      "phone": "314-808-2454",
+      "email": "hello@tenthlifecats.org",
+      "address_text": "3202 Cherokee St, St. Louis, MO 63118"
+    },
+    {
+      "name": "The Cat Network",
+      "website_url": "https://www.catnetwork.org/",
+      "phone": "314-991-0412",
+      "email": "info@catnetwork.org",
+      "address_text": "P.O. Box 31459, St. Louis, MO 63131"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of St. Louis City & County",
+    "Lost & Found Pets of St. Louis, MO",
+    "St. Louis Lost and Found Pets",
+    "Lost & Found Pets - Metro St. Louis",
+    "Lost and Found Cats of St Louis",
+    "Tower Grove/South City Lost and Found Pets",
+    "North County Lost & Found Pets (St. Louis)",
+    "West County Lost & Found Pets"
+  ],
+  "social_groups": []
+}

@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "RI",
+    "province_slug": "rhode-island",
+    "city_name": "Providence",
+    "city_slug": "providence",
+    "canonical_path": "/united-states/rhode-island/providence",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Providence Animal Control",
+      "website_url": "https://www.providenceri.gov/police/animal-control/",
+      "phone": "401-243-7040",
+      "email": "gmfarrell@providenceri.gov",
+      "address_text": "200 Terminal Road, Providence, RI 02905"
+    },
+    {
+      "name": "Providence Animal Rescue League (PARL)",
+      "website_url": "https://www.parl.org/",
+      "phone": "401-421-1399",
+      "email": "reception@parl.org",
+      "address_text": "34 Elbow Street, Providence, RI 02903"
+    },
+    {
+      "name": "Rhode Island SPCA (RISPCA)",
+      "website_url": "https://www.rispca.org/",
+      "phone": "401-438-8150",
+      "email": "info@rispca.org",
+      "address_text": "155 Plan Way, Warwick, RI 02886"
+    },
+    {
+      "name": "Potter League for Animals",
+      "website_url": "https://potterleague.org/",
+      "phone": "401-846-8276",
+      "email": "info@potterleague.org",
+      "address_text": "87 Oliphant Lane, Middletown, RI 02842"
+    },
+    {
+      "name": "Heart of RI Animal Rescue League",
+      "website_url": "https://www.heartofri.org/",
+      "phone": "401-467-3670",
+      "email": "heartofriadoption@gmail.com",
+      "address_text": "44 Worthington Road, Cranston, RI 02920"
+    },
+    {
+      "name": "Friends of Homeless Animals RI (FOHARI)",
+      "website_url": "https://www.fohari.org/",
+      "phone": "401-234-4499",
+      "email": "friendsoha@yahoo.com",
+      "address_text": "PO Box 80, West Warwick, RI 02893"
+    },
+    {
+      "name": "Animal Rescue Rhode Island (ARRI)",
+      "website_url": "https://www.animalrescueri.org/",
+      "phone": "401-783-7606",
+      "email": "info@animalrescueri.org",
+      "address_text": "506B Curtis Corner Road, Peace Dale, RI 02879"
+    },
+    {
+      "name": "Ten Lives Cat Rescue",
+      "website_url": "https://tenlivescatrescue.org/",
+      "phone": "401-324-9556",
+      "email": "info@tenlivescatrescue.org",
+      "address_text": "PO Box 1195, North Attleboro, MA 02761"
+    },
+    {
+      "name": "Paws Watch",
+      "website_url": "https://pawswatch.org/",
+      "phone": "401-500-2442",
+      "email": "info@pawswatch.org",
+      "address_text": "PO Box 7005, Warwick, RI 02887"
+    },
+    {
+      "name": "Scruffy Paws Animal Rescue",
+      "website_url": "https://www.scruffypawsanimalrescue.org/",
+      "phone": null,
+      "email": "scruffypawsanimalrescue@gmail.com",
+      "address_text": "2944 Post Road, Warwick, RI 02886"
+    }
+  ],
+  "facebook_groups": [
+    "RI Lost Pets",
+    "Providence Lost Pets",
+    "Rhode Island Lost Pet Locater",
+    "Lost and Found Pets Rhode Island",
+    "Missing Dogs Rhode Island",
+    "Lost & Found Pets RI",
+    "Lost and Found Pets Warwick/Cranston/Providence RI",
+    "Rhode Island Lost and Found Pets"
+  ],
+  "social_groups": []
+}

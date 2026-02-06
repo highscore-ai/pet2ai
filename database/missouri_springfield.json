@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "US",
+    "country_slug": "united-states",
+    "province_code": "MO",
+    "province_slug": "missouri",
+    "city_name": "Springfield",
+    "city_slug": "springfield",
+    "canonical_path": "/united-states/missouri/springfield",
+    "country_name": "United States"
+  },
+  "organizations": [
+    {
+      "name": "Springfield Animal Care & Retention Center",
+      "website_url": "https://www.springfieldmo.gov/611/Animal-Control",
+      "phone": "(417) 833-3592",
+      "email": null,
+      "address_text": "4002 N. Farmer Rd., Springfield, MO 65803"
+    },
+    {
+      "name": "Humane Society of Southwest Missouri",
+      "website_url": "https://www.hsswmo.org/",
+      "phone": "(417) 833-2526",
+      "email": "info@hsswmo.org",
+      "address_text": "3161 W. Norton Rd., Springfield, MO 65803"
+    },
+    {
+      "name": "Rescue One",
+      "website_url": "https://rescueonespringfield.com/",
+      "phone": "(417) 766-5120",
+      "email": "rescueonespringfield@gmail.com",
+      "address_text": "1927 E. Bennett St., Springfield, MO 65804"
+    },
+    {
+      "name": "Castaway Animals Rescue Effort (C.A.R.E.)",
+      "website_url": "https://www.carerescue.org/",
+      "phone": "(417) 875-6565",
+      "email": "care@carerescue.org",
+      "address_text": "1328 W. Sunshine St., Springfield, MO 65807"
+    },
+    {
+      "name": "Cruse Animal Safety Association (C.A.S.A.)",
+      "website_url": "https://www.casaspringfield.org/",
+      "phone": "(417) 501-4475",
+      "email": "info@casaspringfield.org",
+      "address_text": "3010 N. National Ave., Springfield, MO 65803"
+    },
+    {
+      "name": "Valley Hills Animal Shelter",
+      "website_url": "https://valleyhillsanimalshelter.com/",
+      "phone": "(417) 753-3051",
+      "email": null,
+      "address_text": "3416 State Hwy. VV, Rogersville, MO 65742"
+    },
+    {
+      "name": "Route 66 Pet Rescue",
+      "website_url": "https://www.route66petrescue.org/",
+      "phone": "(417) 501-9230",
+      "email": "info@route66petrescue.org",
+      "address_text": null
+    },
+    {
+      "name": "Watching Over Whiskers",
+      "website_url": "https://www.watchingoverwhiskers.org/",
+      "phone": "(417) 773-6145",
+      "email": "info@watchingoverwhiskers.org",
+      "address_text": "3014 N. National Ave., Springfield, MO 65803"
+    },
+    {
+      "name": "Eden Animal Haven",
+      "website_url": "https://www.edenanimalhaven.org/",
+      "phone": "(417) 200-2989",
+      "email": "info@edenanimalhaven.org",
+      "address_text": "15124 State Hwy 38, Brighton, MO 65617"
+    },
+    {
+      "name": "Greene County Sheriff's Office Animal Control",
+      "website_url": "https://www.greenecountymo.gov/sheriff/field_services.php",
+      "phone": "(417) 868-4040",
+      "email": null,
+      "address_text": "5100 W. Division St., Springfield, MO 65802"
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets of Springfield, MO",
+    "Leigh's Lost and Found",
+    "Springfield Mo Area Lost and Found Pets",
+    "Lost and Found Pets of Greene County MO",
+    "Lost & Found Pets - 417",
+    "Republic MO & Springfield MO Lost and Found Pets",
+    "Southwest Missouri Lost and Found Pets",
+    "Springfield Missouri Lost & Found Pets"
+  ],
+  "social_groups": []
+}

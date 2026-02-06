@@ -1,0 +1,95 @@
+{
+  "place": {
+    "country_code": "GB",
+    "country_slug": "united-kingdom",
+    "province_code": "ENG",
+    "province_slug": "england",
+    "city_name": "Sheffield",
+    "city_slug": "sheffield",
+    "canonical_path": "/united-kingdom/england/sheffield",
+    "country_name": "United Kingdom"
+  },
+  "organizations": [
+    {
+      "name": "Sheffield City Council (Animal Control)",
+      "website_url": "https://www.sheffield.gov.uk/pollution-nuisance/stray-dogs",
+      "phone": "0114 273 4567",
+      "email": null,
+      "address_text": "2 Stadium Way, Sheffield S9 3HN"
+    },
+    {
+      "name": "RSPCA Sheffield Branch",
+      "website_url": "https://rspcasheffield.org",
+      "phone": "0114 289 8050",
+      "email": "reception@rspcasheffield.org",
+      "address_text": "2 Stadium Way, Attercliffe, Sheffield S9 3HN"
+    },
+    {
+      "name": "The Sheffield Cats Shelter",
+      "website_url": "https://thesheffieldcatsshelter.org",
+      "phone": "0114 272 4441",
+      "email": "info@thesheffieldcatsshelter.org.uk",
+      "address_text": "1 Travis Place, Broomhall, Sheffield S10 2DB"
+    },
+    {
+      "name": "Sheffield Dog Rescue",
+      "website_url": "http://www.sheffield-dog-rescue.org.uk",
+      "phone": "07748 620740",
+      "email": "sheffielddogrescue.adoptions@gmail.com",
+      "address_text": "Mosborough Kennels & Cattery, Quarry Hill, Mosborough, Sheffield S20 5AZ"
+    },
+    {
+      "name": "Thornberry Animal Sanctuary",
+      "website_url": "https://www.thornberryanimalsanctuary.org",
+      "phone": "01909 564399",
+      "email": "info@thornberryanimalsanctuary.org",
+      "address_text": "The Stables, Todwick Road, North Anston, Sheffield S25 3SE"
+    },
+    {
+      "name": "Rain Rescue",
+      "website_url": "https://www.rainrescue.co.uk",
+      "phone": "01709 247777",
+      "email": "info@rainrescue.co.uk",
+      "address_text": "Summerfield Lodge, Moat Lane, Wickersley, Rotherham S66 1DZ"
+    },
+    {
+      "name": "Mill House Animal Sanctuary",
+      "website_url": "https://www.millhouseanimalsanctuary.co.uk",
+      "phone": "07980 992589",
+      "email": "shelter@millhouseanimalsanctuary.co.uk",
+      "address_text": "Thorne Royd, Hornthwaite Hill Road, Thurlstone, Sheffield S36 9QL"
+    },
+    {
+      "name": "Royston Animal Welfare",
+      "website_url": "https://www.roystonanimalwelfare.org",
+      "phone": "07874 945689",
+      "email": "cats@roystonanimalwelfare.org",
+      "address_text": null
+    },
+    {
+      "name": "Cats Protection Sheffield & District Branch",
+      "website_url": "https://www.cats.org.uk/sheffield",
+      "phone": "0114 408 1478",
+      "email": "enquiries@sheffield.cats.org.uk",
+      "address_text": null
+    },
+    {
+      "name": "Rotherham Dog Rescue",
+      "website_url": "https://www.rotherhamdogrescue.co.uk",
+      "phone": "07812 434277",
+      "email": "info@rotherhamdogrescue.co.uk",
+      "address_text": null
+    }
+  ],
+  "facebook_groups": [
+    "Lost and Found Pets Sheffield",
+    "Lost and Found Pets South Yorkshire",
+    "MISSING PETS SHEFFIELD",
+    "Sheffield UK Cats South yorkshire lost and stolen",
+    "Lost and Found Dogs in Sheffield",
+    "Lost and Found Cats in Sheffield",
+    "Missing Pets Sheffield & Surrounding Areas",
+    "S20 & S21 Lost and Found Pets"
+  ],
+  "social_groups": []
+}
